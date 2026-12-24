@@ -489,5 +489,24 @@
   "status": "published",
   "media_id": "17953858680368454",
   "permalink": "https://www.instagram.com/p/DhVsq-AG8Jg/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "23:30",
+  "headline": "On Christmas Eve, NASA shares a tree made of newborn stars",
+  "layout": "L16",
+  "sources": [
+   "BBC News",
+   "NASA"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+   "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
+  ],
+  "photo_credit": "X-ray: NASA/CXC/SAO; Optical: B. Meincke; Processing: NASA/CXC/SAO/L. Frattare",
+  "image": "cards/2026-12-24/2330-25.jpg",
+  "status": "published",
+  "media_id": "18137122639689563",
+  "permalink": "https://www.instagram.com/p/DhVviJQlhLY/"
  }
 ]

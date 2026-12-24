@@ -118,5 +118,31 @@
     "status": "published",
     "media_id": "18121031090600443",
     "permalink": "https://www.instagram.com/p/DhUdToGoYFH/"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "11:38",
+    "headline": "5.1 magnitude quake felt in Dhaka, centred in Mymensingh region",
+    "layout": "L2",
+    "sources": [
+      "NCS India",
+      "EMSC",
+      "GFZ",
+      "Dhaka Post",
+      "Rising BD"
+    ],
+    "links": [
+      "https://riseq.seismo.gov.in/riseq/earthquake",
+      "https://www.seismicportal.eu",
+      "https://geofon.gfz.de",
+      "https://www.dhakapost.com/national/507654",
+      "https://www.risingbd.com/national/news/677184"
+    ],
+    "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
+    "note": "Update of the 11:30 earthquake post; red wave line at user's request",
+    "image": "cards/2026-12-24/1138-7.jpg",
+    "status": "published",
+    "media_id": "18141903874655410",
+    "permalink": "https://www.instagram.com/p/DhUeGt9DVr6/"
   }
 ]

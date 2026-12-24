@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "date": "2026-12-24",
+    "time": "10:07",
+    "headline": "Rail link to north cut off",
+    "layout": "L6",
+    "sources": [
+      "Prothom Alo",
+      "Rising BD",
+      "Amar Desh"
+    ],
+    "links": [
+      "https://www.prothomalo.com/bangladesh/district/99bgtvpfs3",
+      "https://www.risingbd.com/bangladesh/news/677168",
+      "https://www.dailyamardesh.com/bangladesh/rajshahi/amd10hnw4u8la"
+    ],
+    "photo_credit": "Prothom Alo",
+    "image": "cards/2026-12-24/1007-1.jpg",
+    "status": "published",
+    "media_id": "18104223296218635",
+    "permalink": "https://www.instagram.com/p/DhUTqEijOu0/"
+  }
+]

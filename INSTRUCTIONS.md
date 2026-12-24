@@ -24,6 +24,9 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
   that is already there, even with different wording, photo or layout. Only a real NEW development may come back
   (see section 1), and the card must then be about that development. If the feed cannot be read, publish nothing
   and report the error.
+  Run `python3 tools/check_repeat.py <3-5 keywords>` for every story, when choosing it and again right before publishing
+  (use the distinctive names: place, person, object, e.g. `darshana freight`). Exit 1 = read every match; if any is the
+  same story, drop it and pick another. Exit 2 = do not post.
 - `pip install -q "rembg[cpu]"` only if you will use a cut-out layout (L12, L13, L18, L20, L21).
 - Logo: `assets/logo-white.png` (white; on light backgrounds use CSS `filter:invert(1) hue-rotate(180deg)`). ~96px.
 - Instagram: account id `17841425414075098`, Graph API `https://graph.facebook.com/v21.0`.

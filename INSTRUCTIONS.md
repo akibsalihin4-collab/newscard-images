@@ -74,6 +74,14 @@ feel-good stories. A story already in posted.json may only come back if there is
 (new numbers, arrest, verdict, decision) - then the card is about that development.
 SPORTS FOCUS (user's request): check the sports feeds in every run and give special coverage to
 (1) Bangladesh cricket, men and women, (2) La Liga, (3) the Champions League, (4) Lionel Messi's matches, records and awards.
+MUST COVER - FC BARCELONA (men's first team, user's request): every match in every competition (La Liga, Champions
+League, Copa del Rey, Supercopa), win, draw or loss: one match-day announcement (L24) and one result (L22), plus major
+confirmed club news (signings, coach, serious injuries, trophies). In every run check whether Barcelona played since the
+last run or play within 24 hours. These posts have priority over other sports and may exceed the 1-per-run sports
+limit, but not the run's maximum of 3. All verification and no-repeat rules still apply; if a layout was used in the
+last 4 posts, use another fitting one. Extra feeds: https://www.theguardian.com/football/barcelona/rss
+and https://feeds.bbci.co.uk/sport/football/teams/barcelona/rss.xml. Upcoming fixtures: use WebSearch, and confirm with laliga.com or two reports
+(fixture sites disagree on dates and time zones). A match ending after the 20:05 run goes first in the next 8:05 run.
 Cover final results, match-day announcements (big matches only, on the match day or the day before), squads, records,
 awards. At most 1 sports post per run, unless two big results land together. Sports posts count towards the day's 20
 but not towards the 1-in-4 international limit. No match, no post: never fill with rumours or transfer gossip.

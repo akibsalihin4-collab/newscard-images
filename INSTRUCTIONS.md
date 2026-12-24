@@ -119,8 +119,11 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
 - 1080x1350 (Instagram 4:5). HTML -> Playwright (chromium pre-installed): viewport 1080x1350, wait for
   networkidle + document.fonts.ready, screenshot .card. Look at every PNG; fix overlaps, orphan words,
   cut-off text, unreadable text, big gaps.
-- Choose the layout that fits the story best, but do not reuse any layout used in the last 4 posts
-  (see posted.json "layout") so the feed looks varied.
+- LAYOUT CHOICE (user's request, 24 Dec 2026): the layout must truly suit the news. Compare the story's subject, mood
+  and available photo with each layout's stated use before choosing; never force a story into an unsuitable layout.
+  Do not use the same layout twice on one day (Dhaka date; see posted.json "layout"): pick a suitable one not yet used
+  today. Repeat one only when really necessary, i.e. no unused layout suits the story, and even then never one
+  used in the last 4 posts. Note the reason for a repeat in the posted.json "note".
 - Caption (for Instagram): 80-150 words English (what happened, key facts, what next), then
   "Source: <outlets>", "Photo: <credit>", then 4-6 hashtags (#Bangladesh first). No URLs in the Instagram caption
   (they are not clickable); keep article links in posted.json. Never name minors or sexual-violence victims.

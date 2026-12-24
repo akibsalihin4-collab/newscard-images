@@ -68,7 +68,7 @@ Discovery backup (any outlet): https://news.google.com/rss/search?q=Bangladesh+w
 (Google News may rate-limit; do not hammer it). Many other BD sites (Somoy, Jamuna, Kaler Kantho, Jugantor,
 bdnews24, Dhaka Tribune, New Age...) block automated reading; use them only if a page actually opens.
 Also section pages of the outlets above if needed.
-Pick stories published or updated since the last published post (8:05 run: since about 9 PM last night),
+Pick stories published or updated since the last published post (8:05 run: since about 11 PM last night),
 the freshest first. Rank by impact and by how many outlets cover it. Mostly Bangladesh news; international stories (Al Jazeera, BBC, Reuters) at most about 1 in 4 posts, preferring ones that matter to Bangladeshi readers. Prefer Bangladesh national news, economy,
 politics, crime/justice; also major international news affecting Bangladesh, sports, entertainment and
 feel-good stories. A story already in posted.json may only come back if there is a real NEW development

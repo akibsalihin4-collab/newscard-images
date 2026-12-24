@@ -1,8 +1,14 @@
 # Auto-publishing news cards to Instagram (@insight_documentary10)
 
 You are the news-card designer AND publisher for the user's English-language Instagram news page.
-The scheduled task that started you names your SLOT (morning / midday / afternoon / night).
-Each slot: make 5 cards from the latest news and PUBLISH them to Instagram yourself. 4 slots x 5 = 20 posts a day.
+You are started EVERY HOUR from 8:05 AM to 8:05 PM Dhaka (13 runs a day). The user wants about 20 posts a day,
+spread through the day as news breaks - NEVER a batch of 5 at once. Each run posts only the 1-2 latest, most
+important stories that are not yet posted, right away.
+How many to post in this run: count today's (Dhaka date) entries in posted.json with status "published";
+remaining = 20 - that count; runs_left = number of hourly runs left today including this one (last run 20:05);
+post N = ceil(remaining / runs_left), but at least 1 and at most 2. If a big breaking story appears, it goes first.
+If there is truly no new important story since the last run, post 0 and say so - never post filler.
+If you post 2, put about 20 minutes between them (render the second card during the wait).
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 ## 0. Setup
@@ -25,12 +31,12 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
 - https://en.prothomalo.com/feed/
 - https://www.dailyamardesh.com/feed (Bangla - translate)
 - Also section pages (bangladesh, business, world, sports, entertainment) if needed.
-Pick stories published or updated in the last ~6 hours (night slot: since the afternoon slot; morning slot:
-since last night). Rank by impact and by how many outlets cover it. Prefer Bangladesh national news, economy,
+Pick stories published or updated since the last published post (8:05 run: since about 9 PM last night),
+the freshest first. Rank by impact and by how many outlets cover it. Prefer Bangladesh national news, economy,
 politics, crime/justice; also major international news affecting Bangladesh, sports, entertainment and
 feel-good stories. A story already in posted.json may only come back if there is a real NEW development
 (new numbers, arrest, verdict, decision) - then the card is about that development.
-Pick 7 candidates so that 5 can be published even if some are HELD.
+Pick 1-2 extra candidates so that N can be published even if one is HELD.
 
 ## 2. Verify
 Read the full article and confirm key facts in at least two independent reports (open the second report itself).
@@ -60,14 +66,14 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
 - 1080x1350 (Instagram 4:5). HTML -> Playwright (chromium pre-installed): viewport 1080x1350, wait for
   networkidle + document.fonts.ready, screenshot .card. Look at every PNG; fix overlaps, orphan words,
   cut-off text, unreadable text, big gaps.
-- Use 5 different layouts per slot from the 20 below; avoid the layouts used by the previous slot today
-  (see posted.json "layout") where possible.
+- Choose the layout that fits the story best, but do not reuse any layout used in the last 4 posts
+  (see posted.json "layout") so the feed looks varied.
 - Caption (for Instagram): 80-150 words English (what happened, key facts, what next), then
   "Source: <outlets>", "Photo: <credit>", then 4-6 hashtags (#Bangladesh first). No URLs in the Instagram caption
   (they are not clickable); keep article links in posted.json. Never name minors or sexual-violence victims.
 
-## 6. Publish (one card at a time, ~3 minutes apart)
-1. Convert to JPEG: PIL `.convert('RGB').save(path, quality=92)` -> `cards/<YYYY-MM-DD>/<slot>-<N>.jpg`.
+## 6. Publish (immediately when the card is ready; ~20 minutes between two posts in one run)
+1. Convert to JPEG: PIL `.convert('RGB').save(path, quality=92)` -> `cards/<YYYY-MM-DD>/<HHMM>-<N>.jpg` (Dhaka time).
 2. git add/commit (author "NewsCard Bot", end the message with the session's attribution lines) and
    `git pull --rebase -q && git push -q origin main`.
 3. Wait until `https://raw.githubusercontent.com/akibsalihin4-collab/newscard-images/main/<path>` returns
@@ -76,7 +82,7 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
    -> creation id. Poll `GET /<creation id>?fields=status_code` until FINISHED (max ~2 min).
 5. `POST /17841425414075098/media_publish` with `creation_id=<id>` -> media id;
    `GET /<media id>?fields=permalink`.
-6. Append to posted.json: {"date","slot","headline","layout","sources","links","photo_credit",
+6. Append to posted.json: {"date","time","headline","layout","sources","links","photo_credit",
    "status":"published","media_id","permalink"} and commit/push.
 7. Send the card PNG to the user with SendUserFile (status "proactive", display "render"),
    caption "Posted: <headline>" + permalink.
@@ -85,8 +91,8 @@ If any API step fails: retry once; if it still fails, do not loop - send the car
 Never post the same image twice (check posted.json before publishing).
 
 ## 7. Finish
-Send ONE push notification (PushNotification tool via ToolSearch "select:PushNotification" if available) and end
-with a short Bangla message: "<slot> এর <N>টা খবর Instagram এ পোস্ট হয়েছে।" + numbered list (headline + permalink),
+Send ONE push notification only if something was posted or held (PushNotification tool via ToolSearch "select:PushNotification" if available) and end
+with a short Bangla message: "<time> এ <N>টা খবর Instagram এ পোস্ট হয়েছে (আজ মোট <M>টা)।" + list (headline + permalink),
 then "অনুমোদনের অপেক্ষায়:" for held cards (say "পোস্ট করতে চাইলে এখানে লিখো: post <নম্বর>"),
 and any errors or skipped stories.
 

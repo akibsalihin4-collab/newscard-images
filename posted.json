@@ -1,148 +1,169 @@
 [
-  {
-    "date": "2026-12-24",
-    "time": "10:07",
-    "headline": "Rail link to north cut off",
-    "layout": "L6",
-    "sources": [
-      "Prothom Alo",
-      "Rising BD",
-      "Amar Desh"
-    ],
-    "links": [
-      "https://www.prothomalo.com/bangladesh/district/99bgtvpfs3",
-      "https://www.risingbd.com/bangladesh/news/677168",
-      "https://www.dailyamardesh.com/bangladesh/rajshahi/amd10hnw4u8la"
-    ],
-    "photo_credit": "Prothom Alo",
-    "image": "cards/2026-12-24/1007-1.jpg",
-    "status": "published",
-    "media_id": "18104223296218635",
-    "permalink": "https://www.instagram.com/p/DhUTqEijOu0/"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "10:10",
-    "headline": "Aide says Hasina will return by land on Saturday",
-    "layout": "L3",
-    "sources": [
-      "The Guardian",
-      "BBC",
-      "Rising BD"
-    ],
-    "links": [
-      "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
-      "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
-      "https://www.risingbd.com/international/news/677169"
-    ],
-    "photo_credit": "AFP via Getty Images / BBC",
-    "status": "held"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "10:32",
-    "headline": "Students get new textbooks early as about 31 crore free books go out for 2027",
-    "layout": "L9",
-    "sources": [
-      "Dhaka Post",
-      "Channel i"
-    ],
-    "links": [
-      "https://www.dhakapost.com/education/507635",
-      "https://www.channelionline.com/prime-minister-inaugurates-book-distribution-festival/"
-    ],
-    "photo_credit": "Dhaka Post",
-    "image": "cards/2026-12-24/1032-2.jpg",
-    "status": "published",
-    "media_id": "17918058093595995",
-    "permalink": "https://www.instagram.com/p/DhUWf5ZFK15/"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "10:56",
-    "headline": "Bangladesh set to sign deal with China to buy J-10CE fighter jets",
-    "layout": "L14",
-    "sources": [
-      "The Business Standard",
-      "Prothom Alo"
-    ],
-    "links": [
-      "https://www.tbsnews.net/foreign-policy/bangladesh-china-sign-deal-j-10ce-fighter-jet-procurement-today-1641706",
-      "https://en.prothomalo.com/bangladesh/lr5izs9z1d"
-    ],
-    "photo_credit": "颐园居 / Wikimedia Commons, CC BY-SA 4.0",
-    "image": "cards/2026-12-24/1056-3.jpg",
-    "status": "published",
-    "media_id": "18449110009182263",
-    "permalink": "https://www.instagram.com/p/DhUZP4zj8nL/"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "11:30",
-    "headline": "Earthquake jolts Dhaka and other parts of country",
-    "layout": "L4",
-    "sources": [
-      "The Daily Star",
-      "Dhaka Post",
-      "Rising BD"
-    ],
-    "links": [
-      "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431",
-      "https://www.dhakapost.com/national/507654",
-      "https://www.risingbd.com/national/news/677184"
-    ],
-    "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
-    "image": "cards/2026-12-24/1130-5.jpg",
-    "status": "published",
-    "media_id": "18112629662632311",
-    "permalink": "https://www.instagram.com/p/DhUdNGvFcL2/"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "11:31",
-    "headline": "Earthquake jolts Dhaka and other parts of country (red wave design)",
-    "layout": "L4",
-    "sources": [
-      "The Daily Star",
-      "Dhaka Post",
-      "Rising BD"
-    ],
-    "links": [
-      "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431",
-      "https://www.dhakapost.com/national/507654",
-      "https://www.risingbd.com/national/news/677184"
-    ],
-    "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
-    "note": "User-requested redesign of the 11:30 post",
-    "image": "cards/2026-12-24/1131-6.jpg",
-    "status": "published",
-    "media_id": "18121031090600443",
-    "permalink": "https://www.instagram.com/p/DhUdToGoYFH/"
-  },
-  {
-    "date": "2026-12-24",
-    "time": "11:38",
-    "headline": "5.1 magnitude quake felt in Dhaka, centred in Mymensingh region",
-    "layout": "L2",
-    "sources": [
-      "NCS India",
-      "EMSC",
-      "GFZ",
-      "Dhaka Post",
-      "Rising BD"
-    ],
-    "links": [
-      "https://riseq.seismo.gov.in/riseq/earthquake",
-      "https://www.seismicportal.eu",
-      "https://geofon.gfz.de",
-      "https://www.dhakapost.com/national/507654",
-      "https://www.risingbd.com/national/news/677184"
-    ],
-    "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
-    "note": "Update of the 11:30 earthquake post; red wave line at user's request",
-    "image": "cards/2026-12-24/1138-7.jpg",
-    "status": "published",
-    "media_id": "18141903874655410",
-    "permalink": "https://www.instagram.com/p/DhUeGt9DVr6/"
-  }
+ {
+  "date": "2026-12-24",
+  "time": "10:07",
+  "headline": "Rail link to north cut off",
+  "layout": "L6",
+  "sources": [
+   "Prothom Alo",
+   "Rising BD",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/district/99bgtvpfs3",
+   "https://www.risingbd.com/bangladesh/news/677168",
+   "https://www.dailyamardesh.com/bangladesh/rajshahi/amd10hnw4u8la"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-24/1007-1.jpg",
+  "status": "published",
+  "media_id": "18104223296218635",
+  "permalink": "https://www.instagram.com/p/DhUTqEijOu0/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "10:10",
+  "headline": "Aide says Hasina will return by land on Saturday",
+  "layout": "L3",
+  "sources": [
+   "The Guardian",
+   "BBC",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+   "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+   "https://www.risingbd.com/international/news/677169"
+  ],
+  "photo_credit": "AFP via Getty Images / BBC",
+  "status": "held"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "10:32",
+  "headline": "Students get new textbooks early as about 31 crore free books go out for 2027",
+  "layout": "L9",
+  "sources": [
+   "Dhaka Post",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.dhakapost.com/education/507635",
+   "https://www.channelionline.com/prime-minister-inaugurates-book-distribution-festival/"
+  ],
+  "photo_credit": "Dhaka Post",
+  "image": "cards/2026-12-24/1032-2.jpg",
+  "status": "published",
+  "media_id": "17918058093595995",
+  "permalink": "https://www.instagram.com/p/DhUWf5ZFK15/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "10:56",
+  "headline": "Bangladesh set to sign deal with China to buy J-10CE fighter jets",
+  "layout": "L14",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/foreign-policy/bangladesh-china-sign-deal-j-10ce-fighter-jet-procurement-today-1641706",
+   "https://en.prothomalo.com/bangladesh/lr5izs9z1d"
+  ],
+  "photo_credit": "颐园居 / Wikimedia Commons, CC BY-SA 4.0",
+  "image": "cards/2026-12-24/1056-3.jpg",
+  "status": "published",
+  "media_id": "18449110009182263",
+  "permalink": "https://www.instagram.com/p/DhUZP4zj8nL/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "11:30",
+  "headline": "Earthquake jolts Dhaka and other parts of country",
+  "layout": "L4",
+  "sources": [
+   "The Daily Star",
+   "Dhaka Post",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431",
+   "https://www.dhakapost.com/national/507654",
+   "https://www.risingbd.com/national/news/677184"
+  ],
+  "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
+  "image": "cards/2026-12-24/1130-5.jpg",
+  "status": "published",
+  "media_id": "18112629662632311",
+  "permalink": "https://www.instagram.com/p/DhUdNGvFcL2/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "11:31",
+  "headline": "Earthquake jolts Dhaka and other parts of country (red wave design)",
+  "layout": "L4",
+  "sources": [
+   "The Daily Star",
+   "Dhaka Post",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431",
+   "https://www.dhakapost.com/national/507654",
+   "https://www.risingbd.com/national/news/677184"
+  ],
+  "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
+  "note": "User-requested redesign of the 11:30 post",
+  "image": "cards/2026-12-24/1131-6.jpg",
+  "status": "published",
+  "media_id": "18121031090600443",
+  "permalink": "https://www.instagram.com/p/DhUdToGoYFH/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "11:38",
+  "headline": "5.1 magnitude quake felt in Dhaka, centred in Mymensingh region",
+  "layout": "L2",
+  "sources": [
+   "NCS India",
+   "EMSC",
+   "GFZ",
+   "Dhaka Post",
+   "Rising BD"
+  ],
+  "links": [
+   "https://riseq.seismo.gov.in/riseq/earthquake",
+   "https://www.seismicportal.eu",
+   "https://geofon.gfz.de",
+   "https://www.dhakapost.com/national/507654",
+   "https://www.risingbd.com/national/news/677184"
+  ],
+  "photo_credit": "Nayeemibnmatiur / Wikimedia Commons, CC BY-SA 4.0",
+  "note": "Update of the 11:30 earthquake post; red wave line at user's request",
+  "image": "cards/2026-12-24/1138-7.jpg",
+  "status": "published",
+  "media_id": "18141903874655410",
+  "permalink": "https://www.instagram.com/p/DhUeGt9DVr6/"
+ },
+ {
+  "date": "2026-12-24",
+  "time": "12:08",
+  "headline": "Bangladesh signs deal with China to buy 20 J-10CE fighter jets",
+  "layout": "L7",
+  "sources": [
+   "Dhaka Post",
+   "Amar Desh",
+   "Jago News 24"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/507658",
+   "https://www.dailyamardesh.com/national/amd2z1gw6epcm",
+   "https://www.jagonews24.com/national/news/1193375"
+  ],
+  "photo_credit": "via Amar Desh",
+  "image": "cards/2026-12-24/1208-8.jpg",
+  "status": "published",
+  "media_id": "18359755693271903",
+  "permalink": "https://www.instagram.com/p/DhUhe4YlMAz/"
+ }
 ]

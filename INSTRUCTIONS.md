@@ -27,7 +27,7 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
   Run `python3 tools/check_repeat.py <3-5 keywords>` for every story, when choosing it and again right before publishing
   (use the distinctive names: place, person, object, e.g. `darshana freight`). Exit 1 = read every match; if any is the
   same story, drop it and pick another. Exit 2 = do not post.
-- `pip install -q "rembg[cpu]"` only if you will use a cut-out layout (L12, L13, L18, L20, L21).
+- `pip install -q "rembg[cpu]"` only if you will use a cut-out layout (L12, L13, L18, L20, L21, L24).
 - Logo: `assets/logo-white.png` (white; on light backgrounds use CSS `filter:invert(1) hue-rotate(180deg)`). ~96px.
 - Instagram: account id `17841425414075098`, Graph API `https://graph.facebook.com/v21.0`.
   The access token is injected automatically by the network proxy for graph.facebook.com: just call the API,
@@ -56,6 +56,13 @@ International:
   (and ...q=site:reuters.com+world+when:1d...). If the Reuters article itself cannot be opened, confirm the facts
   in two other reports (e.g. Al Jazeera, BBC, a Bangladeshi outlet) and cite those as Source; cite Reuters only if
   you read its text.
+Sports (all tested 24 Dec 2026, normal curl):
+- Cricket: https://www.espncricinfo.com/rss/content/story/feeds/25.xml (Bangladesh), .../feeds/0.xml (world),
+  https://feeds.bbci.co.uk/sport/cricket/rss.xml
+- La Liga: https://feeds.bbci.co.uk/sport/football/spanish-la-liga/rss.xml and https://www.theguardian.com/football/laligafootball/rss
+- Champions League: https://feeds.bbci.co.uk/sport/football/champions-league/rss.xml and https://www.theguardian.com/football/championsleague/rss
+- Messi: https://www.theguardian.com/football/lionel-messi/rss
+- General: https://www.thedailystar.net/sports/rss.xml, https://www.tbsnews.net/sports/rss.xml, https://feeds.bbci.co.uk/sport/football/rss.xml
 Discovery backup (any outlet): https://news.google.com/rss/search?q=Bangladesh+when:1d&hl=en&gl=BD&ceid=BD:en
 (Google News may rate-limit; do not hammer it). Many other BD sites (Somoy, Jamuna, Kaler Kantho, Jugantor,
 bdnews24, Dhaka Tribune, New Age...) block automated reading; use them only if a page actually opens.
@@ -65,6 +72,14 @@ the freshest first. Rank by impact and by how many outlets cover it. Mostly Bang
 politics, crime/justice; also major international news affecting Bangladesh, sports, entertainment and
 feel-good stories. A story already in posted.json may only come back if there is a real NEW development
 (new numbers, arrest, verdict, decision) - then the card is about that development.
+SPORTS FOCUS (user's request): check the sports feeds in every run and give special coverage to
+(1) Bangladesh cricket, men and women, (2) La Liga, (3) the Champions League, (4) Lionel Messi's matches, records and awards.
+Cover final results, match-day announcements (big matches only, on the match day or the day before), squads, records,
+awards. At most 1 sports post per run, unless two big results land together. Sports posts count towards the day's 20
+but not towards the 1-in-4 international limit. No match, no post: never fill with rumours or transfer gossip.
+Results: publish only after full time / end of play, with score, scorers and minutes matching in two reports.
+Fixtures: confirm date and kick-off in two reports and give the time in Bangladesh time (BST, UTC+6; mind the date change).
+One card per match result; an announcement and the later result of the same match are not a repeat.
 Pick 1-2 extra candidates so that N can be published even if one is HELD.
 
 ## 2. Verify
@@ -134,7 +149,7 @@ and any errors or skipped stories.
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 21 layouts
+## The 24 layouts (L22-L24 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -156,3 +171,7 @@ and any errors or skipped stories.
  L19. CENTRED STACK OVER MOODY PHOTO (Nutshell "Salt, Silicon and the Ganges") - big-picture stories, environment, rivers, climate, long-term issues. Full-bleed moody photo with a deep blue tint (multiply #0b2a7a at .5) and vignette. Logo centred top. Headline centred in the middle: white Inter 800 caps, one or two words per line, ~92px, line-height 1.0, 4 lines. Centred Inter 500 26px dek near the bottom, 2 lines. Centred small source + credit lines under it.
  L20. SKY PHOTO + CAPS HEADLINE + PERSON CUT-OUT (Sozoo "company-based bus services") - city services, transport, public announcements by an official. Full-bleed bright photo of the thing/place (bus, road, building) with blue sky at top; a soft blue gradient at the top for text. Logo top-left (white); top-right "FROM: <OUTLET>" (Inter 500 20px white, bold outlet). Centred Archivo Black caps headline ~70px, line-height .95, white with key phrases in light blue #9cc3ff, 4 lines. The official as a cut-out bottom-right (~55% height). A curved white SVG arrow pointing from near the headline to the object. Tiny photo credit bottom-left.
  L21. OBJECT CUT-OUT OVER GIANT NUMBER (Sozoo "20 J-10CE jets", saved by the user) - deals, purchases, launches, deliveries: a striking object (jet, ship, train, vehicle, machine, product) plus one key number. Background: white at the top blending into a soft light-blue cloudy sky (real sky photo, faded) from about 40% down. Logo top-left (black); top-right two right-aligned lines: date (Inter 500 22px) and "FROM: <OUTLET>" (Inter 500 20px, bold outlet). Centred Archivo Black caps headline from top ~260px, ~66px, line-height .95, letter-spacing -2px, 4 lines, black with the key phrases (amount, object name) in blue #1d4ed8. Behind the object: the key number in extra-wide heavy type (Archivo Black or Inter 900, ~480px tall, stretched with transform:scaleX(1.3-1.5) to ~85% card width), centred at about 55% height, vertical gradient #1d4ed8 at the top fading to light blue/transparent at the bottom. In front: the object as a clean background-removed CUT-OUT from a real photo, ~90% card width, diagonal if possible, overlapping the lower half of the number so the number stays readable. Small hand-drawn curved black arrow (SVG path, 6px stroke) from under the headline to the number/object. Leave calm sky at the bottom; tiny photo credit bottom-left (dark text). No ad strip or sponsor banner. The number must be a verified fact. Headline 8-12 words.
+ L22. SPORTS RESULT (Barcelona full-time post, saved by the user) - final scores, football or cricket. Full-bleed real match photo of the winning side celebrating or the key player, faces in the upper half and kept clear; dark navy gradient over the bottom 45%. Logo top-left; competition name top-right (Inter 700 caps 22px). At about 72% height a giant centred score, e.g. "0 - 3", in a heavy display serif (Playfair Display 900, ~270px, thin small dash) in light blue #5b9bff, home team first; official team crests (~90px) left and right of it (no crest available: team name in Inter 800 caps). Under each crest that team's scorers with minutes (Inter 500 22px). Below the score, centred "FULL TIME" (Playfair 900 caps ~64px, light blue) and one white Inter 600 line, 26px, saying what the result means. Cricket: the two totals instead (e.g. "245/7" and "198", ~150px) with team names and overs, and "BANGLADESH WON BY 47 RUNS" in place of FULL TIME. Bottom: source + date left, photo credit right.
+ L23. SPORTS ACHIEVEMENT COLLAGE (Messi award post, saved by the user) - awards, records, milestones, career moments, big ceremonies. Deep navy #03122b background. Top ~330px: logo top-left, date top-right, headline in Inter 900 caps ~66px, 2-3 lines, white with the award/record in light blue. Below, an asymmetric grid of 4-5 REAL photos of the same event with 28px navy gaps and margins, square corners: left column (~58% width) two large photos, right column (~34%) two or three smaller ones, column tops staggered by ~60px. Largest photo = the person with the trophy or key moment. Every photo needs a known source; fewer than 4 good photos: use 3, or choose L10. Bottom: source left, photo credits right. Headline 5-9 words.
+ L24. SPORTS MATCH-DAY ANNOUNCEMENT (Barcelona "match day" poster, saved by the user) - upcoming matches, squads, finals, series openers. Near-black background with vertical light streaks: blue #1d4ed8 on the left, white/ice blue on the right (no red). Two large, moody, side-lit close-ups of the key player of each side as cut-outs, left and right, darkened and fading into black at the inner edges; optionally one smaller full figure (captain or star) as a cut-out centred in front, lower half. Centred between the faces from top ~190px a stacked headline in Playfair Display 900 caps, white, ~92px, line-height .95, 1 word per line, 3-4 lines (e.g. "MATCH / DAY" or "EL / CLASICO / TONIGHT"). Bottom centre: both official crests side by side (~95px) and one spaced caps line (Inter 600 24px): "MATCHDAY | COMPETITION | DATE | TIME (BD)". Logo top-left; tiny source + photo credits at the very bottom. Real photos only: never change a player's face, body or shirt, and never use a club's own poster as the photo.
+ Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

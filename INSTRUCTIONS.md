@@ -25,14 +25,34 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
   never add or print a token. Check quota first:
   `GET /17841425414075098/content_publishing_limit?fields=config,quota_usage` (limit 100 per 24h). Use `curl -g`.
 
-## 1. Collect news (curl with a browser User-Agent)
-- https://www.thedailystar.net/rss.xml and https://www.thedailystar.net/frontpage/rss.xml
-- https://www.tbsnews.net/top-news/rss.xml
-- https://en.prothomalo.com/feed/
-- https://www.dailyamardesh.com/feed (Bangla - translate)
-- Also section pages (bangladesh, business, world, sports, entertainment) if needed.
+## 1. Collect news (curl with a browser User-Agent; these feeds were tested and work)
+Bangladesh - English:
+- The Daily Star: https://www.thedailystar.net/rss.xml and https://www.thedailystar.net/frontpage/rss.xml
+- The Business Standard: https://www.tbsnews.net/top-news/rss.xml
+- Prothom Alo English: https://en.prothomalo.com/feed/
+Bangladesh - Bangla (translate faithfully):
+- Prothom Alo: https://www.prothomalo.com/feed/
+- TBS Bangla: https://www.tbsnews.net/bangla/rss.xml
+- Amar Desh: https://www.dailyamardesh.com/feed
+- Jago News 24: https://www.jagonews24.com/rss/rss.xml (article pages may block bots; then verify via other outlets)
+- Dhaka Post: https://www.dhakapost.com/rss/rss.xml
+- Rising BD: https://www.risingbd.com/rss/rss.xml
+- Channel i: https://www.channelionline.com/feed/
+- BBC Bangla: https://feeds.bbci.co.uk/bengali/rss.xml
+International:
+- Al Jazeera: https://www.aljazeera.com/xml/rss/all.xml
+- BBC News: https://feeds.bbci.co.uk/news/world/asia/rss.xml and https://feeds.bbci.co.uk/news/world/rss.xml
+- Reuters (no open feed; reuters.com blocks bots): find headlines with Google News RSS
+  https://news.google.com/rss/search?q=site:reuters.com+Bangladesh+when:1d&hl=en&gl=BD&ceid=BD:en
+  (and ...q=site:reuters.com+world+when:1d...). If the Reuters article itself cannot be opened, confirm the facts
+  in two other reports (e.g. Al Jazeera, BBC, a Bangladeshi outlet) and cite those as Source; cite Reuters only if
+  you read its text.
+Discovery backup (any outlet): https://news.google.com/rss/search?q=Bangladesh+when:1d&hl=en&gl=BD&ceid=BD:en
+(Google News may rate-limit; do not hammer it). Many other BD sites (Somoy, Jamuna, Kaler Kantho, Jugantor,
+bdnews24, Dhaka Tribune, New Age...) block automated reading; use them only if a page actually opens.
+Also section pages of the outlets above if needed.
 Pick stories published or updated since the last published post (8:05 run: since about 9 PM last night),
-the freshest first. Rank by impact and by how many outlets cover it. Prefer Bangladesh national news, economy,
+the freshest first. Rank by impact and by how many outlets cover it. Mostly Bangladesh news; international stories (Al Jazeera, BBC, Reuters) at most about 1 in 4 posts, preferring ones that matter to Bangladeshi readers. Prefer Bangladesh national news, economy,
 politics, crime/justice; also major international news affecting Bangladesh, sports, entertainment and
 feel-good stories. A story already in posted.json may only come back if there is a real NEW development
 (new numbers, arrest, verdict, decision) - then the card is about that development.

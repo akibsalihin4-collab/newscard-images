@@ -19,5 +19,23 @@
     "status": "published",
     "media_id": "18104223296218635",
     "permalink": "https://www.instagram.com/p/DhUTqEijOu0/"
+  },
+  {
+    "date": "2026-12-24",
+    "time": "10:10",
+    "headline": "Aide says Hasina will return by land on Saturday",
+    "layout": "L3",
+    "sources": [
+      "The Guardian",
+      "BBC",
+      "Rising BD"
+    ],
+    "links": [
+      "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+      "https://www.risingbd.com/international/news/677169"
+    ],
+    "photo_credit": "AFP via Getty Images / BBC",
+    "status": "held"
   }
 ]

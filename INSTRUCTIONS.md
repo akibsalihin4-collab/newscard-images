@@ -18,6 +18,12 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
   If you cannot get push access, still make the cards and send them to the user, but publish nothing
   and say in the final message that the repo could not be attached.
 - Read `posted.json` (list of everything already published or held). Never repeat a story in it.
+- ALWAYS also check the live Instagram feed, because posted.json does not contain everything (some posts are made
+  outside these runs): `curl -sg "https://graph.facebook.com/v21.0/17841425414075098/media?fields=id,timestamp,caption,permalink&limit=50"`.
+  Read the captions BEFORE choosing stories, and fetch the feed again right before EVERY publish. Never post a story
+  that is already there, even with different wording, photo or layout. Only a real NEW development may come back
+  (see section 1), and the card must then be about that development. If the feed cannot be read, publish nothing
+  and report the error.
 - `pip install -q "rembg[cpu]"` only if you will use a cut-out layout (L12, L13, L18, L20).
 - Logo: `assets/logo-white.png` (white; on light backgrounds use CSS `filter:invert(1) hue-rotate(180deg)`). ~96px.
 - Instagram: account id `17841425414075098`, Graph API `https://graph.facebook.com/v21.0`.
@@ -108,7 +114,7 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
    caption "Posted: <headline>" + permalink.
 If any API step fails: retry once; if it still fails, do not loop - send the card to the user as
 "NOT posted (error: <message>)" so they can post it by hand, and continue with the next card.
-Never post the same image twice (check posted.json before publishing).
+Never post the same image or story twice (check posted.json AND the live Instagram feed before publishing, see section 0).
 
 ## 7. Finish
 Send ONE push notification only if something was posted or held (PushNotification tool via ToolSearch "select:PushNotification" if available) and end

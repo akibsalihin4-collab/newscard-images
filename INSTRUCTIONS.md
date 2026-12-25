@@ -148,10 +148,18 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
    -> creation id. Poll `GET /<creation id>?fields=status_code` until FINISHED (max ~2 min).
 5. `POST /17841425414075098/media_publish` with `creation_id=<id>` -> media id;
    `GET /<media id>?fields=permalink`.
+5b. ALSO post the same card to the user's Facebook Page "Insight ডকুমেন্টারি" (page id 1427873580419744), right
+   after the Instagram publish. Page posts must be made with a PAGE token, fetched and used inside ONE bash command,
+   never printed, echoed, logged, written to a file or committed:
+   `PT=$(curl -sg "https://graph.facebook.com/v21.0/1427873580419744?fields=access_token" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('access_token',''))"); curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/photos" --data-urlencode "url=<raw url>" --data-urlencode "message=<same caption>" --data-urlencode "access_token=$PT"`
+   -> {"id","post_id"}. Facebook link: https://www.facebook.com/<post_id>. If it fails, retry once; if it still
+   fails, the Instagram post stands - note "fb_error" in posted.json and mention it in the message to the user.
+   Before posting, the FB Page must not already have this story (GET /1427873580419744/posts?fields=message&limit=25
+   with the same PT pattern if needed).
 6. Append to posted.json: {"date","time","headline","layout","sources","links","photo_credit",
-   "status":"published","media_id","permalink"} and commit/push.
+   "status":"published","media_id","permalink","fb_post_id","fb_link"} and commit/push.
 7. Send the card PNG to the user with SendUserFile (status "proactive", display "render"),
-   caption "Posted: <headline>" + permalink.
+   caption "Posted: <headline>" + Instagram permalink + Facebook link.
 If any API step fails: retry once; if it still fails, do not loop - send the card to the user as
 "NOT posted (error: <message>)" so they can post it by hand, and continue with the next card.
 Never post the same image or story twice (check posted.json AND the live Instagram feed before publishing, see section 0).

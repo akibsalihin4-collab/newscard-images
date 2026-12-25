@@ -16,8 +16,12 @@ on top of the normal daily news cards. Work fully on your own and do not ask que
   - Synthesise each sentence separately (better pacing, easier sync):
     `from kokoro_onnx import Kokoro; k=Kokoro("kokoro-v1.0.onnx","voices-v1.0.bin");
     samples,sr=k.create(text, voice=VOICE, speed=0.95, lang=LANG)` and write with soundfile.
-  - DOCUMENTARY_VOICE: am_michael (lang en-us). Other approved voices: bm_george (en-gb), af_heart (en-us).
-    Use whatever voice this line names.
+  - DOCUMENTARY_VOICES (the user's choice): TWO narrators, am_michael (male) and af_heart (female), both
+    lang en-us. Use both in every video as a two-host documentary: Michael narrates the main story; Heart
+    takes alternating sections (roughly 40-50% of the lines), e.g. the facts/numbers or the other side and
+    the "what would help" part, and the hook can be split between them. Switch speaker at sentence or
+    section boundaries, never mid-sentence, and leave a pause of about 0.3 s between speakers. Do not use any
+    other voice.
   - Fallback if Kokoro fails: Piper en_US-ryan-high
     (https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high/en_US-ryan-high.onnx + .onnx.json).
 
@@ -47,7 +51,8 @@ politics: present each side's position fairly and with sources. Never attack a n
   4. The other side or the complications.
   5. What would help, from expert or official proposals.
   6. A closing question to the viewer.
-- Save the script as docs/<YYYY-MM-DD>/script.md with a sources list.
+- Mark every line with its speaker ([MICHAEL] or [HEART]). Save the script as docs/<YYYY-MM-DD>/script.md
+  with a sources list.
 
 ## 4. Visual style (match the user's two earlier videos)
 The model videos are on the IG feed, in reels from 21-22 Dec 2026:

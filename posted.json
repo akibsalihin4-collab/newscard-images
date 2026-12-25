@@ -971,5 +971,26 @@
   "status": "published",
   "media_id": "18421839202091549",
   "permalink": "https://www.instagram.com/p/DhX9arTDYuI/"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "20:12",
+  "headline": "Hasina to return on 28 December, says Awami League",
+  "layout": "L15",
+  "layout_reason": "a person in the news with a sharp close-up portrait",
+  "palette": "P3",
+  "palette_reason": "tense, very big political news",
+  "sources": [
+   "Oneindia",
+   "BBC"
+  ],
+  "links": [
+   "https://www.oneindia.com/international/sheikh-hasina-to-return-to-bangladesh-on-december-28-awami-league-calls-supporters-to-india-border-8300087.html",
+   "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o"
+  ],
+  "photo_credit": "File photo: AFP via Getty Images",
+  "note": "HELD: names a person convicted in court, and reports differ on the date and route",
+  "image": "cards/2026-12-25/2012-20.jpg",
+  "status": "held"
  }
 ]

@@ -177,7 +177,7 @@ keep it for genuinely bad or major news so it stands out. Still no yellow or ora
 
 
 ## COLOUR PALETTES (from the user, 25 Dec 2026 - overrides any colour rule below, including "no orange/red")
-Every card uses exactly ONE of these three palettes (photos always stay in natural colours, never tinted):
+Every card uses exactly ONE of these four palettes (photos always stay in natural colours, never tinted):
 - P1 BLUE (default/original): white #ffffff, blue #1d4ed8 (solid) / #5b9bff (light, on dark) / #6fa8dc (sky panel),
   black #0a0a0a.
 - P2 WARM INK: charcoal #1C1C1E, orange #FF5A1F (accent), stone #D8D4CC, off-white #F0EEE9.
@@ -187,12 +187,21 @@ Every card uses exactly ONE of these three palettes (photos always stay in natur
 - P3 RED MONO: red #FF3400 (accent), black #212121, grey #606060 (secondary text/rules), light grey #DEDEDE
   (light background/panels). Use for BAD news (deaths, disasters, accidents, violence, crime, crises) and BIG
   breaking news; a "BREAKING" tag in #FF3400 is allowed.
+- P4 GREEN NIGHT (added 25 Dec 2026): near-black #0F0F0F, charcoal #202020, lime green #5DD62C (accent),
+  forest green #337418 (secondary accent/panels), off-white #F8F8F8 (text / light background).
+  Dark cards: #0F0F0F/#202020 background or dark gradient, #F8F8F8 text, #5DD62C key words/tags, #337418 rules,
+  panels or a soft green glow. Light cards: #F8F8F8 background, #0F0F0F text, #337418 key words (lime #5DD62C only
+  on dark, it is too light on white). Good for environment, climate, agriculture, nature, rivers, forests,
+  renewable energy, health/wellness, technology/startups, positive growth and success stories, cricket/football
+  on grass when P2 does not suit.
 Choosing the palette (from the user, 25 Dec 2026): ANALYSE each story's tone and subject first, then pick the
 palette that fits it - the story decides, not rotation:
 - P3 RED MONO when the news is bad, tragic, dangerous or alarming (deaths, accidents, disasters, attacks, violence,
   crime, war, crisis, emergencies) or very big breaking news.
 - P2 WARM INK when it is energetic, human or lively: sports, entertainment, culture, lifestyle, festivals,
   business/market moves, achievements, feel-good stories, profiles.
+- P4 GREEN NIGHT when it is about nature, environment, climate, farming, green energy, health, tech/startups or
+  growth and positive progress.
 - P1 BLUE when it is calm, official or informational: government decisions, policy, diplomacy, economy data,
   education, technology, science, weather, infrastructure, general updates.
 If a story fits two, pick by its strongest feeling (e.g. a sports star's death -> P3). Also make the palette suit

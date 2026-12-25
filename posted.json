@@ -825,5 +825,28 @@
   "status": "published",
   "media_id": "18081548717781978",
   "permalink": "https://www.instagram.com/p/DhXknzfDjMB/"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "16:58",
+  "headline": "SWAT police deployed at Dhaka airport, with prison vans on standby",
+  "layout": "L14",
+  "layout_reason": "national security story with a sharp wide photo of the scene",
+  "palette": "P3",
+  "palette_reason": "tense, alarming security situation",
+  "sources": [
+   "Dhaka Post",
+   "Ajker Patrika"
+  ],
+  "links": [
+   "https://www.dhakapost.com/aviation/507928",
+   "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpqmzk8w9o8e"
+  ],
+  "photo_credit": "via Dhaka Post",
+  "note": "L14 also used at 11:00; best fit for a wide photo at native size",
+  "image": "cards/2026-12-25/1658-15.jpg",
+  "status": "published",
+  "media_id": "18186269029456314",
+  "permalink": "https://www.instagram.com/p/DhXniTiDwqr/"
  }
 ]

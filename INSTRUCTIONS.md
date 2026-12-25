@@ -151,6 +151,16 @@ with a short Bangla message: "<time> এ <N>টা খবর Instagram এ প�
 then "অনুমোদনের অপেক্ষায়:" for held cards (say "পোস্ট করতে চাইলে এখানে লিখো: post <নম্বর>"),
 and any errors or skipped stories.
 
+
+## PHOTO COLOUR RULE (from the user, 25 Dec 2026 - overrides anything below)
+Keep every photo in its NATURAL colours. Never turn a photo blue: no blue duotone, no blue tint, no blue
+multiply/screen/overlay blend, no blue colour filter. For text readability use only NEUTRAL dark gradients
+(black/near-black, e.g. rgba(0,0,0,.x) or #0a0a0a), never a blue-tinted gradient over the photo. Blue stays only in
+TEXT accents, rules, tags, arrows and flat background panels (e.g. L5's sky-blue panel), never on the photo itself.
+Where a layout below says duotone/tint/blue gradient on the photo, use the natural-colour photo with a dark neutral
+gradient instead (L1, L4, L5 photo, L13 left photo, L17, L19 and any similar layout). Grayscale is allowed only where
+the layout is meant to be black-and-white (L3, L10).
+
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
 - Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.

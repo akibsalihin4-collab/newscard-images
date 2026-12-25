@@ -944,5 +944,32 @@
   "status": "published",
   "media_id": "18087327503719636",
   "permalink": "https://www.instagram.com/p/DhX1YtXEX5q/"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "20:10",
+  "headline": "BNP leader killed in clash over reopening of a Chattogram mosque",
+  "layout": "L11",
+  "layout_reason": "serious story with one landscape scene photo; serif headline on a dark panel keeps the photo at native size",
+  "palette": "P3",
+  "palette_reason": "death and violent clash: bad breaking news",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "bdnews24.com",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/district/lkny1xwj7h",
+   "https://www.tbsnews.net/bangladesh/bnp-leader-killed-ctg-2-mp-among-over-50-hurt-fatikchhari-mosque-clash-section-144",
+   "https://bdnews24.com/bangladesh/mydmedezza",
+   "https://www.dhakapost.com/national/507964"
+  ],
+  "photo_credit": "via Amar Desh",
+  "note": "One death and at least 50 injured match in four outlets; accounts of who started it differ, so no side is blamed",
+  "image": "cards/2026-12-25/2009-19.jpg",
+  "status": "published",
+  "media_id": "18421839202091549",
+  "permalink": "https://www.instagram.com/p/DhX9arTDYuI/"
  }
 ]

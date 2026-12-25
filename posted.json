@@ -843,10 +843,32 @@
    "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpqmzk8w9o8e"
   ],
   "photo_credit": "via Dhaka Post",
-  "note": "L14 also used at 11:00; best fit for a wide photo at native size",
+  "note": "deleted by user; replaced by redesign 18128122133470623",
   "image": "cards/2026-12-25/1658-15.jpg",
-  "status": "published",
+  "status": "deleted",
   "media_id": "18186269029456314",
   "permalink": "https://www.instagram.com/p/DhXniTiDwqr/"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "17:15",
+  "headline": "SWAT police deployed outside the arrival terminal",
+  "layout": "L2",
+  "palette": "P1",
+  "layout_reason": "one key number (4 prison vans); only a soft video-grab exists of the scene, so a type-led layout with a smaller photo band",
+  "palette_reason": "official security measure, calm informational; breaks a run of P3",
+  "sources": [
+   "Ajker Patrika",
+   "Views Bangladesh"
+  ],
+  "links": [
+   "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpqmzk8w9o8e",
+   "https://viewsbangladesh.com/swat-deployed-at-dhaka-airport-prison-vans-kept-on-standby/"
+  ],
+  "photo_credit": "File photo, Ajker Patrika",
+  "image": "cards/2026-12-25/swat-v2.jpg",
+  "status": "published",
+  "media_id": "18128122133470623",
+  "permalink": "https://www.instagram.com/p/DhXpNjXDWG9/"
  }
 ]

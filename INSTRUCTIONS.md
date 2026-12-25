@@ -164,10 +164,26 @@ the layout is meant to be black-and-white (L3, L10).
 
 ## RED ACCENT RULE (from the user, 25 Dec 2026 - overrides "no red" anywhere below)
 Normal palette stays white, blue and black. For BAD news (deaths, disasters, violence, attacks, accidents, crime,
-crises) or BIG breaking news, you MAY use red instead of blue as the accent: #dc2626 (solid) / #f87171 (light, on dark).
+crises) or BIG breaking news, you MAY use red instead of blue as the accent: #FF3400 (palette P3).
 Use red only for text accents, key words, tags, rules, dots, arrows or a "BREAKING" label - never tint the photo red
 (photos stay natural colours). One accent colour per card (red OR blue, not both). Not every serious story needs red:
 keep it for genuinely bad or major news so it stands out. Still no yellow or orange.
+
+
+## COLOUR PALETTES (from the user, 25 Dec 2026 - overrides any colour rule below, including "no orange/red")
+Every card uses exactly ONE of these three palettes (photos always stay in natural colours, never tinted):
+- P1 BLUE (default/original): white #ffffff, blue #1d4ed8 (solid) / #5b9bff (light, on dark) / #6fa8dc (sky panel),
+  black #0a0a0a.
+- P2 WARM INK: charcoal #1C1C1E, orange #FF5A1F (accent), stone #D8D4CC, off-white #F0EEE9.
+  Light cards: #F0EEE9 background, #1C1C1E text, #FF5A1F key words/tags, #D8D4CC panels/rules.
+  Dark cards: #1C1C1E background or dark gradient, #F0EEE9 text, #FF5A1F accent. Good for economy, business,
+  culture, features, sport, politics.
+- P3 RED MONO: red #FF3400 (accent), black #212121, grey #606060 (secondary text/rules), light grey #DEDEDE
+  (light background/panels). Use for BAD news (deaths, disasters, accidents, violence, crime, crises) and BIG
+  breaking news; a "BREAKING" tag in #FF3400 is allowed.
+Rules: one palette per card, never mix accents. Vary palettes across the feed (do not use the same palette on more
+than 3 posts in a row, except P3 when several bad-news stories come together). Record "palette" in posted.json.
+Keep enough contrast: on photos, text sits on a dark neutral gradient. Still no yellow.
 
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.

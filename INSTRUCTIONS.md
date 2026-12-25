@@ -195,6 +195,20 @@ Keep enough contrast: on photos, text sits on a dark neutral gradient. Still no 
   photo of the same player/team/match from another outlet or Wikimedia Commons before settling. Do not upscale a
   small image and do not sharpen it artificially.
 
+
+## SHARP IMAGE RULE (from the user, 25 Dec 2026 - applies to EVERY card, strictest for sports)
+Every card must use a SHARP, high-quality real photo. Before using any photo:
+1. Always fetch the largest original (section 4 tricks). Check its pixel size with PIL.
+2. Minimum: the part of the photo you show must be at least as many pixels as it fills on the card (no upscaling).
+   A full-bleed 1080x1350 card needs a source that covers 1080x1350 after cropping (e.g. a landscape photo needs
+   about 2000px+ width to fill a portrait card without upscaling). Sports: prefer 2000px+ originals.
+3. Look at a 100% crop of the face/main subject (crop it with PIL and Read it): reject if blurry, out of focus,
+   motion-blurred, noisy, heavily compressed (blocky), or a screenshot/collage.
+4. If the story's own photo fails, look for a sharper real photo of the same subject (other outlets' originals,
+   agency photos republished by the outlets, Wikimedia Commons). Pick sharpness over a slightly better moment.
+5. If nothing sharp enough exists, choose a layout where the photo fills a smaller area (e.g. L3, L5, L11, L14)
+   instead of stretching a small image full-bleed. Never upscale or artificially sharpen.
+
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
 - Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.

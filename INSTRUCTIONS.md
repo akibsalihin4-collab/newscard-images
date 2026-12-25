@@ -270,6 +270,28 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Final check before publishing: view the finished card at full size; if the photo looks dull, soft or ugly, go
   back and find a better one.
 
+
+## VIRAL NEWS -> REEL (from the user, 25 Dec 2026)
+When a story is VIRAL (widely shared video/social clip that 2+ real outlets are reporting on), also make it as an
+Instagram REEL (and the same video on the Facebook Page). Rules:
+- NEVER re-upload someone else's video (other pages', outlets', TV channels' or private people's footage, with or
+  without their watermark): it is copyright infringement, gets the page strikes and can kill monetisation. Do not
+  download videos from Facebook/Instagram/TikTok/YouTube for reposting.
+- Instead build OUR OWN short reel (15-30 s, 1080x1920, 30 fps, H.264 + silent AAC track) like a motion news card:
+  4-6 text slides in the story's palette (hook headline -> what happened -> key facts/numbers -> official response
+  / what next -> our logo end slide), with gentle zoom and slide transitions (ffmpeg zoompan + xfade), optionally
+  using 1-2 REAL news photos/stills that outlets published (credited on the slide, e.g. "Photo: Prothom Alo").
+- Footage may be used only if it is clearly free to reuse: official government/ISPR/police press-release videos
+  released for media use, or Creative Commons video with attribution. Credit it on screen.
+- All verification, HOLD and victim-protection rules still apply (no victims, minors, bodies, no identifying a
+  sexual-violence survivor). No music (copyright).
+- Publish: host the mp4 in this repo (cards/<date>/<HHMM>-<N>.mp4, keep it under ~15 MB), then
+  POST /17841425414075098/media with media_type=REELS, video_url=<raw url>, caption=<caption>, share_to_feed=true;
+  poll status_code until FINISHED (videos take 30-120 s), then media_publish. Facebook Page: with the page token
+  (same PT pattern as 5b), POST https://graph-video.facebook.com/v21.0/1427873580419744/videos with
+  file_url=<raw url>, description=<caption>. Log "type":"reel" in posted.json. A reel counts as one of the run's posts.
+- If the viral story is not verified by two real outlets, do not post it.
+
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
 - Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.

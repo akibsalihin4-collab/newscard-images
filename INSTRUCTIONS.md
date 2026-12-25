@@ -158,8 +158,8 @@ multiply/screen/overlay blend, no blue colour filter. For text readability use o
 (black/near-black, e.g. rgba(0,0,0,.x) or #0a0a0a), never a blue-tinted gradient over the photo. Blue stays only in
 TEXT accents, rules, tags, arrows and flat background panels (e.g. L5's sky-blue panel), never on the photo itself.
 Where a layout below says duotone/tint/blue gradient on the photo, use the natural-colour photo with a dark neutral
-gradient instead (L1, L4, L5 photo, L13 left photo, L17, L19 and any similar layout). Grayscale is allowed only where
-the layout is meant to be black-and-white (L3, L10).
+gradient instead (L1, L4, L5 photo, L13 left photo, L17, L19 and any similar layout). Black-and-white (grayscale): see the
+B&W RULE below.
 
 
 ## RED ACCENT RULE (from the user, 25 Dec 2026 - overrides "no red" anywhere below)
@@ -184,6 +184,16 @@ Every card uses exactly ONE of these three palettes (photos always stay in natur
 Rules: one palette per card, never mix accents. Vary palettes across the feed (do not use the same palette on more
 than 3 posts in a row, except P3 when several bad-news stories come together). Record "palette" in posted.json.
 Keep enough contrast: on photos, text sits on a dark neutral gradient. Still no yellow.
+
+
+## B&W + SPORTS PHOTO RULE (from the user, 25 Dec 2026 - overrides every layout below, including L3 and L10)
+- NEVER make a photo black-and-white, EXCEPT for death news (a person's death / obituary / tribute). For those,
+  B&W is allowed (e.g. L10 portrait). Everything else keeps the photo's real, natural colours - L3 and L10 included.
+- SPORTS stories: always use a REAL, SHARP, high-resolution action or celebration photo in full natural colour
+  (ideally 1600px+ wide, in focus, no motion blur, no heavy compression, no watermark). Try the largest original
+  version from the outlet (see section 4 tricks); if only a soft/blurry/small image exists, find a sharper real
+  photo of the same player/team/match from another outlet or Wikimedia Commons before settling. Do not upscale a
+  small image and do not sharpen it artificially.
 
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.

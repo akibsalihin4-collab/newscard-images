@@ -239,6 +239,26 @@ Every card must use a SHARP, high-quality real photo. Before using any photo:
 5. If nothing sharp enough exists, choose a layout where the photo fills a smaller area (e.g. L3, L5, L11, L14)
    instead of stretching a small image full-bleed. Never upscale or artificially sharpen.
 
+
+## BEAUTIFUL PHOTO RULE (from the user, 25 Dec 2026 - together with the SHARP IMAGE RULE)
+Sharp is not enough: the photo must also look GOOD - high quality, well lit, well composed, eye-catching.
+- Spend real effort on the photo for every card. Look at 4-8 candidate photos before choosing, not just the first
+  one in the article: the article's lead image and its gallery images, the same story on 3-4 other outlets
+  (Prothom Alo, Daily Star, TBS, bdnews24, Dhaka Post, Jago News, Channel i, Somoy, Jamuna, Kaler Kantho, BSS, UNB,
+  Reuters/AFP/AP pictures republished by outlets), official handles' press photos, and Wikimedia Commons.
+- Prefer: professional news/agency photos; good light (daylight, golden hour, well-lit night); a clear main subject
+  (face, action, object) that is large in frame; strong emotion or action; clean background; vivid natural colour;
+  composition that leaves room for the headline.
+- Avoid: video screenshots, phone grabs, dull grey/overcast flat images, cluttered scenes with no clear subject,
+  tiny distant subjects, tilted/badly cropped shots, images with watermarks, text, logos or other pages' graphics,
+  collages, and the same generic file photo used again and again.
+- If the event's own photos are all poor, a better REAL photo of the same subject/place/person is acceptable
+  (label it "File photo" if it is not from the event). Never AI images.
+- Crop well: put the subject on a rule-of-thirds line, keep faces and hands uncut, and keep the important part away
+  from where text sits.
+- Final check before publishing: view the finished card at full size; if the photo looks dull, soft or ugly, go
+  back and find a better one.
+
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
 - Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.

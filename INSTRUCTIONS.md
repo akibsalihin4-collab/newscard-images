@@ -11,6 +11,13 @@ If there is truly no new important story since the last run, post fewer (even 0)
 Publish the first card as soon as it is ready; then about 25 minutes between posts (build the next card while you wait).
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
+
+## TRY THE NEW LAYOUTS (from the user, 25 Dec 2026)
+In the 14:05 run on 25 Dec 2026 (and, if it could not, the next run that day), at least ONE card must use one of the
+new layouts L34-L38. Pick the story that genuinely fits one of them (e.g. a match result -> L38, an award -> L35,
+a diplomacy/official statement -> L37, an event/launch -> L36, a crowd/fan moment -> L34). Do not force a layout on a
+story that does not fit; if none fits, say so in the final message. After 25 Dec, use L34-L38 normally like the others.
+
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool
   (owner akibsalihin4-collab, repo newscard-images, access "push"), then clone it as that tool says,

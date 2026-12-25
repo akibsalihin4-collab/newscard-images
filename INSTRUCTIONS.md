@@ -181,8 +181,18 @@ Every card uses exactly ONE of these three palettes (photos always stay in natur
 - P3 RED MONO: red #FF3400 (accent), black #212121, grey #606060 (secondary text/rules), light grey #DEDEDE
   (light background/panels). Use for BAD news (deaths, disasters, accidents, violence, crime, crises) and BIG
   breaking news; a "BREAKING" tag in #FF3400 is allowed.
-Rules: one palette per card, never mix accents. Vary palettes across the feed (do not use the same palette on more
-than 3 posts in a row, except P3 when several bad-news stories come together). Record "palette" in posted.json.
+Choosing the palette (from the user, 25 Dec 2026): ANALYSE each story's tone and subject first, then pick the
+palette that fits it - the story decides, not rotation:
+- P3 RED MONO when the news is bad, tragic, dangerous or alarming (deaths, accidents, disasters, attacks, violence,
+  crime, war, crisis, emergencies) or very big breaking news.
+- P2 WARM INK when it is energetic, human or lively: sports, entertainment, culture, lifestyle, festivals,
+  business/market moves, achievements, feel-good stories, profiles.
+- P1 BLUE when it is calm, official or informational: government decisions, policy, diplomacy, economy data,
+  education, technology, science, weather, infrastructure, general updates.
+If a story fits two, pick by its strongest feeling (e.g. a sports star's death -> P3). Also make the palette suit
+the photo (accent colour should stand out against it). Only if several neighbouring posts end up equally suited to
+two palettes, prefer the one not used on the previous post, so the feed stays varied. One palette per card, never
+mix accents. Record "palette" and a one-line "palette_reason" in posted.json.
 Keep enough contrast: on photos, text sits on a dark neutral gradient. Still no yellow.
 
 

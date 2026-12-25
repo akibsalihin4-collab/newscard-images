@@ -1024,7 +1024,7 @@
   "headline": "Sea turtle returns to Saint Martin's and lays 132 eggs",
   "layout": "L21",
   "palette": "P4",
-  "note": "user-requested redesign: '132' as green liquid glass",
+  "note": "replaced by version with 132 behind the turtle",
   "sources": [
    "Ajker Patrika",
    "bdnews24.com",
@@ -1032,10 +1032,30 @@
   ],
   "photo_credit": "File photo: Claudio Giovenzana / Wikimedia Commons, CC BY-SA 3.0",
   "image": "cards/2026-12-25/turtle-v2.jpg",
-  "status": "published",
+  "status": "deleted",
   "media_id": "18150810268588363",
   "permalink": "https://www.instagram.com/p/DhYBFHzCcSP/",
   "fb_post_id": "1427873580419744_122102070675594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122102070675594138"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "21:00",
+  "headline": "Sea turtle returns to Saint Martin's and lays 132 eggs",
+  "layout": "L21",
+  "palette": "P4",
+  "note": "user-requested redesign: green liquid-glass '132' behind the turtle",
+  "sources": [
+   "Ajker Patrika",
+   "bdnews24.com",
+   "Amar Desh"
+  ],
+  "photo_credit": "File photo: Claudio Giovenzana / Wikimedia Commons, CC BY-SA 3.0",
+  "image": "cards/2026-12-25/turtle-v3.jpg",
+  "status": "published",
+  "media_id": "18218397652368643",
+  "permalink": "https://www.instagram.com/p/DhYBkkhjgwm/",
+  "fb_post_id": "1427873580419744_122102073645594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122102073645594138"
  }
 ]

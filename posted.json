@@ -779,5 +779,28 @@
   "status": "published",
   "media_id": "18115469954312360",
   "permalink": "https://www.instagram.com/p/DhXZ_5aF2tn/"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "16:08",
+  "headline": "Train derails again at the same spot in Natore",
+  "layout": "L4",
+  "layout_reason": "serious breaking news with one sharp close-up; dark headline on top keeps the photo at its native size",
+  "palette": "P3",
+  "palette_reason": "second derailment in two days, rail link cut: bad and breaking news",
+  "sources": [
+   "Dhaka Post",
+   "Citizen Journal 24"
+  ],
+  "links": [
+   "https://www.dhakapost.com/country/507927",
+   "https://www.czn24.com/country/natore/cj1ettgqglsk"
+  ],
+  "photo_credit": "via Citizen Journal 24",
+  "note": "New development: a second derailment after the 11:00 post on service being restored. Outlets name different trains, so the train is not named",
+  "image": "cards/2026-12-25/1608-13.jpg",
+  "status": "published",
+  "media_id": "18205393795383978",
+  "permalink": "https://www.instagram.com/p/DhXhwGlJF9K/"
  }
 ]

@@ -228,7 +228,7 @@ Every card must use a SHARP, high-quality real photo. Before using any photo:
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 33 layouts (L22-L24 and L28 are for sports)
+## The 38 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -262,5 +262,43 @@ Every card must use a SHARP, high-quality real photo. Before using any photo:
  L31. DOCUMENT / PHONE COLLAGE (Bongo Wiki "Telegram papers", saved by the user) - reports, investigations, online scams, leaks, notices, apps. Deep navy-to-blue gradient background with faint, large, related line shapes (e.g. answer-sheet circles) at 8% opacity. Logo top-left, "Via | <Outlet>" top-right. Centred outline tag ("REPORT") and centred Archivo Black caps headline ~64px, 4 lines, white, key phrase light blue. Lower 50%: 2-3 REAL documents or screenshots published by the source, as white-edged rectangles, slightly overlapping, around one central object cut-out (a real photo of a phone, paper or building). NEVER invent chats, messages, group names, question papers or documents, and no "LEAKED"/"FAKE"/"GUILTY" stamps: only show what the outlet itself published, credited, with phone numbers, names, links and channel handles blurred. No real documents available: use another layout. For unproven claims write "claims" in the headline and "UNVERIFIED CLAIM" in the tag.
  L32. MAP ALERT (Bongo Wiki "Earthquake felt", saved by the user) - earthquakes, storms, floods, heat/cold waves, power cuts, elections by district. Charcoal-navy background, optionally with a dark, blurred REAL photo of the place (never ruins, cracks or damage that did not happen, no AI images). Logo top-left, "Via | <Outlet>" top-right. Centred outline tag ("NATIONAL", "WEATHER") and centred Archivo Black caps headline ~66px, 3 lines, place names/key words light blue, rest white. Lower 60%: a clean off-white map of Bangladesh (accurate outline from an open geodata/SVG file, all districts and islands included, light grain, soft shadow, ~700px tall), with concentric light-blue rings centred on the REAL reported location (check coordinates; if only a region is known, shade the region instead). Optional small label with the verified magnitude, time or area. Map source credited bottom-left. Headline 6-9 words.
  L33. DEAL WITH TWO FLAGS (Bongo Wiki "J-10CE contract", saved by the user) - agreements, purchases and visits between two countries or institutions. Full-bleed real sky, dark navy at the top blending to light-blue clouds at the bottom. Logo top-left, "Via | <Outlet>" top-right. Centred outline tag ("DEFENCE", "TRADE") and centred Archivo Black caps headline ~66px, 4 lines, key words light blue, rest white. In the sky at mid-height the two flags, Bangladesh left and the other country right, soft, wavy, ~35% opacity, fading into the clouds (correct official designs, never altered). In front: the main object (jet, ship, train, machine) as a clean CUT-OUT from a real photo, ~85% card width, diagonal. Never add another country's flag, roundel or serial number to the object; if the photo shows another operator's aircraft, say "file photo" in the credit. Vertical photo credit at the left edge. Headline 8-11 words.
- L28-L33: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+
+New layouts saved by the user on 25 Dec 2026 (copy the STRUCTURE only - never the other pages' logos, wording,
+artwork or watermarks). Palettes and photo rules above apply (natural colours, sharp photos).
+ L34. CROWD + LOWER-THIRD FIGURES (inspyzen "past, future, present") - sports moments, fans, celebrations, emotional
+   milestones. Full-bleed REAL, sharp photo: a big stadium/crowd filling the top two-thirds and the people in the
+   story small in the lower third (shot from behind or wide). Very light dark vignette only at the edges. One short
+   lowercase headline (3-6 words, ending with a full stop) centred at about 38% height, white, heavy sans (Inter
+   900, 78-90px, tight letter-spacing -2px, soft text shadow). No dek on the card (facts go in the caption), small
+   source/photo line bottom-left, logo top-left. Use when the photo itself tells the story.
+ L35. AWARD / WINNER POSTER (F1 "Fastest Lap Award WINNER") - awards, titles, records, champions, 'player of the
+   year'. Background: smooth radial gradient in the palette (P2: #1C1C1E to #FF5A1F glow; P1: #0a0a0a to #1d4ed8
+   glow), no yellow. Upper 65%: a rembg cut-out of the REAL winner (chest-up, holding the trophy if a real photo
+   shows it) with a second cut-out of the car/team/object overlapping the lower part of the person. Below: name in
+   accent caps (Inter 900, 44px), a white caps line (e.g. "BEST PLAYER AWARD", 56px), then one GIANT word
+   ("WINNER", "CHAMPION", "RECORD") at 190-220px, heavy, with a subtle metallic gradient in the accent colour, then
+   a white caps line with season/year (60px). Logo top-right, source bottom.
+ L36. MOODY MONO-COLOUR EVENT POSTER (F1 "Live Milan") - launches, season openers, events, tours, big announcements.
+   Full background in ONE accent colour (P3 red #FF3400 to dark red, or P2 orange to charcoal, or P1 blue to black)
+   with a real, sharp silhouette/side photo of a person, helmet, jersey or object, converted to a dark low-key
+   cut-out in the centre (the only exception to natural colour: the photo becomes a near-black silhouette, never
+   tinted blue). Top: our logo + event name in big white caps. Behind the subject: 2-3 diagonal bands of repeated
+   faint text (the event name and year, outline/low-opacity caps, rotated -18deg). Bottom-centre: a 2-3 line stack
+   of heavy white italic caps slogan-style facts (e.g. "8 MARCH / DHAKA / TICKETS FROM TK 500"), 72-90px, tight.
+   Only facts from the sources, never invented slogans.
+ L37. RED HEADLINE BARS + CUT-OUT ON BUILDING + FLAGS (Al Jazeera "Cuba is not a threat") - diplomacy, interviews,
+   statements by officials, country-vs-country stories. Deep navy-to-blue gradient background (P1) or charcoal (P3).
+   Top: headline in white caps on 1-2 solid accent bars (red #FF3400 for P3 / tense stories, blue #1d4ed8 for P1),
+   each bar hugging its line of text, 58-64px, centred, quote marks allowed only for a word-for-word quote. Under it
+   a 3-line centred dek (white, 26px). Middle: rembg cut-out of the REAL speaker (chest-up) standing behind a cut-out
+   of a REAL landmark/building linked to the story (embassy, parliament, ministry), with a faint concentric-ring
+   glow behind the person and the two countries' REAL flags on poles left and right. Logo bottom-centre.
+ L38. SCORE CARD (433 "Haaland 2-1 Hull") - match results, goal records, scorers. Full-bleed REAL, sharp
+   celebration photo of the key player (natural colours), dark gradient from the bottom 35%. Lower part: a thin
+   rounded white outline box (2px, radius 18px) with the competition logo NOT used (write the competition name in
+   small caps instead), team crests left and right (small, only as identifiers), and the score in the centre in
+   giant white numbers (Inter 900, 200px, "2 - 1"). Under it: scorers with minutes in small white caps in two
+   columns (home left, away right), a small ball icon by each minute. Logo top-left. One-line headline above the box
+   only if needed (white caps, 44px); otherwise the headline goes in the caption.
+ L28-L38: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

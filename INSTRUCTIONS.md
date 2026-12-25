@@ -12,12 +12,18 @@ Publish the first card as soon as it is ready; then about 25 minutes between pos
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 
-## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any rotation or "try the new layouts" rule)
-For every story, ANALYSE it first (subject, tone, what the key fact is: a number, a quote, a person, a score, a
-place, a deal, an award, an event) and what real photo you have (sharp? person? crowd? object?). Then compare it
-with all 38 layouts and use the ONE that fits that story best. Fit comes first - no forced rotation and no quota for
-new layouts. Avoid repeating the same layout on consecutive posts only when another layout fits equally well.
-Record "layout" and a one-line "layout_reason" in posted.json.
+## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any other layout rule)
+The user does NOT want repeated designs. There are 39 layouts and about 24 posts a day, so every post of a day
+(Dhaka date) must use a DIFFERENT layout. Steps for every story:
+1. Read today's layouts from posted.json AND look at today's live feed images; those layouts are blocked for today.
+2. ANALYSE the story (subject, tone, key fact: number, quote, person, score, place, deal, award, event) and the real
+   photo you have, and shortlist the 3-5 unused layouts that suit it.
+3. Use the best-fitting one from that shortlist. A layout already used today may be reused ONLY if truly none of the
+   remaining unused layouts can show the story (state why in "note") - and never one used in the last 6 posts.
+4. Also vary the look: do not put two posts in a row with the same structure (e.g. two full-bleed photos with a dark
+   gradient and headline at the bottom), and do not use the same palette on more than 2 posts in a row unless the
+   stories truly demand it.
+Record "layout", "palette", and one-line "layout_reason" and "palette_reason" in posted.json.
 
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool
@@ -127,8 +133,7 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
   cut-off text, unreadable text, big gaps.
 - LAYOUT CHOICE (user's request, 24 Dec 2026): the layout must truly suit the news. Compare the story's subject, mood
   and available photo with each layout's stated use before choosing; never force a story into an unsuitable layout.
-  The best-fitting layout wins (see CHOOSING THE LAYOUT). Only when two or more layouts fit the story equally well,
-  prefer one not yet used today and not used on the last post. Note the reason for a same-day repeat in "note".
+  Never repeat a layout on the same day - follow CHOOSING THE LAYOUT.
 - Caption (for Instagram): 80-150 words English (what happened, key facts, what next), then
   "Source: <outlets>", "Photo: <credit>", then 4-6 hashtags (#Bangladesh first). No URLs in the Instagram caption
   (they are not clickable); keep article links in posted.json. Never name minors or sexual-violence victims.

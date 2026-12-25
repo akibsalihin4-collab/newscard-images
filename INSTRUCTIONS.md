@@ -279,7 +279,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 39 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 40 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -364,5 +364,17 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    category or outlet, e.g. "CINEMA" or "Via | Prothom Alo"), one short line of small caps across a gap (the dek,
    18-22px), and a small vertical line of text on the right edge (date/source). Logo small in a free corner. No
    other page's artwork or lettering copied - recreate the style with our own words.
- L28-L39: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L40. HIGHLIGHTED QUOTE ON GRAPH PAPER + CUT-OUT (InfoGram quote card, saved by the user) - a striking statement
+   or quote by a named person (leaders, scholars, experts, officials, celebrities), word-for-word only. Off-white
+   paper background (#f4f4f2) with a faint square grid (32px, 6% grey lines) and light paper grain/specks. Our logo
+   top-right (black). Top-left: a big black closing-quote mark (Playfair Display 900, ~150px). Quote text below it,
+   left column ~520px wide, heavy (Inter 900 or, for a Bengali quote, Hind Siliguri 700), ~66px, line-height 1.25,
+   black, 3-5 lines; the key phrase is "marker-highlighted": a flat palette highlight behind the words, slightly
+   taller than the text and offset a few px, like a highlighter stroke (P1 #93c5fd, P2 #FF7EE3, P3 #FF3400 with white
+   text, P4 #5DD62C) - never yellow. Then a thin black rule (2px, ~360px), and the speaker's name (and title) under
+   it in bold 34px, 2 lines. Right/bottom ~55% of the card: a rembg cut-out of the REAL speaker (sharp, chest-up,
+   natural colours) anchored to the bottom-right edge, slightly overlapping the grid. No ad strip, no sponsor bar,
+   no other page's logo. Source line small at the bottom-left. Quote must be verbatim from a verified source
+   (translate faithfully into English if the card is English; keep the original language only for a famous line).
+ L28-L40: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

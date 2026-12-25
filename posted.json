@@ -871,5 +871,30 @@
   "media_id": "18128122133470623",
   "permalink": "https://www.instagram.com/p/DhXpNjXDWG9/",
   "note": "redesign deleted by user; original kept"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "18:09",
+  "headline": "Barbed wire, bunkers, thermal drones: BGB fortifies Benapole",
+  "layout": "L32",
+  "layout_reason": "a border-location story with one verified distance; map shows where, and only small photos of the scene exist",
+  "palette": "P3",
+  "palette_reason": "tense border alert, serious national news",
+  "sources": [
+   "bdnews24.com",
+   "The Financial Express",
+   "Jago News"
+  ],
+  "links": [
+   "https://bdnews24.com/bangladesh/mz3stpjp4r",
+   "https://thefinancialexpress.com.bd/national/after-bunkers-bgb-plants-bamboo-poles-in-benapole-fields",
+   "https://www.jagonews24.com/country/news/1192851"
+  ],
+  "photo_credit": "Jago News (19 Dec); map: Natural Earth",
+  "note": "Bangladesh side (BGB); the 10:35 post was about India's BSF at Petrapole",
+  "image": "cards/2026-12-25/1809-16.jpg",
+  "status": "published",
+  "media_id": "18136582595306847",
+  "permalink": "https://www.instagram.com/p/DhXvsd2H5em/"
  }
 ]

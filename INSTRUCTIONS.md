@@ -12,11 +12,12 @@ Publish the first card as soon as it is ready; then about 25 minutes between pos
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 
-## TRY THE NEW LAYOUTS (from the user, 25 Dec 2026)
-In the 14:05 run on 25 Dec 2026 (and, if it could not, the next run that day), at least ONE card must use one of the
-new layouts L34-L38. Pick the story that genuinely fits one of them (e.g. a match result -> L38, an award -> L35,
-a diplomacy/official statement -> L37, an event/launch -> L36, a crowd/fan moment -> L34). Do not force a layout on a
-story that does not fit; if none fits, say so in the final message. After 25 Dec, use L34-L38 normally like the others.
+## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any rotation or "try the new layouts" rule)
+For every story, ANALYSE it first (subject, tone, what the key fact is: a number, a quote, a person, a score, a
+place, a deal, an award, an event) and what real photo you have (sharp? person? crowd? object?). Then compare it
+with all 38 layouts and use the ONE that fits that story best. Fit comes first - no forced rotation and no quota for
+new layouts. Avoid repeating the same layout on consecutive posts only when another layout fits equally well.
+Record "layout" and a one-line "layout_reason" in posted.json.
 
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool
@@ -85,8 +86,7 @@ MUST COVER - FC BARCELONA (men's first team, user's request): every match in eve
 League, Copa del Rey, Supercopa), win, draw or loss: one match-day announcement (L24) and one result (L22), plus major
 confirmed club news (signings, coach, serious injuries, trophies). In every run check whether Barcelona played since the
 last run or play within 24 hours. These posts have priority over other sports and may exceed the 1-per-run sports
-limit, but not the run's maximum of 4. All verification and no-repeat rules still apply; if a layout was used in the
-last 4 posts, use another fitting one. Extra feeds: https://www.theguardian.com/football/barcelona/rss
+limit, but not the run's maximum of 4. All verification and no-repeat rules still apply; use the best-fitting layout (L22/L24/L38 for results and match days). Extra feeds: https://www.theguardian.com/football/barcelona/rss
 and https://feeds.bbci.co.uk/sport/football/teams/barcelona/rss.xml. Upcoming fixtures: use WebSearch, and confirm with laliga.com or two reports
 (fixture sites disagree on dates and time zones). A match ending after the 20:05 run goes first in the next 8:05 run.
 Cover final results, match-day announcements (big matches only, on the match day or the day before), squads, records,
@@ -127,9 +127,8 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
   cut-off text, unreadable text, big gaps.
 - LAYOUT CHOICE (user's request, 24 Dec 2026): the layout must truly suit the news. Compare the story's subject, mood
   and available photo with each layout's stated use before choosing; never force a story into an unsuitable layout.
-  Do not use the same layout twice on one day (Dhaka date; see posted.json "layout"): pick a suitable one not yet used
-  today. Repeat one only when really necessary, i.e. no unused layout suits the story, and even then never one
-  used in the last 4 posts. Note the reason for a repeat in the posted.json "note".
+  The best-fitting layout wins (see CHOOSING THE LAYOUT). Only when two or more layouts fit the story equally well,
+  prefer one not yet used today and not used on the last post. Note the reason for a same-day repeat in "note".
 - Caption (for Instagram): 80-150 words English (what happened, key facts, what next), then
   "Source: <outlets>", "Photo: <credit>", then 4-6 hashtags (#Bangladesh first). No URLs in the Instagram caption
   (they are not clickable); keep article links in posted.json. Never name minors or sexual-violence victims.

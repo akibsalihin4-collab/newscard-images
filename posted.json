@@ -688,8 +688,29 @@
   ],
   "photo_credit": "The Daily Star",
   "image": "cards/2026-12-25/1257-9.jpg",
-  "status": "published",
+  "status": "deleted",
   "media_id": "17913219951670919",
-  "permalink": "https://www.instagram.com/p/DhXL-cFlXzG/"
+  "permalink": "https://www.instagram.com/p/DhXL-cFlXzG/",
+  "note": "deleted by user; replaced by redesign 18102153680671623"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "13:25",
+  "headline": "Messi, back in the top 10",
+  "layout": "L6",
+  "palette": "P2",
+  "sources": [
+   "The Guardian",
+   "The Daily Star"
+  ],
+  "links": [
+   "https://www.theguardian.com/football/ng-interactive/2026/dec/21/100-best-male-footballers-in-the-world-2026",
+   "https://www.thedailystar.net/sports/football/news/no-fading-messi-2026-argentine-superstar-makes-the-guardians-top-10-4369261"
+  ],
+  "photo_credit": "Reuters via The Business Standard",
+  "image": "cards/2026-12-25/messi-v2.jpg",
+  "status": "published",
+  "media_id": "18102153680671623",
+  "permalink": "https://www.instagram.com/p/DhXNILvjjW9/"
  }
 ]

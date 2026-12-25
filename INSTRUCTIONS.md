@@ -186,17 +186,20 @@ Normal palette stays white, blue and black. For BAD news (deaths, disasters, vio
 crises) or BIG breaking news, you MAY use red instead of blue as the accent: #FF3400 (palette P3).
 Use red only for text accents, key words, tags, rules, dots, arrows or a "BREAKING" label - never tint the photo red
 (photos stay natural colours). One accent colour per card (red OR blue, not both). Not every serious story needs red:
-keep it for genuinely bad or major news so it stands out. Still no yellow or orange.
+keep it for genuinely bad or major news so it stands out. Still no yellow or orange (orange was retired on 25 Dec 2026).
 
 
 ## COLOUR PALETTES (from the user, 25 Dec 2026 - overrides any colour rule below, including "no orange/red")
 Every card uses exactly ONE of these four palettes (photos always stay in natural colours, never tinted):
 - P1 BLUE (default/original): white #ffffff, blue #1d4ed8 (solid) / #5b9bff (light, on dark) / #6fa8dc (sky panel),
   black #0a0a0a.
-- P2 WARM INK: charcoal #1C1C1E, orange #FF5A1F (accent), stone #D8D4CC, off-white #F0EEE9.
-  Light cards: #F0EEE9 background, #1C1C1E text, #FF5A1F key words/tags, #D8D4CC panels/rules.
-  Dark cards: #1C1C1E background or dark gradient, #F0EEE9 text, #FF5A1F accent. Good for economy, business,
-  culture, features, sport, politics.
+- P2 TOKYO NIGHT (replaced the orange "warm ink" palette on 25 Dec 2026 at the user's request - never use
+  the old orange #FF5A1F again): deep indigo #130F40, purple #5B2A86, magenta #C724B1 (main accent),
+  pink #FF7EE3 (light accent on dark), plus white #ffffff text. Signature gradient: #130F40 -> #5B2A86 -> #C724B1
+  -> #FF7EE3. Dark cards: #130F40 or near-black #0b0a1f background with a soft magenta/purple glow, white text,
+  #FF7EE3 or #C724B1 key words/tags, gradient bars or rules. Light cards: white or very light lavender #f6f0fb
+  background, #130F40 text, #C724B1 key words, #5B2A86 rules/panels (pink #FF7EE3 only on dark, too light on white).
+  Good for sports, entertainment, culture, lifestyle, festivals, business/market moves, achievements, profiles.
 - P3 RED MONO: red #FF3400 (accent), black #212121, grey #606060 (secondary text/rules), light grey #DEDEDE
   (light background/panels). Use for BAD news (deaths, disasters, accidents, violence, crime, crises) and BIG
   breaking news; a "BREAKING" tag in #FF3400 is allowed.
@@ -211,7 +214,7 @@ Choosing the palette (from the user, 25 Dec 2026): ANALYSE each story's tone and
 palette that fits it - the story decides, not rotation:
 - P3 RED MONO when the news is bad, tragic, dangerous or alarming (deaths, accidents, disasters, attacks, violence,
   crime, war, crisis, emergencies) or very big breaking news.
-- P2 WARM INK when it is energetic, human or lively: sports, entertainment, culture, lifestyle, festivals,
+- P2 TOKYO NIGHT when it is energetic, human or lively: sports, entertainment, culture, lifestyle, festivals,
   business/market moves, achievements, feel-good stories, profiles.
 - P4 GREEN NIGHT when it is about nature, environment, climate, farming, green energy, health, tech/startups or
   growth and positive progress.
@@ -320,14 +323,14 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    900, 78-90px, tight letter-spacing -2px, soft text shadow). No dek on the card (facts go in the caption), small
    source/photo line bottom-left, logo top-left. Use when the photo itself tells the story.
  L35. AWARD / WINNER POSTER (F1 "Fastest Lap Award WINNER") - awards, titles, records, champions, 'player of the
-   year'. Background: smooth radial gradient in the palette (P2: #1C1C1E to #FF5A1F glow; P1: #0a0a0a to #1d4ed8
+   year'. Background: smooth radial gradient in the palette (P2: #130F40 to #C724B1/#FF7EE3 glow; P1: #0a0a0a to #1d4ed8
    glow), no yellow. Upper 65%: a rembg cut-out of the REAL winner (chest-up, holding the trophy if a real photo
    shows it) with a second cut-out of the car/team/object overlapping the lower part of the person. Below: name in
    accent caps (Inter 900, 44px), a white caps line (e.g. "BEST PLAYER AWARD", 56px), then one GIANT word
    ("WINNER", "CHAMPION", "RECORD") at 190-220px, heavy, with a subtle metallic gradient in the accent colour, then
    a white caps line with season/year (60px). Logo top-right, source bottom.
  L36. MOODY MONO-COLOUR EVENT POSTER (F1 "Live Milan") - launches, season openers, events, tours, big announcements.
-   Full background in ONE accent colour (P3 red #FF3400 to dark red, or P2 orange to charcoal, or P1 blue to black)
+   Full background in ONE accent colour (P3 red #FF3400 to dark red, or P2 magenta #C724B1 to deep indigo #130F40, or P1 blue to black)
    with a real, sharp silhouette/side photo of a person, helmet, jersey or object, converted to a dark low-key
    cut-out in the centre (the only exception to natural colour: the photo becomes a near-black silhouette, never
    tinted blue). Top: our logo + event name in big white caps. Behind the subject: 2-3 diagonal bands of repeated
@@ -351,7 +354,7 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
  L39. RETRO TYPE POSTER (vintage Bangladeshi film poster "Meghna", saved by the user) - culture, cinema, music,
    books, heritage, anniversaries, Bangladesh features, one-word or one-name stories. Aged cream paper background
    (#F0EEE9 with subtle paper grain and faint ink speckle). The headline is 1-3 GIANT words stacked vertically,
-   filling about 80% of the card, in one flat ink colour (P1 blue #1d4ed8, P2 orange #FF5A1F or P3 red #FF3400),
+   filling about 80% of the card, in one flat ink colour (P1 blue #1d4ed8, P2 magenta #C724B1 or P3 red #FF3400),
    very heavy, hand-cut/letterpress feel: letters touch the card edges and each other, uneven slightly rough edges
    (a light roughen filter on the text only). For English use a condensed heavy display face (e.g. "Anton" or
    "Bebas Neue" at 300-420px); a Bengali word may be used only if it is the actual name/word in the story (use

@@ -161,6 +161,14 @@ Where a layout below says duotone/tint/blue gradient on the photo, use the natur
 gradient instead (L1, L4, L5 photo, L13 left photo, L17, L19 and any similar layout). Grayscale is allowed only where
 the layout is meant to be black-and-white (L3, L10).
 
+
+## RED ACCENT RULE (from the user, 25 Dec 2026 - overrides "no red" anywhere below)
+Normal palette stays white, blue and black. For BAD news (deaths, disasters, violence, attacks, accidents, crime,
+crises) or BIG breaking news, you MAY use red instead of blue as the accent: #dc2626 (solid) / #f87171 (light, on dark).
+Use red only for text accents, key words, tags, rules, dots, arrows or a "BREAKING" label - never tint the photo red
+(photos stay natural colours). One accent colour per card (red OR blue, not both). Not every serious story needs red:
+keep it for genuinely bad or major news so it stands out. Still no yellow or orange.
+
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
 - Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.

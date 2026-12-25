@@ -1105,5 +1105,33 @@
   "permalink": "https://www.instagram.com/p/DhYHOgwFZz5/",
   "fb_post_id": "1427873580419744_122102108907594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122102108907594138"
+ },
+ {
+  "date": "2026-12-25",
+  "time": "22:08",
+  "headline": "240 Bangladeshis and Rohingya rescued from Thai islands",
+  "layout": "L23",
+  "layout_reason": "several real photos of one rescue, each only 800px wide; the collage shows them without upscaling and tells the story",
+  "palette": "P3",
+  "palette_reason": "human trafficking and captivity: bad, alarming news",
+  "sources": [
+   "Reuters",
+   "Thai PBS",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.yahoo.com/news/world/articles/thai-authorities-arrest-suspect-tied-042141090.html",
+   "https://tribune.com.pk/story/2646687/thailand-rescues-240-migrants-from-island-camps-probes-human-trafficking-ring",
+   "https://thaipbsworld.com/around-thailand/574807",
+   "https://www.dailyamardesh.com/world/asia/amdd3eaw8pocc"
+  ],
+  "photo_credit": "Handout via Reuters",
+  "note": "Suspects not named; ransom amounts differ between outlets, so left out",
+  "image": "cards/2026-12-25/2208-24.jpg",
+  "status": "published",
+  "media_id": "18145666993531227",
+  "permalink": "https://www.instagram.com/p/DhYLB7hGAH4/",
+  "fb_post_id": "1427873580419744_122102132019594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122102132019594138"
  }
 ]

@@ -234,7 +234,7 @@ Every card must use a SHARP, high-quality real photo. Before using any photo:
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 38 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 39 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -306,5 +306,18 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    giant white numbers (Inter 900, 200px, "2 - 1"). Under it: scorers with minutes in small white caps in two
    columns (home left, away right), a small ball icon by each minute. Logo top-left. One-line headline above the box
    only if needed (white caps, 44px); otherwise the headline goes in the caption.
- L28-L38: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L39. RETRO TYPE POSTER (vintage Bangladeshi film poster "Meghna", saved by the user) - culture, cinema, music,
+   books, heritage, anniversaries, Bangladesh features, one-word or one-name stories. Aged cream paper background
+   (#F0EEE9 with subtle paper grain and faint ink speckle). The headline is 1-3 GIANT words stacked vertically,
+   filling about 80% of the card, in one flat ink colour (P1 blue #1d4ed8, P2 orange #FF5A1F or P3 red #FF3400),
+   very heavy, hand-cut/letterpress feel: letters touch the card edges and each other, uneven slightly rough edges
+   (a light roughen filter on the text only). For English use a condensed heavy display face (e.g. "Anton" or
+   "Bebas Neue" at 300-420px); a Bengali word may be used only if it is the actual name/word in the story (use
+   "Noto Serif Bengali" Black or "Hind Siliguri" 700). One or two small REAL, sharp photos (cut-outs or rectangles,
+   ~20-30% width) tucked into the gaps between the giant letters, in natural colours with a light halftone/print
+   texture (never tinted blue; B&W only for death news). A small boxed label top-left in the ink colour (the
+   category or outlet, e.g. "CINEMA" or "Via | Prothom Alo"), one short line of small caps across a gap (the dek,
+   18-22px), and a small vertical line of text on the right edge (date/source). Logo small in a free corner. No
+   other page's artwork or lettering copied - recreate the style with our own words.
+ L28-L39: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

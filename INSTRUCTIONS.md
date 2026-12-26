@@ -53,6 +53,24 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.
 - Log in posted.json with "type": "reel", status, media_id, permalink. Send the user the reel.
 - Same HOLD and verification rules as cards: two real outlets, no victims, no bodies, no minors in crime stories.
+- EVERY REEL MUST LOOK AND SOUND DIFFERENT (user, 27 Dec 2026). Before building, read the "style" of the last 6 reels in
+  posted.json and pick a style that was NOT used in them; log the new reel's "style" (layout + animation + music + SFX).
+  Change ALL four parts and fit them to the story's mood:
+  LAYOUTS (pick one): R1 red breaking (blurred bg + framed photo, lower text - the reference); R2 full-bleed photo with
+  big kinetic words centre-screen; R3 split screen (photo top, solid colour panel bottom with big numbers); R4 map-led
+  (L51-style real map, pin drops, area pulses, route lines draw on); R5 newspaper/paper texture with cut-out photo and
+  marker highlights; R6 data/infographic (bars or counters animating, P6/P7 colours); R7 quote reel (speaker cut-out,
+  quote typed word by word, L40/L52 style); R8 timeline (times/dates sliding along a line); R9 calm/kindness (soft
+  warm colours, gentle fades, P4); R10 sports (fast cuts, score/stat hits, crest badges).
+  ANIMATIONS (vary): slide/pop lines, typewriter, word-by-word kinetic text, mask wipe reveals, zoom punch-in, parallax
+  photo layers, glitch/RGB split (only for tech/crime), counter roll-up, map pin drop, line draw, page-flip, blur-to-
+  sharp, shake on impact (sparingly).
+  MUSIC (synthesize, never download): tense pulse (breaking/crime), deep drone + slow taiko (disaster/sad - no fast
+  beat), upbeat electronic (sports/tech), warm piano-like plucks + soft pad (kindness/human), bright corporate (economy/
+  infrastructure), dramatic strings-like pad + hits (politics/verdicts); change tempo (70-128 bpm) and key every reel.
+  SFX (vary, keep tasteful): whoosh, impact/boom, riser, tick/typing clicks, camera shutter, glitch zap, paper rustle,
+  pin pop, cash register ding (money), whistle/crowd swell (sports), soft chime (kindness). No comic sounds on tragic
+  news; for deaths use only soft low tones.
 - REFERENCE REEL (approved style, 27 Dec 2026): assets/reel/ holds the working pipeline - tts.py (Kokoro voice af_heart per
   scene), audio.py (our own synthesized music bed: kick, hats, pulse bass, minor pad; plus SFX: riser + impact at the
   hook, whoosh on every scene change, tick when a tag appears, impact on the big number), build2.py (scenes: blurred

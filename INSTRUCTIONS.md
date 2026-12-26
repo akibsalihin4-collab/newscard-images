@@ -33,6 +33,23 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
 
 
 
+## INSTAGRAM HEALTH CHECK (user, 27 Dec 2026 - every run, before posting)
+Goal: post the BIG news, but never hurt the account by over-posting.
+1. Quota: `GET /17841425414075098/content_publishing_limit?fields=config,quota_usage` (100 per 24 h). If quota_usage
+   is 60 or more, post only very big news this run; if 85 or more, post nothing except a true national emergency.
+2. Engagement: read the last 15 posts (`/media?fields=timestamp,like_count,comments_count,media_type&limit=15`) and
+   the previous day's. Compare average likes per post today vs yesterday. If today's average fell by more than 40%
+   while today already has 12+ posts, raise the bar: post only stories ranked as BIG (national impact or heavily
+   covered across outlets), at least 25 minutes apart, until engagement recovers.
+3. Spacing: never two posts within 10 minutes; normally 15-25 minutes. Never more than 5 posts in one run.
+4. Errors: if any publish call returns an action block, spam, rate-limit (codes 4, 9, 17, 32, 613, 368, or
+   "temporarily blocked"), stop posting for the rest of this run, log it, and the next run posts at most 1 big story.
+5. Big news first: rank stories (impact, heat, freshness); routine, minor or repetitive stories are skipped even if
+   they are verified. Quality matters more than count.
+6. Morning report (8:05 run only): add a short line to the run summary for the user: followers now, change since
+   yesterday, yesterday's posts and reels, average likes per post, best post. (Insights metrics are not permitted
+   for this app; use followers_count, like_count and comments_count.)
+
 ## KINDNESS STORIES (from the user, 26 Dec 2026)
 Actively look for verified kindness / humanity stories every run: people helping strangers, returning lost money,
 rescuing animals, feeding the poor, saving lives, donating, neighbours or police helping someone, touching acts

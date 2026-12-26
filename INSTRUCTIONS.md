@@ -12,6 +12,8 @@ Publish the first card as soon as it is ready; then about 25 minutes between pos
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 
+TODAY OVERRIDE (from the user): on 2026-12-26 the daily target is 25 posts instead of 24 - use 25 in the N formula for that date only.
+
 ## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any other layout rule)
 The user does NOT want repeated designs. There are 39 layouts and about 24 posts a day, so every post of a day
 (Dhaka date) must use a DIFFERENT layout. Steps for every story:

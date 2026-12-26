@@ -17,7 +17,7 @@ except Exception as e:
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 log = json.load(open(os.path.join(root, "posted.json"), encoding="utf-8"))
 items = [("LIVE", m["timestamp"], m.get("caption") or "", m["permalink"]) for m in live]
-items += [("LOG " + x.get("status", ""), f"{x.get('date')} {x.get('time')}", x["headline"], x.get("permalink") or "") for x in log]
+items += [("LOG " + x.get("status", ""), f"{x.get('date')} {x.get('time')}", x.get("headline") or x.get("title") or "", x.get("permalink") or "") for x in log]
 hits = [i for i in items if any(k in i[2].lower() for k in keys)]
 for kind, when, text, link in hits:
     print(f"[{kind}] {when} {link}\n    {text[:220]!r}")

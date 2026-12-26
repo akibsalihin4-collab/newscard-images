@@ -332,7 +332,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 46 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 49 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -484,5 +484,37 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    or white for contrast) ending with a small palette-coloured heart. Lower-left: a stacked headline - small
    caps word (Montserrat 600 52px), then 1-2 lines in heavy caps in the palette accent (Montserrat 800 70px),
    then a third word, then a date/place between two thin rules. Tiny source/photo credit bottom-right.
- L28-L47: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L48. ONE PORTRAIT SPLIT ACROSS A 4-SLIDE CAROUSEL (Tidbid "A Few Thoughts" Abrar Fahad grid, saved by the user) -
+   profiles, anniversaries, "in their own words", a person's statements over time, timelines. A CAROUSEL of 4
+   slides (publish as carousel; on Instagram's profile grid / Facebook's 2x2 album they join into one face). Build
+   one 2160x2700 master: a textured canvas/plaster background (cream #ece6da with a brush-stroke texture) and ONE
+   large REAL, sharp, natural-colour portrait cut-out of the person centred across all four quarters (face around
+   the middle cross). Cut it into four 1080x1350 slides (top-left, top-right, bottom-left, bottom-right). Labels:
+   black text on flat yellow blocks (P7 #FCC706; Inter 800 56px) - slide 1 a title ("A Few Thoughts,") + a 3-line
+   intro and a 3-line context paragraph (Inter 500 30px) + our logo; slides 2-4 each a date block + a quote line in
+   bold quotation marks (Inter 700 32px, right- or left-aligned, white box for the Bangla one) + a white rounded
+   card re-typing the person's real public post or statement (name, date, text - word for word, never invented)
+   + a 2-line plain caption explaining it (Inter 500 26px). Keep labels off the face. Only for verified public
+   statements; respectful tone for deceased people.
+ L49. DARK SATELLITE-STYLE MAP + DASHED DISTANCE ARCS (Tidbid "J-10CE: How close are the neighbouring cities?",
+   saved by the user) - distances, ranges, routes, borders, cross-border events, "how far is X from Y", disasters
+   spreading, trade routes. Full-bleed dark teal/green relief map of the region (NASA Blue Marble / Natural Earth
+   public-domain data, or a dark SVG map drawn from Natural Earth outlines with a subtle relief texture), Bay of
+   Bengal in deep blue. Country/district outline in a thin glowing cream line. Place names in spaced serif caps
+   (Cinzel / Cormorant 600, cream, letter-spacing 8px; "BANGLADESH" big in the middle, "BAY OF BENGAL" italic);
+   cities as small cream dots. White dashed arcs (SVG, 6px, dash 22/14) between places, each with a white bold
+   distance number ("250km", Inter 800 40px, tight) and a yellow label block with black text ("7 Minutes"). Top:
+   headline in Inter 800 84px white, tight tracking, second line on a yellow highlight block in black. Logo
+   bottom-left on a yellow square or our usual logo; "Source:" bottom-right. Numbers must come from sources.
+ L50. NEWSPRINT HEADLINE + GHOST NUMBER OVER PHOTO (Tidbid "Dhaka Elevated Expressway ... 25% toll increase",
+   saved by the user) - prices, tolls, fees, budgets, percentages, any story with one key number and a strong
+   place photo. Top ~38%: off-white paper (#f2f1ee with faint paper grain); a 4-line headline in Inter Tight 800
+   72px black, letter-spacing -3px, line-height 1.02, with the middle key lines underlined by a thick yellow marker
+   stripe (P7 #FCC706, 14px tall, sitting under the baseline - or the palette accent). Under it: "Courtesy: <outlet>"
+   Inter 500 22px. Bottom ~62%: a REAL wide photo of the place (natural colours), with the key number ("25%")
+   giant (Inter 900 ~520px) in white at 55-65% opacity placed in the sky BEHIND the skyline (cut the buildings out
+   with rembg or a sky mask so the number sits behind them). Logo bottom-left (on a yellow square if P7), credit
+   bottom-right. Never write "Representational image" on an AI picture - our photo is real; write "File photo" if
+   it is not from the day.
+ L28-L50: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

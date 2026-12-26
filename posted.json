@@ -1852,7 +1852,7 @@
   },
   {
     "date": "2026-12-27",
-    "time": "01:10",
+    "time": "01:28",
     "type": "reel",
     "status": "published",
     "title": "Bhanga violence: BGB attacked, BNP office torched (bonus reel)",
@@ -1862,9 +1862,10 @@
       "bdnews24.com",
       "Bangladesh Pratidin"
     ],
-    "file": "cards/2026-12-27/0135-reel.mp4",
-    "media_id": "18111702323139401",
-    "permalink": "https://www.instagram.com/reel/DhbEjavxlte/",
-    "note": "bonus reel requested by the user; does not replace the 13:05 and 20:05 reels"
+    "file": "cards/2026-12-27/0125-reel.mp4",
+    "media_id": "17970500832252683",
+    "permalink": "https://www.instagram.com/reel/DhbFMAlTzkz/",
+    "note": "bonus reel; first upload (no cover) deleted by the user and reposted with a designed thumbnail",
+    "cover": "cards/2026-12-27/0125-reel-cover.jpg"
   }
 ]

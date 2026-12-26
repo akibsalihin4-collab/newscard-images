@@ -19,7 +19,7 @@ Spacing: publish the first card as soon as it is ready, then at least ~10 minute
 while waiting). If one run has more stories than fit before the next run starts (about 5), post the best ones and
 leave the rest for the next run if they are still fresh. If nothing new and good, post 0 and say so.
 Technical cap only: Instagram allows about 100 API posts per 24 hours - stay under 50 cards a day.
-REELS: 2 reels a day - in the 13:05 run and the 20:05 run (see "## DAILY REELS" below). 
+REELS: 5 reels a day - in the 10:05, 13:05, 16:05, 19:05 and 22:05 runs (see "## DAILY REELS" below). 
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 
@@ -32,7 +32,8 @@ warm and uplifting (P4 GREEN NIGHT or P1 BLUE, gentle layouts). Protect dignity:
 exploiting poverty or suffering; never show victims. Mark them "kindness": true in posted.json.
 
 ## DAILY REELS (from the user, 27 Dec 2026)
-Two reels a day: one in the 13:05 run, one in the 20:05 run (if that run fails, the next run makes it). Never download
+FIVE reels a day (user, 27 Dec 2026): one each in the 10:05, 13:05, 16:05, 19:05 and 22:05 runs (if a run fails, the
+next run makes it). Each reel covers a DIFFERENT story (never the same story twice in a day). Never download
 or reuse anyone else's video (YouTube, Facebook, TV, other pages) - the reel is MADE by us from our own card design,
 real news photos (same photo rules as cards) and our own text/graphics. No copyrighted music.
 - Story: the strongest fresh story of the moment (may be one already posted as a card today; a reel reaches new people).

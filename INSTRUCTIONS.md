@@ -332,7 +332,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 50 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 51 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -547,5 +547,21 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    corner ("ON THE GROUND", "LIVE UPDATE", "OFFICIAL"). Logo top-right. No AI props, icons only. Use red (P3) for
    crime/clash/disaster; for infrastructure switch the red to the palette's accent (P1 blue, P6 cyan). Never show
    private homes or exact addresses of victims/suspects - highlight the neighbourhood only.
- L28-L51: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L52. CENTRED QUOTE HEADLINE + COLOUR SPEAKER WITH B&W SUBJECTS BEHIND (Sozoo Today "Awami League's political
+   existence permanently over, says MP Hasnat Abdullah", saved by the user) - a named person's statement about other
+   people, a party, a rival, a team or an institution (politics, sport, business). Dark charcoal background (#1b1b1d)
+   with a fine paper/noise texture. Top row: our logo top-left; top-right two small lines "insightdocumentary" and
+   "FROM : <OUTLET>" (Inter 500/800 22px, white). Centred headline: 3 lines of heavy condensed caps (Archivo Black /
+   Inter 900, ~78px, letter-spacing -2px, line-height 1.0) alternating colours - line 1 and 3 in the palette's soft
+   accent (default salmon-pink #f2a397 for P3/P5; P1 #6fa8dc, P4 #5DD62C, P7 #FCC706), line 2 in white. Under it an
+   italic attribution "SAYS <TITLE> <NAME>" (Inter 600 italic 30px, white). Lower ~55%: the SPEAKER as a large REAL
+   colour cut-out in the centre (chest-up, arms crossed or natural pose), with a thin 4px outline in the accent colour
+   around the silhouette (CSS drop-shadow stack) - in front. Behind him/her, left and right, 1-2 REAL cut-outs of the
+   people/party the statement is about, in GRAYSCALE with slight contrast (the user's exception to the B&W rule for
+   this layout only - secondary figures only, never the speaker), larger and partly cropped by the card edges. If
+   it is about an organisation, add its official logo/emblem as a round white badge (about 220px) at the upper right
+   between the figures. NO ARROWS pointing at anyone (the user's instruction). The quote must be word-for-word from
+   two real outlets; statements attacking a named person or party still follow the HOLD rule unless the user asks
+   for the post.
+ L28-L52: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

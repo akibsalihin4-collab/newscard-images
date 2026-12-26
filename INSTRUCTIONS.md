@@ -213,11 +213,11 @@ Normal palette stays white, blue and black. For BAD news (deaths, disasters, vio
 crises) or BIG breaking news, you MAY use red instead of blue as the accent: #FF3400 (palette P3).
 Use red only for text accents, key words, tags, rules, dots, arrows or a "BREAKING" label - never tint the photo red
 (photos stay natural colours). One accent colour per card (red OR blue, not both). Not every serious story needs red:
-keep it for genuinely bad or major news so it stands out. Still no yellow or orange (orange was retired on 25 Dec 2026).
+keep it for genuinely bad or major news so it stands out. No orange (retired on 25 Dec 2026); yellow only as P7 GOLD BLACK.
 
 
 ## COLOUR PALETTES (from the user, 25 Dec 2026 - overrides any colour rule below, including "no orange/red")
-Every card uses exactly ONE of these six palettes (photos always stay in natural colours, never tinted):
+Every card uses exactly ONE of these seven palettes (photos always stay in natural colours, never tinted):
 - P1 BLUE (default/original): white #ffffff, blue #1d4ed8 (solid) / #5b9bff (light, on dark) / #6fa8dc (sky panel),
   black #0a0a0a.
 - P2 TOKYO NIGHT (replaced the orange "warm ink" palette on 25 Dec 2026 at the user's request - never use
@@ -249,6 +249,13 @@ Every card uses exactly ONE of these six palettes (photos always stay in natural
   background, #001F3F text, #00D1B2 accents (use the darker #00A88F for small text on white). Good for
   data-heavy and future-facing stories: science, space, research, digital/fintech, telecom, internet, energy,
   infrastructure and mega projects, transport, economy numbers, health science, oceans and water.
+- P7 GOLD BLACK (added 26 Dec 2026, the user's "Paletas" image): gold yellow #FCC706 (single accent), black
+  #000000, grey #9B9B9E (secondary text, rules, panels), white #FFFFFF. Dark cards: #000000 background (or a
+  black-to-deep-gold #3a2d00 vertical gradient), white text, #FCC706 key words, tags, numbers and bars, #9B9B9E
+  for source lines and dividers. Light cards: white background, black text, key words on #FCC706 highlight
+  blocks with BLACK text (never yellow text on white, unreadable). Good for bold, premium or headline-grabbing
+  stories: records and milestones, money/gold/prices, big business deals, elections and results, awards,
+  "breaking" style alerts that are not tragic, celebrity and cricket/football stardom.
 Choosing the palette (from the user, 25 Dec 2026): ANALYSE each story's tone and subject first, then pick the
 palette that fits it - the story decides, not rotation:
 - P3 RED MONO when the news is bad, tragic, dangerous or alarming (deaths, accidents, disasters, attacks, violence,
@@ -261,13 +268,15 @@ palette that fits it - the story decides, not rotation:
   campus and youth trends, women-focused stories, nightlife, music.
 - P6 CYAN MIDNIGHT when it is data, science or future-facing: space, research, digital economy, fintech,
   telecom, energy, mega projects, transport, economy figures, water and oceans.
+- P7 GOLD BLACK when it is bold, premium or a record: milestones, money, gold and prices, big deals, results,
+  awards, stardom, non-tragic breaking alerts.
 - P1 BLUE when it is calm, official or informational: government decisions, policy, diplomacy, economy data,
   education, technology, science, weather, infrastructure, general updates.
 If a story fits two, pick by its strongest feeling (e.g. a sports star's death -> P3). Also make the palette suit
 the photo (accent colour should stand out against it). Only if several neighbouring posts end up equally suited to
 two palettes, prefer the one not used on the previous post, so the feed stays varied. One palette per card, never
 mix accents. Record "palette" and a one-line "palette_reason" in posted.json.
-Keep enough contrast: on photos, text sits on a dark neutral gradient. Still no yellow.
+Keep enough contrast: on photos, text sits on a dark neutral gradient. Yellow only within P7 GOLD BLACK.
 
 
 ## B&W + SPORTS PHOTO RULE (from the user, 25 Dec 2026 - overrides every layout below, including L3 and L10)
@@ -316,7 +325,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 
 ## Design rules
 - Copy reference layouts' STRUCTURE only - never others' logos, names, artwork, wording or taglines.
-- Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. No red/yellow/orange.
+- Colours: white #ffffff, blue (#1d4ed8 solid, #5b9bff light, #6fa8dc sky), black #0a0a0a. Other palettes (P2-P7) are allowed per COLOUR PALETTES; no orange.
 - Every card: logo, source outlet + date (e.g. 24 DECEMBER 2026), small photo credit (Inter 16-18px). No "AI" text.
 - Fonts (Google Fonts): Inter 400-900, Archivo Black, Anton, Playfair Display 900 + italic, Newsreader 400/500,
   EB Garamond 500/600, JetBrains Mono 400-700.
@@ -368,7 +377,7 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    source/photo line bottom-left, logo top-left. Use when the photo itself tells the story.
  L35. AWARD / WINNER POSTER (F1 "Fastest Lap Award WINNER") - awards, titles, records, champions, 'player of the
    year'. Background: smooth radial gradient in the palette (P2: #130F40 to #C724B1/#FF7EE3 glow; P1: #0a0a0a to #1d4ed8
-   glow), no yellow. Upper 65%: a rembg cut-out of the REAL winner (chest-up, holding the trophy if a real photo
+   glow; or P7 gold #FCC706 on black), Upper 65%: a rembg cut-out of the REAL winner (chest-up, holding the trophy if a real photo
    shows it) with a second cut-out of the car/team/object overlapping the lower part of the person. Below: name in
    accent caps (Inter 900, 44px), a white caps line (e.g. "BEST PLAYER AWARD", 56px), then one GIANT word
    ("WINNER", "CHAMPION", "RECORD") at 190-220px, heavy, with a subtle metallic gradient in the accent colour, then
@@ -415,7 +424,7 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    left column ~520px wide, heavy (Inter 900 or, for a Bengali quote, Hind Siliguri 700), ~66px, line-height 1.25,
    black, 3-5 lines; the key phrase is "marker-highlighted": a flat palette highlight behind the words, slightly
    taller than the text and offset a few px, like a highlighter stroke (P1 #93c5fd, P2 #FF7EE3, P3 #FF3400 with white
-   text, P4 #5DD62C) - never yellow. Then a thin black rule (2px, ~360px), and the speaker's name (and title) under
+   text, P4 #5DD62C, P7 #FCC706 with black text). Then a thin black rule (2px, ~360px), and the speaker's name (and title) under
    it in bold 34px, 2 lines. Right/bottom ~55% of the card: a rembg cut-out of the REAL speaker (sharp, chest-up,
    natural colours) anchored to the bottom-right edge, slightly overlapping the grid. No ad strip, no sponsor bar,
    no other page's logo. Source line small at the bottom-left. Quote must be verbatim from a verified source

@@ -48,6 +48,11 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.
 - Reels go to INSTAGRAM ONLY (user, 27 Dec 2026). Never post reels or videos to the Facebook Page. File name:
   cards/<date>/<HHMM>-reel.mp4.
+- COVER (user, 27 Dec 2026): the reel's first frame shows in the profile grid, so it must never be blank or blurred.
+  Make a cover JPG 1080x1920 (the strongest frame: photo + full headline visible, all key text inside the centre
+  1080x1440 area because the grid crops to 3:4), push it as cards/<date>/<HHMM>-reel-cover.jpg and pass
+  cover_url=<raw url> when creating the container. Also make frame 0 of the video already show the photo and headline
+  (animate from a visible state, never from an empty screen).
 - Publish Instagram: push the mp4, wait for raw URL 200, then `POST /17841425414075098/media` with media_type=REELS,
   video_url=<raw url>, caption=<English caption, 60-120 words + hashtags>, share_to_feed=true; poll
   `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.

@@ -1185,5 +1185,30 @@
   "permalink": "https://www.instagram.com/p/DhZP1wFEdZM/",
   "fb_post_id": "1427873580419744_122102504259594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122102504259594138"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "08:35",
+  "headline": "Missiles hit Kyiv an hour after Christmas truce ends",
+  "layout": "L4",
+  "layout_reason": "serious war news with a strong, sharp night photo under a dark headline block",
+  "palette": "P3",
+  "palette_reason": "war and a broken calm: bad, alarming news",
+  "sources": [
+   "BBC",
+   "Al Jazeera"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+   "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor"
+  ],
+  "photo_credit": "File photo: Serhii Dilin/EPA via Al Jazeera",
+  "note": "New development: the 24 Dec post covered the start of the truce; this is the attack after it expired",
+  "image": "cards/2026-12-26/0835-2.jpg",
+  "status": "published",
+  "media_id": "17918568039571502",
+  "permalink": "https://www.instagram.com/p/DhZSvQGD9L1/",
+  "fb_post_id": "1427873580419744_122102518809594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122102518809594138"
  }
 ]

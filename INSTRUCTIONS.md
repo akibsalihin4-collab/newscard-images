@@ -496,6 +496,10 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    card re-typing the person's real public post or statement (name, date, text - word for word, never invented)
    + a 2-line plain caption explaining it (Inter 500 26px). Keep labels off the face. Only for verified public
    statements; respectful tone for deceased people.
+   PLATFORM RULE (from the user): the L48 split-portrait carousel goes to the FACEBOOK PAGE ONLY (in Bangla, as a
+   multi-photo post: upload the 4 slides unpublished, then /feed with attached_media in order TL, TR, BL, BR).
+   For INSTAGRAM, make the same story as a normal single card with the FULL, uncut photo in a different suitable
+   layout (e.g. L10, L12, L15, L26), English caption. Log both in posted.json (layout "L48" for fb, the other for ig).
  L49. DARK SATELLITE-STYLE MAP + DASHED DISTANCE ARCS (Tidbid "J-10CE: How close are the neighbouring cities?",
    saved by the user) - distances, ranges, routes, borders, cross-border events, "how far is X from Y", disasters
    spreading, trade routes. Full-bleed dark teal/green relief map of the region (NASA Blue Marble / Natural Earth

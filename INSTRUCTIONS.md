@@ -14,7 +14,12 @@ story leading the front pages of several outlets (Prothom Alo, Daily Star, bdnew
 viral topics, big breaking news; (3) freshness. Post the top-ranked story first in each run. Skip low-value stories
 (routine seminars, minor local events, press releases) unless nothing better exists.
 UPDATES: a real update to a story already posted (new toll, verdict, result, official decision, arrest, end of a
-crisis) gets a NEW card that says "UPDATE" with the new facts - never a repeat of the old card.
+crisis) gets a NEW card with the new facts as a normal news card - do NOT write "UPDATE" on it (user, 27 Dec 2026).
+"BREAKING" label: only for truly big, just-happened national news (major disaster, big attack, top-level government
+decision, major verdict) - at most about 1-2 a day. Never put "BREAKING" on ordinary news cards or ordinary reels.
+TAGS AND LABELS (user): use whatever fits the story AND the card design best - a place ("BHANGA, FARIDPUR"), a topic
+("POLITICS", "ECONOMY", "WEATHER", "SPORTS"), a date/time ("SINCE 6 AM"), or no tag at all if the design looks better
+without it. Choose the tag, layout, colour and (for reels) style that suit that particular story most.
 Spacing: publish the first card as soon as it is ready, then at least ~10 minutes between posts (build the next card
 while waiting). If one run has more stories than fit before the next run starts (about 5), post the best ones and
 leave the rest for the next run if they are still fresh. If nothing new and good, post 0 and say so.
@@ -606,7 +611,7 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    (shield, handcuffs, fire, car, water drop, people) above a 2-line Anton 70px label ("PLATOONS / OF BGB", second line
    light pink #ffd9d2); along the bottom a cream strip with one red italic heavy word, wide letter-spacing
    ("DEPLOYED", "DETAINED", "INJURED", "BURNED"). A small black stamp with a white border tilted +9deg at the top-right
-   corner ("ON THE GROUND", "LIVE UPDATE", "OFFICIAL"). Logo top-right. No AI props, icons only. Use red (P3) for
+   corner ("ON THE GROUND", "OFFICIAL", "FARIDPUR"). Logo top-right. No AI props, icons only. Use red (P3) for
    crime/clash/disaster; for infrastructure switch the red to the palette's accent (P1 blue, P6 cyan). Never show
    private homes or exact addresses of victims/suspects - highlight the neighbourhood only.
  L52. CENTRED QUOTE HEADLINE + COLOUR SPEAKER WITH B&W SUBJECTS BEHIND (Sozoo Today "Awami League's political

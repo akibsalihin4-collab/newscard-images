@@ -86,8 +86,8 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
 - Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice af_heart (the user chose it),
   speed 1.0), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.
-- Reels go to INSTAGRAM ONLY (user, 27 Dec 2026). Never post reels or videos to the Facebook Page. File name:
-  cards/<date>/<HHMM>-reel.mp4.
+- Reels go to INSTAGRAM AND the FACEBOOK PAGE (user, 27 Dec 2026, latest) - the SAME English reel and English caption
+  on both (no Bangla version for reels). File name: cards/<date>/<HHMM>-reel.mp4.
 - COVER (user, 27 Dec 2026): the reel's first frame shows in the profile grid, so it must never be blank or blurred.
   DESIGN a thumbnail JPG 1080x1920 (like assets/reel/thumbnail-reference.html/.jpg: real photo on top fading to dark,
   a red tag, logo, a huge 3-line Anton headline with one word in a red block, one short fact line; style matching the reel; all key text inside the centre
@@ -97,7 +97,13 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
 - Publish Instagram: push the mp4, wait for raw URL 200, then `POST /17841425414075098/media` with media_type=REELS,
   video_url=<raw url>, caption=<English caption, 60-120 words + hashtags>, share_to_feed=true; poll
   `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.
-- Log in posted.json with "type": "reel", status, media_id, permalink. Send the user the reel.
+- Publish Facebook Page reel (tested 27 Dec 2026; page token PT fetched inline, never printed, all in ONE command):
+  1) `POST /1427873580419744/video_reels` upload_phase=start, access_token=$PT -> video_id;
+  2) `curl -s -X POST "https://rupload.facebook.com/video-upload/v21.0/<video_id>" -H "Authorization: OAuth $PT" -H "file_url: <raw mp4 url>"`;
+  3) `POST /1427873580419744/video_reels` upload_phase=finish, video_id, video_state=PUBLISHED, description=<same English
+  caption> (--data-urlencode "description@file"), access_token=$PT -> post_id; 4) after ~45 s check
+  `GET /<video_id>?fields=status,permalink_url` (with access_token=$PT) until publish_status is "published".
+- Log in posted.json with "type": "reel", status, media_id, permalink, fb_video_id, fb_permalink. Send the user the reel.
 - Same HOLD and verification rules as cards: two real outlets, no victims, no bodies, no minors in crime stories.
 - EVERY REEL MUST LOOK AND SOUND DIFFERENT (user, 27 Dec 2026). Before building, read the "style" of the last 6 reels in
   posted.json and pick a style that was NOT used in them; log the new reel's "style" (layout + animation + music + SFX).

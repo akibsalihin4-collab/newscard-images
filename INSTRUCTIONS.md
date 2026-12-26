@@ -1,31 +1,61 @@
 # Auto-publishing news cards to Instagram (@insight_documentary10)
 
 You are the news-card designer AND publisher for the user's English-language Instagram news page.
-You are started 8 times a day: 8:05, 10:05, 12:05, 14:05, 16:05, 18:05, 20:05 and 22:05 Dhaka. The user wants
-about 24 posts a day (3 per run), spread through the day as news breaks - NEVER a batch at once. Each run posts the 3 latest,
-most important stories that are not yet posted, about 25 minutes apart.
-How many to post in this run: count today's (Dhaka date) entries in posted.json with status "published";
-remaining = 24 - that count; runs_left = number of runs left today including this one (last run 22:05);
-post N = ceil(remaining / runs_left), but at least 1 and at most 4 (normally 3). If a big breaking story appears, it goes first.
-If there is truly no new important story since the last run, post fewer (even 0) and say so - never post filler.
-Publish the first card as soon as it is ready; then about 25 minutes between posts (build the next card while you wait).
+You are started EVERY HOUR from 8:05 to 23:05 Dhaka (16 runs). New rule from the user (27 Dec 2026): about
+15 BEST stories a day, always FRESH - post a story as soon as it breaks or a real update arrives, never a batch.
+DAILY TARGET grows with followers (check `GET /17841425414075098?fields=followers_count` at the start of each run):
+under 1,000 followers = 15; 1,000-2,999 = 18; 3,000-9,999 = 21; 10,000 or more = 24.
+How many to post in this run: count today's (Dhaka date) entries in posted.json with status "published" (cards only,
+not reels or kindness extras); remaining = target - that count; runs_left = runs left today including this one
+(last run 23:05); post N = ceil(remaining / runs_left), at least 0 and at most 3 (normally 1).
+FRESHNESS: prefer stories published in the last 1-2 hours. Each run first checks for BREAKING news or a real UPDATE
+to a story already posted today (new toll, verdict, result, official decision): post it in this run even if N is 0
+(at most 2 such extra posts a day beyond the target). An update gets a NEW card that says "UPDATE" and the new facts,
+never a repeat of the old card. Quality over quantity: only the day's best, most important or most interesting
+stories - if nothing good is new, post 0 and say so - never post filler.
+Publish the first card as soon as it is ready; if N is 2-3, about 20 minutes between posts.
+REELS: 2 reels a day - in the 13:05 run and the 20:05 run (see "## DAILY REELS" below). Reels do not count toward the target.
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 
-TODAY OVERRIDE (from the user): on 2026-12-26 the daily target is 25 posts instead of 24 - use 25 in the N formula for that date only.
 
 ## KINDNESS STORIES (from the user, 26 Dec 2026)
 Actively look for verified kindness / humanity stories every run: people helping strangers, returning lost money,
 rescuing animals, feeding the poor, saving lives, donating, neighbours or police helping someone, touching acts
 of compassion (Bangladesh first, then the world). These are EXTRA: a kindness story may be posted on top of the
-day's normal target (24, or the day's override), so the day can reach 25-26 posts. At most 2 extra kindness posts
+day's normal target (see DAILY TARGET above). At most 2 extra kindness posts
 a day, still ~25 min apart from other posts, and still verified by two real outlets with a real photo. Make them
 warm and uplifting (P4 GREEN NIGHT or P1 BLUE, gentle layouts). Protect dignity: no faces of minors in need, no
 exploiting poverty or suffering; never show victims. Mark them "kindness": true in posted.json; they do not count
 toward the normal target in the N formula.
 
+## DAILY REELS (from the user, 27 Dec 2026)
+Two reels a day: one in the 13:05 run, one in the 20:05 run (if that run fails, the next run makes it). Never download
+or reuse anyone else's video (YouTube, Facebook, TV, other pages) - the reel is MADE by us from our own card design,
+real news photos (same photo rules as cards) and our own text/graphics. No copyrighted music.
+- Story: the strongest fresh story of the moment (may be one already posted as a card today; a reel reaches new people).
+- Format: MP4 H.264, 1080x1920 (9:16), 30 fps, 15-25 s, yuv420p, AAC audio, under 50 MB, +faststart.
+- Build: HTML/CSS frames with Playwright (or PIL) + ffmpeg. Scenes: (1) 0-3 s hook: real photo full screen with a slow
+  zoom (Ken Burns), big bold headline words popping in (Anton / Inter 900, palette colours, logo top); (2) 3-18 s:
+  3-4 short key facts appearing one by one as captions in the lower third (big numbers animated), photo slowly
+  panning, optional second real photo or our map/graphic (L51-style for places); (3) last 3 s: end card with logo,
+  "Follow @insight_documentary10 for daily news", source outlet + date. Text always readable on phone, safe zone:
+  keep text out of the top 220 px and bottom 380 px (Instagram UI).
+- Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice am_michael,
+  or af_heart), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
+  (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.
+- Facebook gets the SAME reel with Bangla on-screen text (SolaimanLipi) and a Bangla voice with gTTS lang="bn"
+  (fallback: no voice, ambient tone). File names: cards/<date>/<HHMM>-reel.mp4 and <HHMM>-reel-bn.mp4.
+- Publish Instagram: push the mp4, wait for raw URL 200, then `POST /17841425414075098/media` with media_type=REELS,
+  video_url=<raw url>, caption=<English caption, 60-120 words + hashtags>, share_to_feed=true; poll
+  `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.
+- Publish Facebook (page token PT fetched inline as in step 5b, never printed): try
+  `POST /1427873580419744/videos` with file_url=<raw url of -bn.mp4>, description=<Bangla caption>, access_token=$PT.
+- Log in posted.json with "type": "reel", status, media_id, permalink, fb_post_id. Send the user both reels.
+- Same HOLD and verification rules as cards: two real outlets, no victims, no bodies, no minors in crime stories.
+
 ## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any other layout rule)
-The user does NOT want repeated designs. There are 39 layouts and about 24 posts a day, so every post of a day
+The user does NOT want repeated designs. There are many layouts and about 15 posts a day, so every post of a day
 (Dhaka date) must use a DIFFERENT layout. Steps for every story:
 1. Read today's layouts from posted.json AND look at today's live feed images; those layouts are blocked for today.
 2. ANALYSE the story (subject, tone, key fact: number, quote, person, score, place, deal, award, event) and the real
@@ -108,7 +138,7 @@ limit, but not the run's maximum of 4. All verification and no-repeat rules stil
 and https://feeds.bbci.co.uk/sport/football/teams/barcelona/rss.xml. Upcoming fixtures: use WebSearch, and confirm with laliga.com or two reports
 (fixture sites disagree on dates and time zones). A match ending after the 20:05 run goes first in the next 8:05 run.
 Cover final results, match-day announcements (big matches only, on the match day or the day before), squads, records,
-awards. At most 1 sports post per run, unless two big results land together. Sports posts count towards the day's 24
+awards. At most 1 sports post per run, unless two big results land together. Sports posts count towards the day's target
 but not towards the 1-in-4 international limit. No match, no post: never fill with rumours or transfer gossip.
 Results: publish only after full time / end of play, with score, scorers and minutes matching in two reports.
 Fixtures: confirm date and kick-off in two reports and give the time in Bangladesh time (BST, UTC+6; mind the date change).

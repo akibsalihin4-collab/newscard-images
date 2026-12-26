@@ -49,7 +49,8 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
 - Reels go to INSTAGRAM ONLY (user, 27 Dec 2026). Never post reels or videos to the Facebook Page. File name:
   cards/<date>/<HHMM>-reel.mp4.
 - COVER (user, 27 Dec 2026): the reel's first frame shows in the profile grid, so it must never be blank or blurred.
-  Make a cover JPG 1080x1920 (the strongest frame: photo + full headline visible, all key text inside the centre
+  DESIGN a thumbnail JPG 1080x1920 (like assets/reel/thumbnail-reference.html/.jpg: real photo on top fading to dark,
+  a red tag, logo, a huge 3-line Anton headline with one word in a red block, one short fact line; style matching the reel; all key text inside the centre
   1080x1440 area because the grid crops to 3:4), push it as cards/<date>/<HHMM>-reel-cover.jpg and pass
   cover_url=<raw url> when creating the container. Also make frame 0 of the video already show the photo and headline
   (animate from a visible state, never from an empty screen).

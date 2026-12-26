@@ -332,7 +332,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 49 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 50 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -520,5 +520,20 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    with rembg or a sky mask so the number sits behind them). Logo bottom-left (on a yellow square if P7), credit
    bottom-right. Never write "Representational image" on an AI picture - our photo is real; write "File photo" if
    it is not from the day.
- L28-L50: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L51. DARK STREET MAP + HIGHLIGHTED AREA + NUMBER BADGE (Basundhara "16 detained" map, saved by the user) - any
+   story tied to a specific place in a city or district: raids, arrests, fires, accidents, protests, waterlogging,
+   new roads/metro stations, crime hotspots, evictions. Full-bleed dark navy street map (#141c2b land, #1f2d44
+   minor roads, #2b6a9a water, soft dark-green parks) drawn as SVG from OpenStreetMap data for the exact area
+   (Overpass API: highways, waterways, water polygons, the area's boundary; credit "Map data: (c) OpenStreetMap
+   contributors" small bottom-right). Main roads in muted gold #c9a54a with small green route shields (N3, N301)
+   and road names along the line (Inter 600 20px, gold). Neighbourhood names in white caps (Inter 700 30px) and
+   smaller grey ones. The story's area: filled red #FF3400 at 30% with a 3px glowing red outline, its name in bold
+   white caps in the middle, and a red map pin with a white dot above it (plus a small pin for a landmark if useful).
+   Bottom centre: a torn-edge red badge (P3 #c4161c-#FF3400, slight rotation -2deg) with the key number huge in
+   white (Inter 900 200px) + a white outline icon (handcuffs, fire, car, water drop, people) + one word in heavy
+   italic caps ("DETAINED"). Headline line above the badge or at the top if needed (Inter 800 54px white). Optional
+   soft dark vignette at the bottom. NO AI props (bottles, cups, weapons): icons only, drawn in SVG. Use the palette
+   that fits (P3 for crime/disaster, P1/P6 for infrastructure with a blue/cyan highlight instead of red). Never
+   reveal private homes or exact addresses of victims or suspects - highlight the area/neighbourhood only.
+ L28-L51: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

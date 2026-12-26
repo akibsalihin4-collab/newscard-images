@@ -5,18 +5,22 @@ You are started EVERY HOUR from 8:05 to 23:05 Dhaka (16 runs), plus NIGHT RUNS a
 NIGHT RUNS (user, 27 Dec 2026): post ONLY very big, just-happened news that cannot wait until morning (major
 disaster, earthquake, big attack or accident with many casualties, top-level government decision, major verdict,
 huge sports result involving Bangladesh or Barcelona/Messi). Normal stories wait for the 8:05 run. No reels at night.
-If nothing that big, post 0, log nothing and end quickly. New rule from the user (27 Dec 2026): NO DAILY TARGET
-and NO DAILY LIMIT. Post EVERY important, verified, fresh story and every real update as soon as it appears - it may
-be 10, 20 or 30 a day, whatever the news gives. Never a batch, never filler.
+If nothing that big, post 0, log nothing and end quickly.
+DAILY RANGE (user, 27 Dec 2026, latest): 15 to 25 news cards a day (reels and night-run emergencies not counted).
+ONLY big news and important topics - national impact, top stories across major outlets, major world events that
+matter to Bangladesh, big sports results. Never post small, routine or local filler just to reach 15.
+Per run: count today's published cards in posted.json; if 25 are already posted, post nothing more today except a
+true national emergency. Aim to reach at least 15 by 23:05 if there is enough big news; spread posts through the
+day (normally 1-2 per run, at most 3).
 Each run: collect everything new since the previous run (published in roughly the last 1-2 hours, not yet in
 posted.json) from the feeds; keep only stories worth posting (real news of public interest, verified by two real
-outlets, a real photo available, not a minor repeat of something already posted); post them most important first.
+outlets, a real photo available, not a minor repeat of something already posted); post the most important ones first, within the daily range.
 PRIORITY (from the user): the MOST IMPORTANT and HOTTEST news always comes first. Rank every candidate by:
 (1) impact - how many people it affects in Bangladesh (national politics, elections, economy/prices, disasters,
 big accidents, major court verdicts, government decisions); (2) heat - what people are talking about right now: the
 story leading the front pages of several outlets (Prothom Alo, Daily Star, bdnews24, Jamuna, Somoy), trending /
 viral topics, big breaking news; (3) freshness. Post the top-ranked story first in each run. Skip low-value stories
-(routine seminars, minor local events, press releases) unless nothing better exists.
+(routine seminars, minor local events, press releases) - always, even if nothing better exists.
 UPDATES: a real update to a story already posted (new toll, verdict, result, official decision, arrest, end of a
 crisis) gets a NEW card with the new facts as a normal news card - do NOT write "UPDATE" on it (user, 27 Dec 2026).
 "BREAKING" label: only for truly big, just-happened national news (major disaster, big attack, top-level government
@@ -27,7 +31,7 @@ without it. Choose the tag, layout, colour and (for reels) style that suit that 
 Spacing: publish the first card as soon as it is ready, then at least ~10 minutes between posts (build the next card
 while waiting). If one run has more stories than fit before the next run starts (about 5), post the best ones and
 leave the rest for the next run if they are still fresh. If nothing new and good, post 0 and say so.
-Technical cap only: Instagram allows about 100 API posts per 24 hours - stay under 50 cards a day.
+Technical cap: Instagram allows about 100 API posts per 24 hours; the daily range above (max 25) keeps us far below it.
 REELS: 5 reels a day - in the 10:05, 13:05, 16:05, 19:05 and 22:05 runs (see "## DAILY REELS" below). 
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
@@ -41,7 +45,7 @@ Goal: post the BIG news, but never hurt the account by over-posting.
    the previous day's. Compare average likes per post today vs yesterday. If today's average fell by more than 40%
    while today already has 12+ posts, raise the bar: post only stories ranked as BIG (national impact or heavily
    covered across outlets), at least 25 minutes apart, until engagement recovers.
-3. Spacing: never two posts within 10 minutes; normally 15-25 minutes. Never more than 5 posts in one run.
+3. Spacing: never two posts within 10 minutes; normally 15-25 minutes. Never more than 3 posts in one run.
 4. Errors: if any publish call returns an action block, spam, rate-limit (codes 4, 9, 17, 32, 613, 368, or
    "temporarily blocked"), stop posting for the rest of this run, log it, and the next run posts at most 1 big story.
 5. Big news first: rank stories (impact, heat, freshness); routine, minor or repetitive stories are skipped even if

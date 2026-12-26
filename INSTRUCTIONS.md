@@ -311,7 +311,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 41 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 42 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -422,5 +422,22 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    (what/where). Bottom: a 2-line slanted bold tagline in a warm dark-gold or the palette's dark tone with the
    same grunge texture (our own words, e.g. "RECORD WEEKEND"), never the film's or brand's slogan, logo or
    artwork. Our logo small top-left; source line small bottom-left. Only use verified numbers.
- L28-L41: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L42. WARPED TYPE WRAPPED AROUND THE SUBJECT (chameleon "Degradê" poster, saved by the user) - for animal,
+   nature, science, tech, lifestyle or human-interest stories with ONE strong, sharp subject (animal, person,
+   object, landmark) that can be cut out cleanly. Full-bleed real photo with a soft, blurred, natural-colour
+   background (add a light film grain). Optional: 3-5 big translucent palette-coloured brush/swoosh strokes
+   (opacity 20-35%, blurred 2-4px) behind the subject for depth. Main word(s): 1-2 HUGE words (Archivo Black /
+   Syne ExtraBold / Unbounded 900, white, 200-280px), set in 2 stacked lines across the lower-middle of the card
+   and DISTORTED - letters stretched, skewed and slightly curved like a flag/warp (CSS transform: skew/scale per
+   letter, or an SVG textPath on a gentle wave), with tight letter-spacing. The subject's rembg cut-out is layered
+   so parts of it sit IN FRONT of the letters (e.g. legs/arms/branch over the words) while the rest of the
+   letters pass in front of other parts - the type "wraps" the subject (do this with two copies of the cut-out:
+   a full copy under the text and a masked partial copy above it). A small pill label (rounded, dark translucent
+   brown/black with white bold caps, ~40px) at the lower-left of the words, e.g. the place or category. Top: three
+   tiny spaced-caps labels evenly across (left: category, centre: our page name "INSIGHT DOCUMENTARY", right:
+   date), white, 18px, letter-spacing 4px. Bottom: a short block of tiny caps (12-14px, 70% white, justified,
+   6-8 lines) containing the REAL news text (2-3 sentences of facts + source), not filler. Our logo small at the
+   top-left or top-right corner. Keep photo colours natural (never tint). Headline words must be our own and
+   true to the story.
+ L28-L42: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

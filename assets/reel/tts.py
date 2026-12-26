@@ -8,5 +8,5 @@ lines=["Violence in Bhanga, Faridpur. Activists of the banned Awami League attac
 "Follow Insight Documentary for the latest news."]
 d=[]
 for i,t in enumerate(lines):
-  a,sr=k.create(t,voice='am_michael',speed=1.05,lang='en-us');sf.write(f'v{i}.wav',a,sr);d.append(len(a)/sr)
+  a,sr=k.create(t,voice='af_heart',speed=1.0,lang='en-us');sf.write(f'v{i}.wav',a,sr);d.append(len(a)/sr)
 json.dump(d,open('dur.json','w'));print(d)

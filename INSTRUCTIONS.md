@@ -43,8 +43,8 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   panning, optional second real photo or our map/graphic (L51-style for places); (3) last 3 s: end card with logo,
   "Follow @insight_documentary10 for daily news", source outlet + date. Text always readable on phone, safe zone:
   keep text out of the top 220 px and bottom 380 px (Instagram UI).
-- Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice am_michael,
-  or af_heart), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
+- Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice af_heart (the user chose it),
+  speed 1.0), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.
 - Reels go to INSTAGRAM ONLY (user, 27 Dec 2026). Never post reels or videos to the Facebook Page. File name:
   cards/<date>/<HHMM>-reel.mp4.
@@ -53,7 +53,7 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.
 - Log in posted.json with "type": "reel", status, media_id, permalink. Send the user the reel.
 - Same HOLD and verification rules as cards: two real outlets, no victims, no bodies, no minors in crime stories.
-- REFERENCE REEL (approved style, 27 Dec 2026): assets/reel/ holds the working pipeline - tts.py (Kokoro voice per
+- REFERENCE REEL (approved style, 27 Dec 2026): assets/reel/ holds the working pipeline - tts.py (Kokoro voice af_heart per
   scene), audio.py (our own synthesized music bed: kick, hats, pulse bass, minor pad; plus SFX: riser + impact at the
   hook, whoosh on every scene change, tick when a tag appears, impact on the big number), build2.py (scenes: blurred
   photo background + sharp photo sliding in with slow zoom and a red frame, staggered text animations - tag slides

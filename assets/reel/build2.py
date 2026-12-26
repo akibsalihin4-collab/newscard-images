@@ -90,6 +90,9 @@ for i in range(5):
   off+=Dd
 open('list2.txt','w').write(''.join(f"file w_{i}.mp4\n" for i in range(5)))
 sp.run("ffmpeg -y -v error -f concat -safe 0 -i list2.txt -c copy video2.mp4",shell=True,check=True)
+for i in range(5):
+  sp.run(f"ffmpeg -y -v error -i v{i}.wav -af adelay=250:all=1,apad=whole_dur={D[i]} -t {D[i]} -ar 44100 -ac 2 a_{i}.wav",shell=True,check=True)
+sp.run("ffmpeg -y -v error "+" ".join(f"-i a_{i}.wav" for i in range(5))+" -filter_complex concat=n=5:v=0:a=1 audio.wav",shell=True,check=True)
 # audio: voice (with delays) + ducked music + sfx
 sp.run("ffmpeg -y -v error -i audio.wav -i music.wav -i sfx.wav -filter_complex \"[0:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=1.5,asplit[v][sc];[1:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.45[m];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[md];[2:a]aformat=sample_rates=44100:channel_layouts=stereo,volume=0.7[fx];[v][md][fx]amix=inputs=3:normalize=0,alimiter=limit=0.95[a]\" -map '[a]' -t "+str(T)+" mix.wav",shell=True,check=True)
 sp.run("ffmpeg -y -v error -i video2.mp4 -i mix.wav -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart demo-reel-v2.mp4",shell=True,check=True)

@@ -162,7 +162,7 @@ Record "layout", "palette", and one-line "layout_reason" and "palette_reason" in
   (use the distinctive names: place, person, object, e.g. `darshana freight`). Exit 1 = read every match; if any is the
   same story, drop it and pick another. Exit 2 = do not post.
 - `pip install -q "rembg[cpu]"` only if you will use a cut-out layout (L12, L13, L18, L20, L21, L24, L25, L26, L29, L30, L31, L33).
-- Logo: `assets/logo-white.png` (white; on light backgrounds use CSS `filter:invert(1) hue-rotate(180deg)`). ~96px.
+- Logo: `assets/logo-white.png` (white) on dark backgrounds; on light/white backgrounds use `assets/logo-black.png` (black with the RED dot). Never use CSS invert on the logo - it turns the red dot green/cyan. ~72-96px. Keep the page logo near the TOP of the card (top-left or top-right).
 - Instagram: account id `17841425414075098`, Graph API `https://graph.facebook.com/v21.0`.
   The access token is injected automatically by the network proxy for graph.facebook.com: just call the API,
   never add or print a token. Check quota first:

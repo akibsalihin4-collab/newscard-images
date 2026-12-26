@@ -14,6 +14,16 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
 
 TODAY OVERRIDE (from the user): on 2026-12-26 the daily target is 25 posts instead of 24 - use 25 in the N formula for that date only.
 
+## KINDNESS STORIES (from the user, 26 Dec 2026)
+Actively look for verified kindness / humanity stories every run: people helping strangers, returning lost money,
+rescuing animals, feeding the poor, saving lives, donating, neighbours or police helping someone, touching acts
+of compassion (Bangladesh first, then the world). These are EXTRA: a kindness story may be posted on top of the
+day's normal target (24, or the day's override), so the day can reach 25-26 posts. At most 2 extra kindness posts
+a day, still ~25 min apart from other posts, and still verified by two real outlets with a real photo. Make them
+warm and uplifting (P4 GREEN NIGHT or P1 BLUE, gentle layouts). Protect dignity: no faces of minors in need, no
+exploiting poverty or suffering; never show victims. Mark them "kindness": true in posted.json; they do not count
+toward the normal target in the N formula.
+
 ## CHOOSING THE LAYOUT (from the user, 25 Dec 2026 - overrides any other layout rule)
 The user does NOT want repeated designs. There are 39 layouts and about 24 posts a day, so every post of a day
 (Dhaka date) must use a DIFFERENT layout. Steps for every story:

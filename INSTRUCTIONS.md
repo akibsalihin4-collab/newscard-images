@@ -190,7 +190,7 @@ keep it for genuinely bad or major news so it stands out. Still no yellow or ora
 
 
 ## COLOUR PALETTES (from the user, 25 Dec 2026 - overrides any colour rule below, including "no orange/red")
-Every card uses exactly ONE of these four palettes (photos always stay in natural colours, never tinted):
+Every card uses exactly ONE of these six palettes (photos always stay in natural colours, never tinted):
 - P1 BLUE (default/original): white #ffffff, blue #1d4ed8 (solid) / #5b9bff (light, on dark) / #6fa8dc (sky panel),
   black #0a0a0a.
 - P2 TOKYO NIGHT (replaced the orange "warm ink" palette on 25 Dec 2026 at the user's request - never use
@@ -210,6 +210,18 @@ Every card uses exactly ONE of these four palettes (photos always stay in natura
   on dark, it is too light on white). Good for environment, climate, agriculture, nature, rivers, forests,
   renewable energy, health/wellness, technology/startups, positive growth and success stories, cricket/football
   on grass when P2 does not suit.
+- P5 SLATE PINK (added 26 Dec 2026): black #121212, dark navy #1F2937, slate #334155, grey-blue #64748B,
+  off-white #F1F5F9, hot pink #EC4899 (single accent). Dark cards: #121212 -> #1F2937 background (or slate
+  panels #334155), #F1F5F9 text, #64748B secondary text/rules, #EC4899 key words, tags and bars; optional soft
+  pink and cyan edge glows. Light cards: #F1F5F9 background, #121212/#1F2937 text, #EC4899 key words, #64748B
+  rules. Good for modern, sleek stories: tech, gadgets, AI, social media, apps, fashion, youth and campus trends,
+  women-focused stories, nightlife and urban culture, music and entertainment when P2 was just used.
+- P6 CYAN MIDNIGHT (added 26 Dec 2026): "Cyan Pulse" #00D1B2 (accent), "Midnight Grid" navy #001F3F,
+  "Pure Signal" white #FFFFFF, "Carbon Core" charcoal #2E2E2E. Dark cards: #001F3F or #2E2E2E background (or a
+  black-to-teal aurora glow), white text, #00D1B2 key words, tags, lines and data highlights. Light cards: white
+  background, #001F3F text, #00D1B2 accents (use the darker #00A88F for small text on white). Good for
+  data-heavy and future-facing stories: science, space, research, digital/fintech, telecom, internet, energy,
+  infrastructure and mega projects, transport, economy numbers, health science, oceans and water.
 Choosing the palette (from the user, 25 Dec 2026): ANALYSE each story's tone and subject first, then pick the
 palette that fits it - the story decides, not rotation:
 - P3 RED MONO when the news is bad, tragic, dangerous or alarming (deaths, accidents, disasters, attacks, violence,
@@ -218,6 +230,10 @@ palette that fits it - the story decides, not rotation:
   business/market moves, achievements, feel-good stories, profiles.
 - P4 GREEN NIGHT when it is about nature, environment, climate, farming, green energy, health, tech/startups or
   growth and positive progress.
+- P5 SLATE PINK when it is modern, sleek or youth/urban: tech and gadgets, AI, social media, apps, fashion,
+  campus and youth trends, women-focused stories, nightlife, music.
+- P6 CYAN MIDNIGHT when it is data, science or future-facing: space, research, digital economy, fintech,
+  telecom, energy, mega projects, transport, economy figures, water and oceans.
 - P1 BLUE when it is calm, official or informational: government decisions, policy, diplomacy, economy data,
   education, technology, science, weather, infrastructure, general updates.
 If a story fits two, pick by its strongest feeling (e.g. a sports star's death -> P3). Also make the palette suit

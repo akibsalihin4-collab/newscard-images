@@ -332,7 +332,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 41 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 47 layouts (L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -443,5 +443,53 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    (what/where). Bottom: a 2-line slanted bold tagline in a warm dark-gold or the palette's dark tone with the
    same grunge texture (our own words, e.g. "RECORD WEEKEND"), never the film's or brand's slogan, logo or
    artwork. Our logo small top-left; source line small bottom-left. Only use verified numbers.
- L28-L41: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L42-L47 are minimalist "concept poster" layouts (saved by the user, 26 Dec 2026). The originals are AI-made ads:
+   rebuild them only with REAL photos/cut-outs plus graphics drawn in HTML/CSS/SVG - never AI images. Their bottom row
+   of four tiny labels (DESIGNED / CREATED BY / ...) becomes ours: SOURCE / PHOTO / DATE / our page name (Inter 600
+   13px caps label + 13px value, 4 columns). The top row of three small words (e.g. "Minimalist  SocialMedia
+   Design") becomes category / topic / one accent-coloured italic word, Inter 500 20px.
+ L42. SMALL SUBJECT ON A BIG OBJECT (fingerprint "Every fingerprint tells a story") - human-interest, kindness,
+   social issues, identity/NID, migration, child rights (no child victims). Warm cream radial background (#f3e9dc
+   centre to #dccbb4 edges). A large REAL object photo cut-out (hand, fingertip, globe, book, coin, passport, tree)
+   rising from the bottom, filling the lower 55%, and a small REAL cut-out of a person or thing standing on top of
+   it (about 1/4 of the card height) - the scale contrast is the idea. Headline to the right of the small figure:
+   2 lines, Inter 600 64px black, the last words in a bold italic palette accent ("A Story."), a 24px one-line dek
+   under it. Soft drop shadows so the cut-outs sit naturally.
+ L43. SYMBOL BUILT FROM SMALL SHAPES + BIG WORD (blood-drop fingerprint "One Drop of Humanity") - health, blood
+   donation, kindness, observance days, campaigns, data about people ("1 in 4 ..."). Light grey-white background
+   with faint circular line ornaments and a small dot grid at the sides. Upper 60%: a large icon (fingerprint,
+   heart, map of Bangladesh, drop, hand) drawn in SVG out of hundreds of small glossy dots/droplets in the palette
+   accent (radial gradient per dot), with one larger highlighted element in the centre. Below: "One Drop of" style
+   intro line (Poppins 500 80px black), then ONE huge word (Poppins 700 190px, palette colour at 70%), a thin rule
+   with a small icon in the middle, a spaced caps call-out line (Inter 500 30px, letter-spacing 6px, one word in
+   the accent), and a date/source line. Use only with a real news hook (stat, campaign, event).
+ L44. TORN PAPER REVEAL + GIANT NUMBER (blue "2027 will not be easy") - year-end reviews, budgets, "what changes
+   in 2027", explainers with 4-7 sentences, milestones. Solid saturated palette background (P1 #3f5bd6 style,
+   or any palette's main colour) with subtle noise. Giant number or year top-left (Inter 800 300px, off-white
+   #efe9dc); a torn-paper diagonal strip (SVG path with a rough edge, cream #efe9dc, soft inner shadow, curled
+   torn corners drawn as darker folded triangles) cuts across from top-right to lower-left and reveals the last
+   digit in the background colour. On the paper: right-aligned serif text (Source Serif 4 / Lora 400 38px,
+   line-height 1.3, black) with the key words in bold and some on palette highlight blocks. A small REAL cut-out
+   figure or object at the lower-left end of the tear (e.g. a person walking, a car, a train) as if it tore it.
+ L45. HAND HOLDING A NUMBER-OBJECT (teal "A New Dose of Hope") - health, medicine, vaccines, science, budgets
+   or prices ("Tk 500"), new-year or deadline stories. Smooth palette gradient background (P6 teal #6cc4d0 to
+   #2b7f8c style, or the palette's light-to-dark). A REAL hand cut-out (gloved hand, worker's hand, farmer's hand)
+   rising from the bottom centre, holding or pinching the key number/word rendered as a white 3D-looking object
+   (Inter 800, white with a soft shadow and slight bevel via text-shadow), rotated diagonally so it reads like a
+   tool (syringe, pen, key). 3 tiny labels with small icons near its tip ("Reset / Recover / Restart" -> 3 short
+   facts). Headline right: 2 lines Inter 600 76px white with one word in black bold italic, a 28px white dek.
+ L46. TEAR-OFF CALENDAR + REAL OBJECT ON A WALL ("Happy New Year" calendar) - date-driven news: new rules from a
+   date, deadlines, exam/holiday dates, anniversaries, "from 1 January". Soft white wall background (#f6f6f8 with a
+   faint dot grid and a light vignette). Centre-left: a tear-off desk calendar drawn in HTML/CSS (spiral rings on
+   top, white page, old month page curling away with a CSS-skewed page and shadow, the new page showing the big
+   date number in the palette colour + month + year). Right: a REAL cut-out object hanging on a small wall hook
+   (stethoscope, school bag, ticket, ID card, keys, ballot) that tells the topic. Top: small caps line, then a big
+   script word in the palette accent (Great Vibes / Pacifico 140px) and a spaced subtitle - our own words.
+ L47. REACHING HANDS ON SKY (humanitarian day "Celebrating people helping people") - kindness, aid, rescue,
+   donations, volunteers, solidarity. Full-bleed REAL photo of hands, people helping, or the act itself, against
+   open sky or a soft background, natural colours. Left middle: a 2-line warm sentence (Inter 600 38px, dark
+   or white for contrast) ending with a small palette-coloured heart. Lower-left: a stacked headline - small
+   caps word (Montserrat 600 52px), then 1-2 lines in heavy caps in the palette accent (Montserrat 800 70px),
+   then a third word, then a date/place between two thin rules. Tiny source/photo credit bottom-right.
+ L28-L47: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

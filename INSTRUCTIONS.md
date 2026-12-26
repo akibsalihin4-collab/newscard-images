@@ -7,6 +7,12 @@ be 10, 20 or 30 a day, whatever the news gives. Never a batch, never filler.
 Each run: collect everything new since the previous run (published in roughly the last 1-2 hours, not yet in
 posted.json) from the feeds; keep only stories worth posting (real news of public interest, verified by two real
 outlets, a real photo available, not a minor repeat of something already posted); post them most important first.
+PRIORITY (from the user): the MOST IMPORTANT and HOTTEST news always comes first. Rank every candidate by:
+(1) impact - how many people it affects in Bangladesh (national politics, elections, economy/prices, disasters,
+big accidents, major court verdicts, government decisions); (2) heat - what people are talking about right now: the
+story leading the front pages of several outlets (Prothom Alo, Daily Star, bdnews24, Jamuna, Somoy), trending /
+viral topics, big breaking news; (3) freshness. Post the top-ranked story first in each run. Skip low-value stories
+(routine seminars, minor local events, press releases) unless nothing better exists.
 UPDATES: a real update to a story already posted (new toll, verdict, result, official decision, arrest, end of a
 crisis) gets a NEW card that says "UPDATE" with the new facts - never a repeat of the old card.
 Spacing: publish the first card as soon as it is ready, then at least ~10 minutes between posts (build the next card

@@ -137,9 +137,24 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
 - Caption (for Instagram): 80-150 words English (what happened, key facts, what next), then
   "Source: <outlets>", "Photo: <credit>", then 4-6 hashtags (#Bangladesh first). No URLs in the Instagram caption
   (they are not clickable); keep article links in posted.json. Never name minors or sexual-violence victims.
+- BANGLA VERSION FOR FACEBOOK (from the user, 26 Dec 2026): Instagram gets the English card + English caption;
+  the Facebook Page gets the SAME card in BANGLA + a Bangla caption. Make the Bangla card from the same HTML
+  (same layout, photo, palette, positions): translate every on-card text faithfully into natural, standard Bangla
+  as Prothom Alo would write it (no Banglish, no machine-literal phrasing); numbers and dates in Bangla digits
+  (৩৩%, ২৬ ডিসেম্বর ২০২৬); names of people/places/outlets in Bangla spelling (প্রথম আলো, এডিবি); "Source:" ->
+  "সূত্র:", "Photo:" -> "ছবি:", "File photo:" -> "ফাইল ছবি:". Font: SolaimanLipi ONLY for all Bangla text, from
+  the repo: @font-face{font-family:SL;src:url(<repo>/assets/fonts/solaimanlipi-bold-v1.0.ttf);font-weight:700 900}
+  and @font-face{font-family:SL;src:url(<repo>/assets/fonts/solaimanlipi-normal-v1.0.ttf);font-weight:400 600}
+  (use file:// absolute paths). Bold for headline/big numbers/kickers, normal for body and source lines. Bangla
+  glyphs are taller than Latin: use line-height 1.2-1.35, and re-check the render for overlaps, cut-off text,
+  broken conjuncts and orphan words; shorten wording or reduce size if needed. Latin display fonts (Anton etc.) can
+  stay only for pure digits/symbols if the layout depends on them; Bangla digits preferred.
+  Bangla caption: 80-150 words, same facts as the English one, then "সূত্র: ...", "ছবি: ...", 4-6 hashtags
+  (#বাংলাদেশ #Bangladesh ...). Save as cards/<date>/<HHMM>-<N>-bn.jpg.
 
 ## 6. Publish (first card immediately when ready; ~25 minutes between posts in one run)
-1. Convert to JPEG: PIL `.convert('RGB').save(path, quality=92)` -> `cards/<YYYY-MM-DD>/<HHMM>-<N>.jpg` (Dhaka time).
+1. Convert both cards to JPEG: PIL `.convert('RGB').save(path, quality=92)` -> `cards/<YYYY-MM-DD>/<HHMM>-<N>.jpg`
+   (English) and `cards/<YYYY-MM-DD>/<HHMM>-<N>-bn.jpg` (Bangla) (Dhaka time). Wait for BOTH raw URLs in step 3.
 2. git add/commit (author "NewsCard Bot", end the message with the session's attribution lines) and
    `git pull --rebase -q && git push -q origin main`.
 3. Wait until `https://raw.githubusercontent.com/akibsalihin4-collab/newscard-images/main/<path>` returns
@@ -148,17 +163,17 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
    -> creation id. Poll `GET /<creation id>?fields=status_code` until FINISHED (max ~2 min).
 5. `POST /17841425414075098/media_publish` with `creation_id=<id>` -> media id;
    `GET /<media id>?fields=permalink`.
-5b. ALSO post the same card to the user's Facebook Page "Insight ডকুমেন্টারি" (page id 1427873580419744), right
+5b. ALSO post the BANGLA version of the card (…-bn.jpg, with the Bangla caption) to the user's Facebook Page "Insight ডকুমেন্টারি" (page id 1427873580419744), right
    after the Instagram publish. Page posts must be made with a PAGE token, fetched and used inside ONE bash command,
    never printed, echoed, logged, written to a file or committed:
-   `PT=$(curl -sg "https://graph.facebook.com/v21.0/1427873580419744?fields=access_token" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('access_token',''))"); curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/photos" --data-urlencode "url=<raw url>" --data-urlencode "message=<same caption>" --data-urlencode "access_token=$PT"`
+   `PT=$(curl -sg "https://graph.facebook.com/v21.0/1427873580419744?fields=access_token" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('access_token',''))"); curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/photos" --data-urlencode "url=<raw url of the -bn.jpg>" --data-urlencode "message=<Bangla caption>" --data-urlencode "access_token=$PT"`
    -> {"id","post_id"}. Facebook link: https://www.facebook.com/<post_id>. If it fails, retry once; if it still
    fails, the Instagram post stands - note "fb_error" in posted.json and mention it in the message to the user.
    Before posting, the FB Page must not already have this story (GET /1427873580419744/posts?fields=message&limit=25
    with the same PT pattern if needed).
 6. Append to posted.json: {"date","time","headline","layout","sources","links","photo_credit",
-   "status":"published","media_id","permalink","fb_post_id","fb_link"} and commit/push.
-7. Send the card PNG to the user with SendUserFile (status "proactive", display "render"),
+   "status":"published","media_id","permalink","image_bn","fb_post_id","fb_link"} and commit/push.
+7. Send both cards (English and Bangla) to the user with SendUserFile (status "proactive", display "render"),
    caption "Posted: <headline>" + Instagram permalink + Facebook link.
 If any API step fails: retry once; if it still fails, do not loop - send the card to the user as
 "NOT posted (error: <message>)" so they can post it by hand, and continue with the next card.

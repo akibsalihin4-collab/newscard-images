@@ -9,8 +9,9 @@ If nothing that big, post 0, log nothing and end quickly.
 DAILY RANGE (user, 27 Dec 2026, latest): 15 to 25 news cards a day (reels and night-run emergencies not counted).
 ONLY big news and important topics - national impact, top stories across major outlets, major world events that
 matter to Bangladesh, big sports results. Never post small, routine or local filler just to reach 15.
-Per run: count today's published cards in posted.json; if 25 are already posted, post nothing more today except a
-true national emergency. Aim to reach at least 15 by 23:05 if there is enough big news; spread posts through the
+Per run: count today's published cards in posted.json; if 25 are already posted, ordinary stories stop for today, BUT a
+really BIG story that breaks after that (top national news, major disaster/attack/verdict, huge government decision,
+major sports result) is still posted (user, 27 Dec 2026) - only genuinely big ones, never routine news. Aim to reach at least 15 by 23:05 if there is enough big news; spread posts through the
 day (normally 1-2 per run, at most 3).
 Each run: collect everything new since the previous run (published in roughly the last 1-2 hours, not yet in
 posted.json) from the feeds; keep only stories worth posting (real news of public interest, verified by two real

@@ -520,20 +520,32 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    with rembg or a sky mask so the number sits behind them). Logo bottom-left (on a yellow square if P7), credit
    bottom-right. Never write "Representational image" on an AI picture - our photo is real; write "File photo" if
    it is not from the day.
- L51. DARK STREET MAP + HIGHLIGHTED AREA + NUMBER BADGE (Basundhara "16 detained" map, saved by the user) - any
-   story tied to a specific place in a city or district: raids, arrests, fires, accidents, protests, waterlogging,
-   new roads/metro stations, crime hotspots, evictions. Full-bleed dark navy street map (#141c2b land, #1f2d44
-   minor roads, #2b6a9a water, soft dark-green parks) drawn as SVG from OpenStreetMap data for the exact area
-   (Overpass API: highways, waterways, water polygons, the area's boundary; credit "Map data: (c) OpenStreetMap
-   contributors" small bottom-right). Main roads in muted gold #c9a54a with small green route shields (N3, N301)
-   and road names along the line (Inter 600 20px, gold). Neighbourhood names in white caps (Inter 700 30px) and
-   smaller grey ones. The story's area: filled red #FF3400 at 30% with a 3px glowing red outline, its name in bold
-   white caps in the middle, and a red map pin with a white dot above it (plus a small pin for a landmark if useful).
-   Bottom centre: a torn-edge red badge (P3 #c4161c-#FF3400, slight rotation -2deg) with the key number huge in
-   white (Inter 900 200px) + a white outline icon (handcuffs, fire, car, water drop, people) + one word in heavy
-   italic caps ("DETAINED"). Headline line above the badge or at the top if needed (Inter 800 54px white). Optional
-   soft dark vignette at the bottom. NO AI props (bottles, cups, weapons): icons only, drawn in SVG. Use the palette
-   that fits (P3 for crime/disaster, P1/P6 for infrastructure with a blue/cyan highlight instead of red). Never
-   reveal private homes or exact addresses of victims or suspects - highlight the area/neighbourhood only.
+ L51. DARK STREET MAP + HIGHLIGHTED AREA + TORN POSTER BADGE (Basundhara "16 detained" map; final design approved by
+   the user on 26 Dec 2026 - copy assets/templates/L51-reference.html and .jpg exactly, only swapping data and text)
+   - any story tied to a specific place: raids, arrests, fires, accidents, protests, clashes, waterlogging, new
+   roads/metro stations, evictions.
+   MAP: full-bleed dark street map drawn as SVG from REAL OpenStreetMap data for the exact area. Fetch with Overpass
+   (try https://overpass.private.coffee/api/interpreter first, then overpass.kumi.systems, overpass-api.de; on 429
+   wait 60 s and retry once): way["highway"], way["waterway"], way["natural"="water"] in a bbox about 0.05 deg wide
+   around the place, "out geom". Colours: land #121a28, water #24577f, rivers #2b6a9a 4px, residential/service roads
+   #2f4263 2.6px, tertiary/secondary #41598a 4px, motorway/trunk/primary #c9a54a 8px. Label the real main roads along
+   their lines (Inter 600 20px gold, rotated to the line) with green route shields (N8, N805) placed beside the line
+   (never over text), and 1-2 direction labels ("DHAKA ->") only where they do not collide. The story's area: an
+   irregular polygon around the place, fill rgba(255,52,0,.28), 3.5px glowing #ff4a2a outline, place name in white
+   Inter 800 38px caps in the middle + a smaller second line, red map pin with a white dot above it.
+   "Map data: (c) OpenStreetMap contributors" bottom-right, "Source: <outlet> - <date>" bottom-left.
+   HEADLINE (top-left, big): small kicker row - red block with the district in white caps + grey "PLACE - DATE"
+   (Inter 800 22px, letter-spacing 3px); then 2 lines in Anton 104px, line-height 1.06: line 1 in red-orange #ff4a2a
+   (e.g. "BGB ATTACKED,"), line 2 white with the last word inside a solid red #e3261b block (white text, shadow),
+   e.g. "BNP OFFICE [TORCHED]". Short, punchy, factual, max ~22 characters per line.
+   BADGE (bottom centre, rotated -3deg, ~760x360): two torn-paper layers (same jagged clip-path) - a cream #f2ede4
+   layer behind with a big drop shadow, and a red layer (radial #e8321f -> #b3140f -> #7e0c09) with film grain. Inside:
+   the key number huge in Anton 290px white with a worn/speckled mask texture; beside it a white outline SVG icon
+   (shield, handcuffs, fire, car, water drop, people) above a 2-line Anton 70px label ("PLATOONS / OF BGB", second line
+   light pink #ffd9d2); along the bottom a cream strip with one red italic heavy word, wide letter-spacing
+   ("DEPLOYED", "DETAINED", "INJURED", "BURNED"). A small black stamp with a white border tilted +9deg at the top-right
+   corner ("ON THE GROUND", "LIVE UPDATE", "OFFICIAL"). Logo top-right. No AI props, icons only. Use red (P3) for
+   crime/clash/disaster; for infrastructure switch the red to the palette's accent (P1 blue, P6 cyan). Never show
+   private homes or exact addresses of victims/suspects - highlight the neighbourhood only.
  L28-L51: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

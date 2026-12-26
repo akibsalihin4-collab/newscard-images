@@ -46,14 +46,12 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
 - Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice am_michael,
   or af_heart), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.
-- Facebook gets the SAME reel with Bangla on-screen text (SolaimanLipi) and a Bangla voice with gTTS lang="bn"
-  (fallback: no voice, ambient tone). File names: cards/<date>/<HHMM>-reel.mp4 and <HHMM>-reel-bn.mp4.
+- Reels go to INSTAGRAM ONLY (user, 27 Dec 2026). Never post reels or videos to the Facebook Page. File name:
+  cards/<date>/<HHMM>-reel.mp4.
 - Publish Instagram: push the mp4, wait for raw URL 200, then `POST /17841425414075098/media` with media_type=REELS,
   video_url=<raw url>, caption=<English caption, 60-120 words + hashtags>, share_to_feed=true; poll
   `GET /<container>?fields=status_code` every 15 s up to 10 min until FINISHED; then /media_publish; get permalink.
-- Publish Facebook (page token PT fetched inline as in step 5b, never printed): try
-  `POST /1427873580419744/videos` with file_url=<raw url of -bn.mp4>, description=<Bangla caption>, access_token=$PT.
-- Log in posted.json with "type": "reel", status, media_id, permalink, fb_post_id. Send the user both reels.
+- Log in posted.json with "type": "reel", status, media_id, permalink. Send the user the reel.
 - Same HOLD and verification rules as cards: two real outlets, no victims, no bodies, no minors in crime stories.
 - REFERENCE REEL (approved style, 27 Dec 2026): assets/reel/ holds the working pipeline - tts.py (Kokoro voice per
   scene), audio.py (our own synthesized music bed: kick, hats, pulse bass, minor pad; plus SFX: riser + impact at the

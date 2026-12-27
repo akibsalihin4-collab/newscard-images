@@ -2016,5 +2016,38 @@
     "permalink": "https://www.instagram.com/p/DhcCvPvj6Wm/",
     "fb_post_id": "1427873580419744_122103602325594138",
     "fb_link": "https://www.facebook.com/1427873580419744_122103602325594138"
+  },
+  {
+    "type": "reel",
+    "headline": "What is happening at Benapole? Army on patrol, trains and trade stopped",
+    "style": "R4 map-led: real OSM map with camera fly, pin drop, route line draw, tilted photo cards, wipe/pop text, teal P6; music 84bpm D-minor strings-like pad with staccato ostinato and heartbeat; SFX swish, pin pop, ping, camera shutter, low hit",
+    "voice": "af_heart + af_bella blend",
+    "palette": "P6",
+    "sources": [
+      "Dhaka Post",
+      "BBC",
+      "Channel i",
+      "Amar Desh",
+      "The Business Standard"
+    ],
+    "links": [
+      "https://www.dhakapost.com/country/508301",
+      "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "https://www.channelionline.com/border-32-districts-high-alert/",
+      "https://www.dailyamardesh.com/national/amd8zcpu1oz5o",
+      "https://www.tbsnews.net/bangladesh/police-ask-guests-vacate-hotels-near-benapole-port-journalists-relocated-1643716"
+    ],
+    "photo_credit": "Amar Desh, Channel i, via BBC (file); map data OpenStreetMap contributors",
+    "note": "New development after the 27 Dec hotels card: army patrol with armoured vehicles. Checkpoint count left out because outlets differ (20 vs 43)",
+    "date": "2026-12-27",
+    "time": "10:28",
+    "status": "published",
+    "file": "cards/2026-12-27/1028-reel.mp4",
+    "cover": "cards/2026-12-27/1028-reel-cover.jpg",
+    "media_id": "18142251214637678",
+    "permalink": "https://www.instagram.com/reel/DhcEb_YqsUI/",
+    "fb_video_id": "1903200110684544",
+    "fb_post_id": "122103608313594138",
+    "fb_permalink": "https://www.facebook.com/reel/1903200110684544/"
   }
 ]

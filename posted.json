@@ -2393,5 +2393,33 @@
   "permalink": "https://www.instagram.com/p/DhcrgXqDc54/",
   "fb_post_id": "1427873580419744_122103851943594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122103851943594138"
+ },
+ {
+  "headline": "Is your banking app back? Most banks restore online services after cyberattacks",
+  "type": "reel",
+  "style": "R3 split/phone-status: ATM photo hook, app list with toggles switching on, scrambling number, recovery bar, terminal typing, OTP boxes, slate-pink P5; RGB glitch and wipe animations; music 122bpm E-minor electronic arpeggio with kick and clap; SFX glitch zap, toggle pops, typing clicks, booms",
+  "palette": "P5",
+  "palette_reason": "apps and cyber story",
+  "sources": [
+   "The Business Standard",
+   "The Daily Star (via Asia News Network)"
+  ],
+  "links": [
+   "https://www.tbsnews.net/economy/banking/most-banks-restore-digital-banking-services-bkash-nagad-fully-operational-1644326",
+   "https://www.tbsnews.net/economy/banking/cyberattacks-steal-tk54cr-four-banks-nagad-tk20cr-recovered-1642561",
+   "https://asianews.network/13-of-14-cyberattack-hit-institutions-had-servers-down-says-bangladesh-bank/"
+  ],
+  "photo_credit": "Prothom Alo (file photos)",
+  "note": "New development after the 25 Dec theft post: services restored on 27 Dec. The restoration itself was read only in TBS; the attack background is in both outlets",
+  "date": "2026-12-27",
+  "time": "16:25",
+  "image": "cards/2026-12-27/1612-reel.mp4",
+  "cover": "cards/2026-12-27/1612-reel-cover.jpg",
+  "status": "published",
+  "media_id": "18086385014465119",
+  "permalink": "https://www.instagram.com/reel/Dhcr1enpq2o/",
+  "fb_video_id": "1905920994189721",
+  "fb_post_id": "122103888591594138",
+  "fb_permalink": "https://www.facebook.com/reel/1905920994189721/"
  }
 ]

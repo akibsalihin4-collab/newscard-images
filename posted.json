@@ -2208,5 +2208,34 @@
   "permalink": "https://www.instagram.com/p/DhcW_5AIcLD/",
   "fb_post_id": "1427873580419744_122103717759594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122103717759594138"
+ },
+ {
+  "type": "reel",
+  "headline": "Gold price falls to Tk 2,00,504 per bhori",
+  "style": "R6 data/infographic: photo top with black-gold panel, roll-down counter, SVG price line drawing on, growing rate bars, mask wipes; music 112bpm bright corporate plucks in A major with kick and clap; SFX cash register ding, counter ticks, rising/falling glide, soft whoosh",
+  "voice": "af_heart + af_bella blend",
+  "palette": "P7",
+  "sources": [
+   "Prothom Alo",
+   "Channel i",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.prothomalo.com/business/industry/3ihhz3vdo6",
+   "https://www.channelionline.com/gold-price-falls-again-4/",
+   "https://www.dailyamardesh.com/business/economy/amdbezr6sh9xw"
+  ],
+  "photo_credit": "Prothom Alo, Channel i",
+  "note": "New development after the 24 Dec price rise card",
+  "date": "2026-12-27",
+  "time": "13:26",
+  "status": "published",
+  "file": "cards/2026-12-27/1327-reel.mp4",
+  "cover": "cards/2026-12-27/1327-reel-cover.jpg",
+  "media_id": "18168381952507029",
+  "permalink": "https://www.instagram.com/reel/DhcXM9vxlmb/",
+  "fb_video_id": "1503195214519987",
+  "fb_post_id": "122103731715594138",
+  "fb_permalink": "https://www.facebook.com/reel/1503195214519987/"
  }
 ]

@@ -118,6 +118,12 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   heart -> michael -> fenrir -> heart. Do not blend voices and do not use any other voice. Keep the expressive method
   (conversational short lines, per-line speed 0.95-1.08, natural pauses, ffmpeg polish; calm and slower for sad news).
   Log "voice": "heart" / "michael" / "fenrir".
+- NATURAL NARRATION ENGINE (user, 27 Dec 2026): ALWAYS make the voice with assets/reel/tts_natural.py
+  (narrate(lines, voice, outfile)). It splits lines into phrases, gives each phrase its own speed and a small pitch
+  movement (intonation: up on hooks and questions, down at sentence ends), adds soft breaths between sentences, light
+  room tone and broadcast polish. Write each line with a mood tag: hook / fact / close / sad. Write like a person
+  talking: short sentences, contractions ("didn't", "it's"), a hook question or "Now?" style turns where natural, no
+  long lists. For deaths/tragedy use only "sad" and "fact" moods, no exclamation, no hook tricks.
 - Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice af_heart (the user chose it),
   speed 1.0), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.

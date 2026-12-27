@@ -38,31 +38,23 @@ m+=pad
 m[:int(0.5*sr)]*=np.linspace(0,1,int(0.5*sr))  # music enters after riser
 m=m/np.max(np.abs(m))*0.9
 sf.write('music.wav',m,sr)
-# SFX
-fx=np.zeros(N)
-def add(sig,at,g=1):
-  s=max(0,int(at*sr)); e=min(N,s+len(sig))
-  if e>s: fx[s:e]+=g*sig[:e-s]
-def whoosh(L=.55):
-  n=int(L*sr); x=rng.normal(0,1,n); env=np.sin(np.pi*np.arange(n)/n)**2
-  a=0.02+0.5*np.sin(np.pi*np.arange(n)/n)**3; return lp(x,a)*env*1.6
-def impact():
-  n=int(1.6*sr); t=np.arange(n)/sr
-  boom=np.sin(2*np.pi*(32*t+(90-32)*(1-np.exp(-t*12))/12))*np.exp(-t*3.2)
-  crack=lp(rng.normal(0,1,n),0.25)*np.exp(-t*18)
-  return boom*1.0+crack*0.8
-def riser(L=.55):
-  n=int(L*sr); t=np.arange(n)/sr; x=rng.normal(0,1,n)
-  return lp(x,0.02+0.4*(t/L)**2)*(t/L)**2*1.5+0.25*np.sin(2*np.pi*(200*t+600*t*t/L))*(t/L)
-def tick():
-  n=int(.04*sr); t=np.arange(n)/sr; return np.sin(2*np.pi*2200*t)*np.exp(-t*120)
-add(riser(),0); add(impact(),0.55,0.9)
+# SFX from the natural library
+import soundfile as sf2
+LIB='/home/user/news-card/sfx/lib/'
+fx=np.zeros((N,2))
+def load(n):
+  a,r=sf2.read(LIB+n+'.wav'); return a if a.ndim==2 else np.stack([a,a],1)
+def add(name,at,g=1):
+  a=load(name); s=max(0,int(at*sr)); e=min(N,s+len(a))
+  if e>s: fx[s:e]+=g*a[:e-s]
+add('riser',-0.65+0.6,0.5); add('impact_deep',0.55,0.8)
 acc=0
 for i in range(5):
-  if i>0: add(whoosh(),acc-0.3,0.8)
-  add(tick(),acc+0.2,0.35)
-  if i==3: add(impact(),acc+0.6,0.8)
-  if i==4: add(impact(),acc+0.3,0.6)
+  if i>0: add('whoosh_soft',acc-0.4,0.55)
+  add('click',acc+0.2,0.35)
+  if i==2: add('paper',acc+0.4,0.3)
+  if i==3: add('impact_soft',acc+3.6,0.7); add('shutter',acc+0.1,0.4)
+  if i==4: add('chime',acc+0.3,0.35)
   acc+=D[i]
-fx=fx/np.max(np.abs(fx))*0.95
+fx=fx/np.max(np.abs(fx))*0.9
 sf.write('sfx.wav',fx,sr); json.dump(D,open('D.json','w')); print(T)

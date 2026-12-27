@@ -2583,5 +2583,33 @@
   "fb_video_id": "1733553021760631",
   "fb_post_id": "122104038063594138",
   "fb_permalink": "https://www.facebook.com/reel/1733553021760631/"
+ },
+ {
+  "headline": "Police officer shot dead in attack in Jashore",
+  "layout": "L8",
+  "palette": "P3",
+  "layout_reason": "bold statement over a real same-day photo of police in Jashore; the attack photos show the victim, so they were not used",
+  "palette_reason": "killing of a police officer",
+  "sources": [
+   "The Business Standard",
+   "Channel i",
+   "Risingbd"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/cop-shot-dead-five-others-injured-attack-police-jashore-1644631",
+   "https://www.channelionline.com/jashore-db-police-si-killed-5-injured/",
+   "https://www.risingbd.com/bangladesh/news/677747"
+  ],
+  "photo_credit": "TBS",
+  "note": "Injured counts differ (5 to 7), so the card says several. Some outlets blame Awami League activists, TBS says unidentified assailants; no party named in the post. Also covers the 4pm crude bombs at Jashore Central Jail",
+  "image": "cards/2026-12-27/2020-1.jpg",
+  "image_bn": "cards/2026-12-27/2020-1-bn.jpg",
+  "date": "2026-12-27",
+  "time": "20:08",
+  "status": "published",
+  "media_id": "17926251615530299",
+  "permalink": "https://www.instagram.com/p/DhdG2Fyjf08/",
+  "fb_post_id": "1427873580419744_122104070679594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104070679594138"
  }
 ]

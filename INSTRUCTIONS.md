@@ -50,6 +50,19 @@ you, so each post reaches more people (a small page that posts too often gets le
 - Spacing on Facebook: at least 60 minutes between Facebook card posts; at most 1 per run (2 only for a real
   emergency). Stop at 10 Facebook cards a day except a true national emergency. Night runs: Facebook only for
   emergencies.
+- GROWTH CONTENT for Facebook (user: give good content to reach followers). Among the 8-10, favour what people in
+  Bangladesh like to SHARE and comment on, always real and verified:
+  * "What it means for you" posts: price changes (fuel, gas, rice, onion, electricity), holidays, exam/admission
+    dates, train/bus/flight changes, bank/NID/passport service news, weather alerts - with the practical key facts.
+  * Pride and achievement: Bangladeshis winning abroad, students/olympiads, sports wins, records, big projects done.
+  * Human and kindness stories (dignity first).
+  * Big, clear explainers: when a big story breaks, an L48-style or multi-photo Facebook post (2-4 cards: what
+    happened / why / what next) instead of one card - at most 1 such post a day.
+  * Strong visuals: the most beautiful real photo of the day (nature, weather, festivals, cityscape) with the news.
+- Facebook timing: put the strongest posts in the peak hours (12:30-14:30 and 19:30-22:30 Dhaka); avoid early
+  morning for the best story of the day.
+- Writing: Bangla captions short and warm (60-120 words), a strong first line (it shows before "See more"),
+  2-3 hashtags only, and a natural question for comments when suitable. Never clickbait, never fake urgency.
 - Reels: unchanged (all 5 go to both Instagram and Facebook), but they do not count toward the 10.
 - Bangla captions on Facebook end with a short natural question to invite comments when it fits (e.g. "আপনার মত
   কী?"), never on deaths or tragedies.

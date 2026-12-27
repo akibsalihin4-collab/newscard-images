@@ -2477,5 +2477,31 @@
   "fb_post_id": "1427873580419744_122103937671594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122103937671594138",
   "status": "published"
+ },
+ {
+  "headline": "Police officer shot in Chattogram",
+  "layout": "L51",
+  "palette": "P3",
+  "layout_reason": "story tied to one place; the only event photos show the injured officer, so a real street map is used instead",
+  "palette_reason": "violent attack on police",
+  "sources": [
+   "Prothom Alo",
+   "Risingbd"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/district/2wlszeq9y3",
+   "https://www.risingbd.com/bangladesh/news/677716"
+  ],
+  "photo_credit": "Map data: OpenStreetMap contributors",
+  "note": "No suspect named; claim about who fired is attributed to police in the caption, not on the card",
+  "date": "2026-12-27",
+  "time": "18:09",
+  "image": "cards/2026-12-27/1809-1.jpg",
+  "image_bn": "cards/2026-12-27/1809-1-bn.jpg",
+  "media_id": "17982972681156872",
+  "permalink": "https://www.instagram.com/p/Dhc5NS0FYMn/",
+  "status": "published",
+  "fb_post_id": "1427873580419744_122103973527594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122103973527594138"
  }
 ]

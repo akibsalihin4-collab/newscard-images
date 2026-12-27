@@ -439,7 +439,7 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
-## The 51 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
+## The 52 layouts (L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.
  L3. NEWSPAPER FRONT PAGE (user's own JE Mamun card) - arrests, court, people. White. Black logo top-left. Masthead: thick black top rule (6px) and thin bottom rule; between them mono caps "LABEL · TOPIC" left (label in blue) and "OUTLET · DATE" right. Black Playfair Display 900 headline (~84px, 2 lines), name/key phrase in blue italic. Large grayscale photo below (full width minus margins, ~640px tall). One short Inter paragraph (30px, #333). Headline 5-8 words.
@@ -670,5 +670,22 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    between the figures. NO ARROWS pointing at anyone (the user's instruction). The quote must be word-for-word from
    two real outlets; statements attacking a named person or party still follow the HOLD rule unless the user asks
    for the post.
- L28-L52: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
+ L53. PROJECT POSTER: BIG HEADLINE + FACT-ICON PANEL + LOCATOR MAP (Titas Gas Project poster, saved by the user on
+   27 Dec 2026) - mega projects, energy (gas, power plants), infrastructure (bridges, metro, ports, roads), new
+   factories, government development schemes, big investments. Full-bleed REAL wide/aerial photo of the project or
+   site (bright daylight look, sky in the top third; soft white wash gradient over the top ~35% so text is readable).
+   Top-left: a tiny spaced-caps kicker in 2 lines (Inter 600 15px, letter-spacing 6px, dark grey, e.g. "ENERGY
+   UPDATE / BANGLADESH") followed by a thin horizontal rule running right. Headline 2 lines, left: line 1 in near-black
+   #111 and line 2 in the palette's accent colour (default deep green #1f6b3a for energy/environment; P1 blue for
+   transport/infrastructure; P6 cyan for science/tech; P7 gold-black for money), Inter 900 / Archivo Black ~84px,
+   letter-spacing -2px. Left side below: a frosted white rounded panel (rgba(255,255,255,.78), backdrop blur, radius
+   22px, ~420px wide) with 3-4 fact rows separated by thin lines: a dark round icon (~70px, #1f2a24 with a white
+   outline SVG icon: rig, flame, bolt, chart, truck, money, calendar, people) + bold key fact (Inter 800 30px) and a
+   short grey second line (Inter 500 22px). Facts must be real numbers/claims from two outlets. Top-right: a flat map
+   of Bangladesh (Natural Earth/OSM outline, filled the accent colour at ~70%) with a dark location pin and the
+   site name + district in small text; tiny spaced caps tagline above it optional. Right-middle: a handwritten-style
+   2-3 line slogan (font "Caveat" or "Kalam", ~56px, dark, rotated -6deg, with a thin swash underline) - a short
+   neutral phrase about the story ("Gas for a Stronger Tomorrow"), never a fake quote. Logo top-right corner above the
+   map, source + photo credit small at the bottom. Real photo only (no AI renders like the reference, no fake signs).
+ L28-L53: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

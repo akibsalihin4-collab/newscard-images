@@ -2421,5 +2421,35 @@
   "fb_video_id": "1905920994189721",
   "fb_post_id": "122103888591594138",
   "fb_permalink": "https://www.facebook.com/reel/1905920994189721/"
+ },
+ {
+  "headline": "NID online services are down across the country",
+  "layout": "L20",
+  "palette": "P1",
+  "layout_reason": "public service notice about an institution: caps headline over the Election Commission building; no official cut-out, a list of affected services instead",
+  "palette_reason": "informational public service story",
+  "sources": [
+   "Dhaka Mail",
+   "Banglanews24",
+   "Ajker Patrika",
+   "Bangladesh NID portal"
+  ],
+  "links": [
+   "https://dhakamail.com/national/352372",
+   "https://www.banglanews24.com/election-comission/news/bd/1702427.details",
+   "https://www.ajkerpatrika.com/national/ajpyjw4sj0nmk",
+   "https://services.nidw.gov.bd/"
+  ],
+  "photo_credit": "Dhaka Post (file photo)",
+  "note": "Outage also checked directly on the portal before posting",
+  "date": "2026-12-27",
+  "time": "17:10",
+  "image": "cards/2026-12-27/1710-1.jpg",
+  "image_bn": "cards/2026-12-27/1710-1-bn.jpg",
+  "media_id": "17948932971398210",
+  "permalink": "https://www.instagram.com/p/DhcycSVFZ0g/",
+  "fb_post_id": "1427873580419744_122103927945594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122103927945594138",
+  "status": "published"
  }
 ]

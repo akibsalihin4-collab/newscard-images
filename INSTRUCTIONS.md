@@ -155,6 +155,11 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   MUSIC (synthesize, never download): tense pulse (breaking/crime), deep drone + slow taiko (disaster/sad - no fast
   beat), upbeat electronic (sports/tech), warm piano-like plucks + soft pad (kindness/human), bright corporate (economy/
   infrastructure), dramatic strings-like pad + hits (politics/verdicts); change tempo (70-128 bpm) and key every reel.
+  NATURAL SFX LIBRARY (user, 27 Dec 2026): use the ready sound files in assets/reel/sfx/ (whoosh_soft, whoosh_fast,
+  impact_deep, impact_soft, riser, click, shutter, paper, typing, chime, tom - realistic, stereo, with room reverb;
+  made by assets/reel/make_sfx.py). Keep them NATURAL and subtle: SFX bus about -6 dB under the voice (volume ~0.5),
+  music ~0.35 and ducked under the voice; no cartoon, beep or game-like sounds; at most one sound per visual event.
+  Vary which sounds each reel uses. ONE voice per reel (heart/michael/fenrir rotation) - no duets.
   SFX (vary, keep tasteful): whoosh, impact/boom, riser, tick/typing clicks, camera shutter, glitch zap, paper rustle,
   pin pop, cash register ding (money), whistle/crowd swell (sports), soft chime (kindness). No comic sounds on tragic
   news; for deaths use only soft low tones.

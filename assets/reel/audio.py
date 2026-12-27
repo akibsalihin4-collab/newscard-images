@@ -40,7 +40,7 @@ m=m/np.max(np.abs(m))*0.9
 sf.write('music.wav',m,sr)
 # SFX from the natural library
 import soundfile as sf2
-LIB='/home/user/news-card/sfx/lib/'
+LIB='assets/reel/sfx/'
 fx=np.zeros((N,2))
 def load(n):
   a,r=sf2.read(LIB+n+'.wav'); return a if a.ndim==2 else np.stack([a,a],1)

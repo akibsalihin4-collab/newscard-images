@@ -112,6 +112,12 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   of 0.25-0.5 s between lines; then polish with ffmpeg: highpass 70 Hz, +2.5 dB presence at 3.5 kHz, gentle
   compressor, a very light room echo, loudnorm -15 LUFS. Facts must stay exactly true to the sources; for sad or
   tragic news use a calm, slower, serious tone (speed 0.92-0.95, no exclamations).
+- SECOND VOICE (user, 27 Dec 2026): a natural MALE voice = Kokoro blend am_michael 70% + am_fenrir 30% (vary the mix
+  per line between 70% and 85% michael), lang en-us, same expressive method and ffmpeg polish as the female voice
+  (see assets/reel/tts_male_reference.py). Use the voices by turns: alternate reels between the female voice
+  (af_heart + af_bella) and the male voice (michael + fenrir) - check the "voice" of the previous reel in posted.json.
+  For the biggest story of the day, one reel may use BOTH as two presenters taking turns line by line.
+  Log "voice": "female" / "male" / "duet".
 - Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice af_heart (the user chose it),
   speed 1.0), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.

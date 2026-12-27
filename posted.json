@@ -2715,5 +2715,34 @@
   "fb_skipped": true,
   "fb_reason": "user asked Instagram only",
   "note": "user-requested satire, not counted in the 5 daily reels"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "01:10",
+  "headline": "Army ordered into all of Jashore after deadly attacks",
+  "layout": "L4",
+  "palette": "P3",
+  "layout_reason": "serious security story: dark headline block above a sharp night photo of soldiers, shown at native size",
+  "palette_reason": "deadly violence and a major breaking government decision",
+  "sources": [
+   "Dhaka Post",
+   "Channel i",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508534",
+   "https://www.channelionline.com/jashore-deploys-army-control-law-order-situation/",
+   "https://www.dailyamardesh.com/bangladesh/khulna/amdj0432hgain"
+  ],
+  "photo_credit": "Dhaka Post (file photo)",
+  "note": "Night-run emergency (not counted in the daily range), BREAKING label used. New development after the 27 Dec Jashore police killing card. No party named; troop number not announced.",
+  "image": "cards/2026-12-28/0109-1.jpg",
+  "image_bn": "cards/2026-12-28/0109-1-bn.jpg",
+  "status": "published",
+  "media_id": "18622952929066540",
+  "permalink": "https://www.instagram.com/p/DhdpXMlDx1c/",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122104307313594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104307313594138"
  }
 ]

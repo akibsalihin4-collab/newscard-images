@@ -38,6 +38,22 @@ Work fully on your own. Do not ask questions. Do not wait for the user (except f
 
 
 
+## FACEBOOK SELECTION (user, 27 Dec 2026)
+Instagram stays the same (every card, 15-25 a day). The Facebook Page gets only the BEST 8-10 cards a day, chosen by
+you, so each post reaches more people (a small page that posts too often gets less News Feed reach).
+- For every card decide "fb": true/false before publishing and log it in posted.json ("fb_skipped": true with a
+  one-line "fb_reason" when skipped).
+- Post to Facebook: the biggest national stories, stories that touch daily life (prices, gas/power, transport,
+  exams, weather alerts, holidays, safety), strong human/kindness stories, big Bangladesh sports results, and very
+  big world news. Skip on Facebook: minor or niche stories, follow-ups that add little, most international stories,
+  routine business/sports items, and anything too similar to a Facebook post from the last 3 hours.
+- Spacing on Facebook: at least 60 minutes between Facebook card posts; at most 1 per run (2 only for a real
+  emergency). Stop at 10 Facebook cards a day except a true national emergency. Night runs: Facebook only for
+  emergencies.
+- Reels: unchanged (all 5 go to both Instagram and Facebook), but they do not count toward the 10.
+- Bangla captions on Facebook end with a short natural question to invite comments when it fits (e.g. "আপনার মত
+  কী?"), never on deaths or tragedies.
+
 ## INSTAGRAM HEALTH CHECK (user, 27 Dec 2026 - every run, before posting)
 Goal: post the BIG news, but never hurt the account by over-posting.
 1. Quota: `GET /17841425414075098/content_publishing_limit?fields=config,quota_usage` (100 per 24 h). If quota_usage

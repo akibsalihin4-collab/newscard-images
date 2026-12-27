@@ -683,9 +683,7 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    outline SVG icon: rig, flame, bolt, chart, truck, money, calendar, people) + bold key fact (Inter 800 30px) and a
    short grey second line (Inter 500 22px). Facts must be real numbers/claims from two outlets. Top-right: a flat map
    of Bangladesh (Natural Earth/OSM outline, filled the accent colour at ~70%) with a dark location pin and the
-   site name + district in small text; tiny spaced caps tagline above it optional. Right-middle: a handwritten-style
-   2-3 line slogan (font "Caveat" or "Kalam", ~56px, dark, rotated -6deg, with a thin swash underline) - a short
-   neutral phrase about the story ("Gas for a Stronger Tomorrow"), never a fake quote. Logo top-right corner above the
+   site name + district in small text; tiny spaced caps tagline above it optional. NO handwritten slogan (the user removed it - never add a "Gas for a Stronger Tomorrow"-style line). Logo top-right corner above the
    map, source + photo credit small at the bottom. Real photo only (no AI renders like the reference, no fake signs).
  L28-L53: replace the original yellow/red accents with our blues. Leave out ad strips, sponsor banners, other pages' logos and "Swipe" buttons. L28, L31, L32 and L33 share the centred tag + caps headline with L15: use only one of these five in any 4 posts in a row.
  Sports layouts: no sponsor logos added by us; crests only as small identifiers of the teams playing.

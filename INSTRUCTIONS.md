@@ -108,16 +108,16 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   a robot reading. Use assets/reel/tts_expressive.py: write the script conversationally in short sentences (a hook
   line, then facts, then a warm sign-off), with natural punctuation for emphasis and pauses ("...", "?", "!", commas;
   "!" only on positive/surprising hooks, never on deaths or tragedy); vary speed per line (hook ~1.05-1.08, facts
-  ~0.95-1.0, sign-off ~0.98); blend the af_heart style with af_bella (heart 70-90%) and vary the mix per line; pauses
+  ~0.95-1.0, sign-off ~0.98); pauses
   of 0.25-0.5 s between lines; then polish with ffmpeg: highpass 70 Hz, +2.5 dB presence at 3.5 kHz, gentle
   compressor, a very light room echo, loudnorm -15 LUFS. Facts must stay exactly true to the sources; for sad or
   tragic news use a calm, slower, serious tone (speed 0.92-0.95, no exclamations).
-- SECOND VOICE (user, 27 Dec 2026): a natural MALE voice = Kokoro blend am_michael 70% + am_fenrir 30% (vary the mix
-  per line between 70% and 85% michael), lang en-us, same expressive method and ffmpeg polish as the female voice
-  (see assets/reel/tts_male_reference.py). Use the voices by turns: alternate reels between the female voice
-  (af_heart + af_bella) and the male voice (michael + fenrir) - check the "voice" of the previous reel in posted.json.
-  For the biggest story of the day, one reel may use BOTH as two presenters taking turns line by line.
-  Log "voice": "female" / "male" / "duet".
+- THREE REEL VOICES (user, 27 Dec 2026, latest - replaces any other voice rule): exactly three Kokoro voices, ONE
+  voice per reel, used in rotation: (1) "heart" = af_heart, (2) "michael" = am_michael, (3) "fenrir" = am_fenrir
+  (all lang en-us). Read the "voice" of the last reel in posted.json and use the next one in the order
+  heart -> michael -> fenrir -> heart. Do not blend voices and do not use any other voice. Keep the expressive method
+  (conversational short lines, per-line speed 0.95-1.08, natural pauses, ffmpeg polish; calm and slower for sad news).
+  Log "voice": "heart" / "michael" / "fenrir".
 - Voice: English narration of the facts with Kokoro (see DOCUMENTARY.md for install: kokoro-onnx, voice af_heart (the user chose it),
   speed 1.0), timed to the scenes; fallback Piper, then gTTS; if all fail, add a soft generated ambient tone
   (ffmpeg sine/anoisesrc, very low volume) - never copyrighted music.

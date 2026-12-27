@@ -2529,5 +2529,31 @@
   "status": "published",
   "fb_post_id": "1427873580419744_122103990795594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122103990795594138"
+ },
+ {
+  "headline": "US Embassy warns its citizens in Bangladesh over cocktail explosives",
+  "layout": "L37",
+  "palette": "P1",
+  "layout_reason": "official statement between two countries: headline bars, flags and the real embassy building; no speaker, so the building carries the card",
+  "palette_reason": "official diplomatic advisory; also breaks a run of red cards",
+  "sources": [
+   "The Business Standard",
+   "US Embassy Dhaka"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/us-urges-citizens-bangladesh-exercise-caution-amid-security-concerns-1644601",
+   "https://bd.usembassy.gov/security-alert-u-s-embassy-dhaka-bangladesh-december-27-2026/"
+  ],
+  "photo_credit": "TBS (file photo)",
+  "note": "TBS article read in full; the embassy page blocks bots, its alert text was confirmed through search results only",
+  "date": "2026-12-27",
+  "time": "19:10",
+  "image": "cards/2026-12-27/1910-1.jpg",
+  "image_bn": "cards/2026-12-27/1910-1-bn.jpg",
+  "status": "published",
+  "media_id": "18123883682464469",
+  "permalink": "https://www.instagram.com/p/DhdAOCAj310/",
+  "fb_post_id": "1427873580419744_122104018581594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104018581594138"
  }
 ]

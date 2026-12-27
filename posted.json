@@ -2663,5 +2663,42 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "Facebook already has more than 10 card posts today"
+ },
+ {
+  "headline": "Going out on Monday, 28 December? What is closed and what is on",
+  "type": "reel",
+  "style": "R5 newspaper/paper: taped photo clippings on newsprint, marker highlights drawing on, rubber stamps, 3D page-flip transitions, gold-black P7; music 80bpm F-minor pizzicato with soft marimba and pad; SFX paper rustle, marker stroke, stamp thud",
+  "palette": "P7",
+  "palette_reason": "bold non-tragic public notice",
+  "sources": [
+   "Risingbd",
+   "Channel i",
+   "Dhaka Post",
+   "Prothom Alo",
+   "Dhaka Mail",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.risingbd.com/bangladesh/news/677773",
+   "https://www.dhakapost.com/country/508497",
+   "https://www.risingbd.com/bangladesh/news/677757",
+   "https://www.channelionline.com/bhomra-land-port-import-export-halted/",
+   "https://www.channelionline.com/khaleda-zia-first-death-anniversary/",
+   "https://www.risingbd.com/national/news/677677",
+   "https://dhakamail.com/politics/352450",
+   "https://www.dailyamardesh.com/politics/amdolkm04iqcu"
+  ],
+  "photo_credit": "Dhaka Post, Risingbd, Prothom Alo (file photos), Channel i",
+  "note": "New: Benapole market and Bhomra port closures, NCP sit-in. Padma trains and the exam were posted earlier today and appear only as list items. No news card this run: 25 already posted, nothing big enough and verified. Reports that Hasina's return time changed were not verified",
+  "date": "2026-12-27",
+  "time": "22:11",
+  "image": "cards/2026-12-27/2211-reel.mp4",
+  "cover": "cards/2026-12-27/2211-reel-cover.jpg",
+  "status": "published",
+  "media_id": "18123046547046238",
+  "permalink": "https://www.instagram.com/reel/DhdU7aVKCpx/",
+  "fb_video_id": "1237436518708866",
+  "fb_post_id": "122104187457594138",
+  "fb_permalink": "https://www.facebook.com/reel/1237436518708866/"
  }
 ]

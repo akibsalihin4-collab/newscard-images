@@ -3116,5 +3116,32 @@
   "note": "user asked to verify and post. Next update only if she crosses, turns back or is arrested.",
   "fb_skipped": true,
   "fb_reason": "held: story moving fast (reports she was sent back, unconfirmed at 13:10); post a fresh update instead once confirmed"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:14",
+  "headline": "India tells its citizens in Bangladesh to limit movement and avoid protests",
+  "layout": "L30",
+  "palette": "P1",
+  "layout_reason": "official notice with one service fact (24x7 helplines): header bar and number block over a sharp photo of the ministry, light card after several dark ones",
+  "palette_reason": "calm official advisory",
+  "sources": [
+   "Dhaka Post",
+   "Amar Desh",
+   "India's Ministry of External Affairs"
+  ],
+  "links": [
+   "https://www.dhakapost.com/international/508611",
+   "https://www.dailyamardesh.com/world/india/amdd9ho25db2h"
+  ],
+  "photo_credit": "via Amar Desh (file photo)",
+  "image": "cards/2026-12-28/1314-1.jpg",
+  "image_bn": "cards/2026-12-28/1314-1-bn.jpg",
+  "status": "published",
+  "media_id": "18293890402290573",
+  "permalink": "https://www.instagram.com/p/Dhe8OMWDym_/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "60-minute Facebook spacing; the Hasnat quote card is already planned for about 13:28"
  }
 ]

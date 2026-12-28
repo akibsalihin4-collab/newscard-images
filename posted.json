@@ -3719,5 +3719,33 @@
   "fb_time": "21:25",
   "user_requested": true,
   "note": "user lifted the HOLD and approved this card. Do not post this story again unless the case is named or there is a court update."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "21:27",
+  "headline": "52nd special BCS: 700 administration and police posts planned",
+  "layout": "L41",
+  "palette": "P1",
+  "layout_reason": "L41, 0 uses in 7 days (never used); one giant number is the story",
+  "palette_reason": "official government recruitment news",
+  "sources": [
+   "Ekushey TV",
+   "Barta24"
+  ],
+  "links": [
+   "https://www.ekushey-tv.com/national-news/1360873111111182708",
+   "https://barta24.com/details/national/354442",
+   "https://dailybanglapost.com/national/80259"
+  ],
+  "photo_credit": "Barta24 (file photo)",
+  "image": "cards/2026-12-28/2127-2.jpg",
+  "image_bn": "cards/2026-12-28/2127-2-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18448002670181003",
+  "permalink": "https://www.instagram.com/p/Dhf0pRMDCnf/",
+  "fb_post_id": "1427873580419744_122105155053594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105155053594138",
+  "note": "Went out 2 minutes after the user-requested Mashrafe post (21:25) on both platforms; spacing rule missed by mistake. Next Facebook card not before 22:27."
  }
 ]

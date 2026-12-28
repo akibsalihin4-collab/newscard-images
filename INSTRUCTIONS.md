@@ -215,6 +215,13 @@ ROTATION ACROSS DAYS (user, 28 Dec 2026 - "ghuraiye use korba, ekrokom design sh
   back in rotation: use it for economy, trade, ports, ships, rail, roads, diplomacy and big politics, roughly once
   every 2 days when such a story comes (it suited the train card well).
 - A custom design (not L1-L53) only when the user asks for it.
+- HARD CAPS (user, 28 Dec 2026 - "beshi use hoise je design gula, oigula beshi use korba na"):
+  * A layout may be used at most 2 times in any 7 days, and never again within its next 15 posts.
+  * Among the layouts that fit the story, ALWAYS pick the one with the FEWEST uses in the last 7 days (tie: the one
+    used longest ago). Fit still matters: do not force a sports layout on politics, etc.
+  * Each run, before building cards, print a small usage table (layout: uses in 7 days, last used) from posted.json
+    and log the chosen layout's count in "layout_reason" (e.g. "L33, 0 uses in 7 days, fits a deal story").
+  * Goal: across a week, EVERY one of the 52 layouts gets used, none dominates.
 
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool

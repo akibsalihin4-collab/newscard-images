@@ -3271,5 +3271,27 @@
   "fb_skipped": true,
   "fb_reason": "60-minute spacing; the Hasina card went to Facebook at 13:46",
   "note": "Outlets accuse different groups, so no party is named on the card or in the caption."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "14:03",
+  "headline": "Not allowed in, Hasina sheds crocodile tears",
+  "layout": "L8",
+  "palette": "P1",
+  "layout_reason": "user asked for a new design with the press-conference photo plus the 2024 metro tissue photo",
+  "palette_reason": "yellow highlight on dark photo",
+  "sources": [
+   "The Daily Star",
+   "Daily Pioneer",
+   "The Wall"
+  ],
+  "photo_credit": "Reuters; PMO via AFP (July 2024 file, labelled)",
+  "media_id": "18158089087536844",
+  "permalink": "https://www.instagram.com/p/DhfB4O6HYQZ/",
+  "image": "cards/2026-12-28/1403-hasina-tears.jpg",
+  "image_bn": "cards/2026-12-28/1403-hasina-tears-bn.jpg",
+  "fb_post_id": "1427873580419744_122104802049594138",
+  "fb_time": "14:03",
+  "note": "user-approved 'crocodile tears' wording (opinion, user's call). Do not post this story again."
  }
 ]

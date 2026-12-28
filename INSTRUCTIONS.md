@@ -33,7 +33,15 @@ Spacing: publish the first card as soon as it is ready, then at least ~10 minute
 while waiting). If one run has more stories than fit before the next run starts (about 5), post the best ones and
 leave the rest for the next run if they are still fresh. If nothing new and good, post 0 and say so.
 Technical cap: Instagram allows about 100 API posts per 24 hours; the daily range above (max 25) keeps us far below it.
-REELS: 5 reels a day - in the 10:05, 13:05, 16:05, 19:05 and 22:05 runs (see "## DAILY REELS" below). 
+REELS: 5 reels a day - in the 10:05, 13:05, 16:05, 19:05 and 22:05 runs (see "## STORY WATCH (user, 28 Dec 2026) - Sheikh Hasina at Petrapole
+Every run on 28-29 Dec 2026: check whether Sheikh Hasina was sent back / turned away at Petrapole, returned to
+Kolkata/Delhi, crossed into Bangladesh, or was arrested. Post a fresh, well-designed update card (IG + Bangla FB,
+counts as Facebook pick) ONLY once TWO reliable outlets (e.g. Prothom Alo, Daily Star, bdnews24, TBS, Reuters, AFP,
+BBC, Anandabazar) report it in their own voice. A single aide's or party's claim is not enough. Never repeat an
+update already in posted.json. Use a strong layout not used earlier that day (e.g. the step-timeline design of the
+13:04 card, updated). Remove this section after 29 Dec 2026.
+
+## DAILY REELS" below). 
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).
 
 

@@ -3088,5 +3088,32 @@
   "image_bn": "cards/2026-12-28/1252-hasnat-quote-bn.jpg",
   "fb_pending": "Bangla card scheduled for about 13:28 (60 min after the 12:27 FB post)",
   "note": "user asked for this post; attributed claim from his Facebook post, no official confirmation. Do not repost."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:04",
+  "headline": "Hasina enters Petrapole immigration centre",
+  "layout": "custom timeline (dark headline + photo band + progress steps)",
+  "palette": "P1",
+  "label": "LIVE UPDATE",
+  "layout_reason": "user asked for a better design: step timeline shows how far she has got (reached, spoke, immigration, crossing ?)",
+  "palette_reason": "neutral blue for a contested political figure",
+  "sources": [
+   "Prothom Alo",
+   "Risingbd",
+   "NPB News"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/fu75pfo7xv",
+   "https://www.risingbd.com/international/news/677865",
+   "https://www.npbnews.com/political-news/awami-league/67940"
+  ],
+  "photo_credit": "Reuters",
+  "media_id": "18220245325367914",
+  "permalink": "https://www.instagram.com/p/Dhe7FIuDOgt/",
+  "image": "cards/2026-12-28/1259-hasina-immigration.jpg",
+  "image_bn": "cards/2026-12-28/1259-hasina-immigration-bn.jpg",
+  "fb_pending": "Bangla card after the Hasnat FB post (13:28) + 60 min, about 14:28",
+  "note": "user asked to verify and post. Next update only if she crosses, turns back or is arrested."
  }
 ]

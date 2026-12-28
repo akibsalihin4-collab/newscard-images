@@ -3162,5 +3162,34 @@
   "fb_post_id": "1427873580419744_122104781997594138",
   "fb_time": "13:33",
   "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:24",
+  "headline": "Hasina reaches the zero point, turns back and says Bangladesh denied her entry",
+  "layout": "L16 (mixed-size stack) + step timeline",
+  "palette": "P1",
+  "layout_reason": "decisive development: mixed-size headline over the sharp Reuters press photo, with a timeline of her steps as the story watch suggested",
+  "palette_reason": "neutral blue for a contested political figure",
+  "sources": [
+   "The Indian Express",
+   "Amar Desh",
+   "TV9 Bangla"
+  ],
+  "links": [
+   "https://indianexpress.com/article/india/sheikh-hasina-bangladesh-return-news-live-updates-awami-league-security-11023416/",
+   "https://www.dailyamardesh.com/national/amdmq545qr846",
+   "https://tv9bangla.com/india/sheikh-hasina-denied-entry-at-bangladesh-return-from-zero-point-1371695.html"
+  ],
+  "photo_credit": "Reuters",
+  "image": "cards/2026-12-28/1324-2.jpg",
+  "image_bn": "cards/2026-12-28/1324-2-bn.jpg",
+  "status": "published",
+  "media_id": "18001428846024692",
+  "permalink": "https://www.instagram.com/p/Dhe9XdkD_EY/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "the chat session's Bangla version went out at 13:27; a duplicate from this run (13:28) was deleted at once",
+  "note": "Story watch: turn-back is posted. Outlets disagree on the reason (documents, unrest). Next update only if she tries again, crosses or is arrested."
  }
 ]

@@ -2905,6 +2905,42 @@
   "photo_credit": "via Amar Desh",
   "image": "cards/2026-12-28/1025-3-held.jpg",
   "image_bn": "cards/2026-12-28/1025-3-held-bn.jpg",
-  "note": "HELD: casualty numbers still changing and it is disputed who fired. Re-check the toll before posting."
+  "note": "HELD: casualty numbers still changing and it is disputed who fired. Re-check the toll before posting. At 10:14 Jago News already reported 2 dead and 50+ hurt."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "10:22",
+  "headline": "Bangladesh on edge: what we know this morning",
+  "type": "reel",
+  "style": "R2 full-bleed photos with big kinetic words: word-by-word blur-to-sharp pops, zoom punch-ins, side wipe between photos; music 72bpm C-minor deep drone with slow toms; SFX soft impact, soft whoosh, shutter, paper",
+  "voice": "michael",
+  "palette": "P3",
+  "palette_reason": "national security crisis with deaths",
+  "sources": [
+   "Dhaka Post",
+   "BBC Bangla",
+   "The Business Standard",
+   "Prothom Alo",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508566",
+   "https://www.dhakapost.com/country/508567",
+   "https://www.dhakapost.com/country/508569",
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://www.tbsnews.net/bangladesh/bgb-blocks-satkhira-border-trucks-warns-against-crossing-1644926",
+   "https://www.channelionline.com/bhomra-land-port-import-export-halted/",
+   "https://en.prothomalo.com/bangladesh/oortyvy7xi"
+  ],
+  "photo_credit": "The Business Standard, Dhaka Post, Prothom Alo",
+  "image": "cards/2026-12-28/1025-reel.mp4",
+  "cover": "cards/2026-12-28/1025-reel-cover.jpg",
+  "status": "published",
+  "media_id": "17924762694556089",
+  "permalink": "https://www.instagram.com/reel/DhenvqRulrA/",
+  "fb_video_id": "1851451829437522",
+  "fb_post_id": "122104663341594138",
+  "fb_permalink": "https://www.facebook.com/reel/1851451829437522/",
+  "note": "10:05-run reel. Kalna Bridge shooting left out (held)."
  }
 ]

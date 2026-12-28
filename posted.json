@@ -3373,5 +3373,32 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "15:26",
+  "headline": "Fatikchhari police station attacked, vehicles torched",
+  "layout": "L49",
+  "palette": "P3",
+  "layout_reason": "L49, 0 uses in 7 days; dark map with the blocked highway as a dashed route, plus the real photo",
+  "palette_reason": "violent attack and arson",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/crime/fatikchhari-police-station-attacked-3-pickup-vans-5-motorcycles-set-fire-1645191",
+   "https://en.prothomalo.com/bangladesh/local-news/cw4b73i28x"
+  ],
+  "photo_credit": "Prothom Alo",
+  "status": "published",
+  "media_id": "17934855216427798",
+  "permalink": "https://www.instagram.com/p/DhfLUFCDoPl/",
+  "image": "cards/2026-12-28/1525-2.jpg",
+  "image_bn": "cards/2026-12-28/1525-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today",
+  "note": "Attackers' party is alleged by outlets, so no party is named as attacker on the card or in the caption."
  }
 ]

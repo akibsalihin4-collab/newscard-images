@@ -2744,5 +2744,33 @@
   "fb": true,
   "fb_post_id": "1427873580419744_122104307313594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122104307313594138"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "08:09",
+  "headline": "PM Tarique Rahman calls an all-party meeting today amid Hasina's return plan",
+  "layout": "L14",
+  "palette": "P1",
+  "layout_reason": "government decision: serif headline on black over a sharp wide portrait of the PM",
+  "palette_reason": "official political announcement, calm tone",
+  "sources": [
+   "Dhaka Post",
+   "The Business Standard",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508540",
+   "https://www.tbsnews.net/bangladesh/tarique-rahman-calls-all-party-meeting-amid-tensions-over-hasinas-announced-return",
+   "https://www.dailyamardesh.com/national/amd4ia3b12ckm"
+  ],
+  "photo_credit": "via Dhaka Post (file photo)",
+  "image": "cards/2026-12-28/0808-1.jpg",
+  "image_bn": "cards/2026-12-28/0808-1-bn.jpg",
+  "status": "published",
+  "media_id": "18394555591234428",
+  "permalink": "https://www.instagram.com/p/DheZTqKCfBP/",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122104579515594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104579515594138"
  }
 ]

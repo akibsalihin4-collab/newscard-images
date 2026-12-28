@@ -3013,5 +3013,30 @@
   "fb_skipped": true,
   "fb_reason": "user asked Instagram only",
   "note": "user-requested satire, not counted in the 5 daily reels"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "12:07",
+  "headline": "Sheikh Hasina seen in public for the first time since leaving Bangladesh",
+  "layout": "L4",
+  "palette": "P1",
+  "label": "BREAKING",
+  "layout_reason": "very big political story: dark headline top over the Reuters arrival photo",
+  "palette_reason": "neutral blue for a contested political figure",
+  "sources": [
+   "Prothom Alo",
+   "Ittefaq"
+  ],
+  "links": [
+   "https://prothomalo.com/bangladesh/fu75pfo7xv",
+   "https://www.ittefaq.com.bd/828611/"
+  ],
+  "photo_credit": "Reuters (via Prothom Alo)",
+  "media_id": "17917955079668798",
+  "permalink": "https://www.instagram.com/p/Dhe0nG2jC7T/",
+  "image": "cards/2026-12-28/1208-hasina-public.jpg",
+  "image_bn": "cards/2026-12-28/1208-hasina-public-bn.jpg",
+  "fb_pending": "Bangla card scheduled for about 12:27 (60 min after the 11:26 FB post)",
+  "note": "user-requested check; posted manually from the chat session. Next runs: do NOT post this story again; follow-ups only if she crosses/speaks on stage/is arrested."
  }
 ]

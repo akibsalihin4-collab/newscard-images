@@ -325,6 +325,11 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
 (from its own website) as a small credited badge. Save downloads in a new folder; process with python3 -I.
 
 ## 5. Build cards
+- HIGH QUALITY OUTPUT (user, 28 Dec 2026): render with deviceScaleFactor 2 (2160x2700 PNG), then save
+  Instagram = Lanczos downscale to 1080x1350 + light UnsharpMask(1,60,2), JPEG quality 95, subsampling 0;
+  Facebook = the 2160x2700 render resized to 2048x2560, JPEG quality 95, subsampling 0 (FB keeps up to 2048px).
+  Photos: source 1280px+ wide (prefer 1600px+), never upscale a photo more than 1.3x; if only small photos exist,
+  use a layout where the photo is smaller. Check the finished card at 100% zoom for blur before posting.
 - 1080x1350 (Instagram 4:5). HTML -> Playwright (chromium pre-installed): viewport 1080x1350, wait for
   networkidle + document.fonts.ready, screenshot .card. Look at every PNG; fix overlaps, orphan words,
   cut-off text, unreadable text, big gaps.

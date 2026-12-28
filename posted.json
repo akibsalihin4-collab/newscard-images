@@ -3481,5 +3481,57 @@
   "cover": "cards/2026-12-28/1605-reel-cover.jpg",
   "fb_video_id": "1012345518620927",
   "fb_permalink": "https://www.facebook.com/reel/1012345518620927/"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "17:11",
+  "headline": "44 parties demand an explanation from India",
+  "layout": "L33",
+  "palette": "P1",
+  "layout_reason": "L33, 0 uses in 7 days; two-country diplomacy story, flags behind the headline with the real meeting photo in place of an object cut-out",
+  "palette_reason": "official political and diplomatic statement",
+  "sources": [
+   "BBC Bangla",
+   "Channel i",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://www.channelionline.com/all-party-meeting-44-parties-sign-joint/",
+   "https://www.dailyamardesh.com/national/amdegmkt049k4"
+  ],
+  "photo_credit": "via Barta24",
+  "status": "published",
+  "media_id": "18151441816590919",
+  "permalink": "https://www.instagram.com/p/DhfXV1gmn1H/",
+  "image": "cards/2026-12-28/1710-1.jpg",
+  "image_bn": "cards/2026-12-28/1710-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already past its 10-card daily limit",
+  "note": "New development after the 14:14 unity card: the joint statement itself."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "17:11",
+  "headline": "Seven dead after gunfire near Kalna Bridge",
+  "layout": "L11",
+  "palette": "P3",
+  "layout_reason": "updates the 10:25 held L11 card",
+  "palette_reason": "deaths",
+  "status": "held",
+  "sources": [
+   "BBC Bangla",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://prothomalo.com/bangladesh/district/27ps45do83",
+   "https://protidinerbangladesh.com/country/192526"
+  ],
+  "photo_credit": "Collected, via Protidiner Bangladesh",
+  "image": "cards/2026-12-28/1710-2-held.jpg",
+  "image_bn": "cards/2026-12-28/1710-2-held-bn.jpg",
+  "note": "HELD: replaces the 10:25 held card. Toll of 7 comes only from BBC Bangla (Protidiner Bangladesh repeats BBC); Prothom Alo said 3. Who fired is disputed. Re-check the toll before posting."
  }
 ]

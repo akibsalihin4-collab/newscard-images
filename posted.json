@@ -3086,8 +3086,9 @@
   "permalink": "https://www.instagram.com/p/Dhe50kTkdTL/",
   "image": "cards/2026-12-28/1252-hasnat-quote.jpg",
   "image_bn": "cards/2026-12-28/1252-hasnat-quote-bn.jpg",
-  "fb_pending": "Bangla card scheduled for about 13:28 (60 min after the 12:27 FB post)",
-  "note": "user asked for this post; attributed claim from his Facebook post, no official confirmation. Do not repost."
+  "note": "user asked for this post; attributed claim from his Facebook post, no official confirmation. Do not repost.",
+  "fb_skipped": true,
+  "fb_reason": "user chose the Hasina turn-back card for this Facebook slot"
  },
  {
   "date": "2026-12-28",
@@ -3143,5 +3144,23 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "60-minute Facebook spacing; the Hasnat quote card is already planned for about 13:28"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:33",
+  "type": "fb_only",
+  "headline": "বর্ডার পর্যন্ত এসে... ফিরে গেলেন হাসিনা",
+  "layout": "custom split panels (photo top, India ✓ / Bangladesh ✕)",
+  "palette": "dark + green/red",
+  "sources": [
+   "Anandabazar (via Amar Desh)",
+   "TV9 Bangla",
+   "The Wall"
+  ],
+  "photo_credit": "TV9 Bangla",
+  "image_bn": "cards/2026-12-28/1330-hasina-went-back-bn.jpg",
+  "fb_post_id": "1427873580419744_122104781997594138",
+  "fb_time": "13:33",
+  "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again."
  }
 ]

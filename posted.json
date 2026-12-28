@@ -3038,7 +3038,8 @@
   "image_bn": "cards/2026-12-28/1208-hasina-public-bn.jpg",
   "note": "user-requested check; posted manually from the chat session. Next runs: do NOT post this story again; follow-ups only if she crosses/speaks on stage/is arrested.",
   "fb_post_id": "1427873580419744_122104745661594138",
-  "fb_time": "12:27"
+  "fb_time": "12:27",
+  "user_requested": true
  },
  {
   "date": "2026-12-28",
@@ -3161,7 +3162,8 @@
   "image_bn": "cards/2026-12-28/1330-hasina-went-back-bn.jpg",
   "fb_post_id": "1427873580419744_122104781997594138",
   "fb_time": "13:33",
-  "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again. DELETED by the user; replaced by the 13:46 drama card."
+  "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again. DELETED by the user; replaced by the 13:46 drama card.",
+  "user_requested": true
  },
  {
   "date": "2026-12-28",
@@ -3212,7 +3214,8 @@
   "image_bn": "cards/2026-12-28/1341-hasina-drama-bn.jpg",
   "fb_post_id": "1427873580419744_122104790631594138",
   "fb_time": "13:46",
-  "note": "user-approved witty headline ('drama') after the user deleted the earlier turn-back posts. Do not post this story again."
+  "note": "user-approved witty headline ('drama') after the user deleted the earlier turn-back posts. Do not post this story again.",
+  "user_requested": true
  },
  {
   "date": "2026-12-28",
@@ -3292,7 +3295,8 @@
   "image_bn": "cards/2026-12-28/1403-hasina-tears-bn.jpg",
   "fb_post_id": "1427873580419744_122104802049594138",
   "fb_time": "14:03",
-  "note": "user-approved 'crocodile tears' wording (opinion, user's call). Do not post this story again."
+  "note": "user-approved 'crocodile tears' wording (opinion, user's call). Do not post this story again.",
+  "user_requested": true
  },
  {
   "date": "2026-12-28",

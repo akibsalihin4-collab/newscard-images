@@ -65,6 +65,10 @@ you, so each post reaches more people (a small page that posts too often gets le
 - Spacing on Facebook: at least 60 minutes between Facebook card posts; at most 1 per run (2 only for a real
   emergency). Stop at 10 Facebook cards a day except a true national emergency. Night runs: Facebook only for
   emergencies.
+- USER-REQUESTED POSTS DO NOT COUNT (user, 28 Dec 2026): posts the user asked for in chat (logged with a note like
+  "user-approved", "user asked", "user chose", or made in the chat session, not by a scheduled run) are NOT counted
+  toward the 10-a-day Facebook limit. Count only cards the scheduled runs chose themselves. Add "user_requested": true
+  to such entries in posted.json. Keep the 60-minute spacing from ANY Facebook post, user-requested ones included.
 - GROWTH CONTENT for Facebook (user: give good content to reach followers). Among the 8-10, favour what people in
   Bangladesh like to SHARE and comment on, always real and verified:
   * "What it means for you" posts: price changes (fuel, gas, rice, onion, electricity), holidays, exam/admission

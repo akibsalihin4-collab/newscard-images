@@ -2860,5 +2860,51 @@
   "fb_skipped": true,
   "fb_reason": "max 1 Facebook card per run; the Hasina card went out about 15 minutes earlier",
   "note": "Not carded because facts are still changing: Kalna bridge gunfire (Gopalganj-Narail) and the Chittagong University rail crossing clash (2 reported dead)."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "10:11",
+  "headline": "India puts a five-year duty on jute goods from Bangladesh",
+  "layout": "L9",
+  "palette": "P7",
+  "layout_reason": "economy story with one key figure: newsprint headline over a strong jute worker photo, unlike the dark P3 card before it",
+  "palette_reason": "trade and money story",
+  "sources": [
+   "bdnews24.com",
+   "TaxGuru (Indian finance ministry notification)"
+  ],
+  "links": [
+   "https://bdnews24.com/bangladesh/duamj36jxd",
+   "https://taxguru.in/custom-duty/india-imposes-countervailing-duty-jute-products-bangladesh-nepal.html"
+  ],
+  "photo_credit": "Reuters via The Daily Star (file photo)",
+  "image": "cards/2026-12-28/1012-1.jpg",
+  "image_bn": "cards/2026-12-28/1012-1-bn.jpg",
+  "status": "published",
+  "media_id": "18479390713140188",
+  "permalink": "https://www.instagram.com/p/DhenUYzm0hX/",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122104655631594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104655631594138"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "10:25",
+  "headline": "One killed, 19 shot near Kalna Bridge, hospital says",
+  "layout": "L11",
+  "palette": "P3",
+  "status": "held",
+  "sources": [
+   "BBC Bangla",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://www.dailyamardesh.com/national/amd9pxddqh4ek"
+  ],
+  "photo_credit": "via Amar Desh",
+  "image": "cards/2026-12-28/1025-3-held.jpg",
+  "image_bn": "cards/2026-12-28/1025-3-held-bn.jpg",
+  "note": "HELD: casualty numbers still changing and it is disputed who fired. Re-check the toll before posting."
  }
 ]

@@ -2772,5 +2772,34 @@
   "fb": true,
   "fb_post_id": "1427873580419744_122104579515594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122104579515594138"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "08:25",
+  "headline": "Awami League convoy leaves Kolkata for the Bangladesh border",
+  "layout": "L3",
+  "palette": "P3",
+  "layout_reason": "political people-on-the-move story; white front page contrasts with the previous dark card and shows the wide event photo at native size",
+  "palette_reason": "tense national crisis with violence and a border alert",
+  "sources": [
+   "BBC Bangla",
+   "Amar Desh",
+   "The Tribune (ANI)"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://www.dailyamardesh.com/national/amdxm1rujjz0g",
+   "https://www.tribuneindia.com/news/awami-league-leaders/around-500-awami-league-leaders-to-return-with-hasina-to-bangladesh-former-mp-alam-chowdhury"
+  ],
+  "photo_credit": "Archishman Saha/BBC",
+  "image": "cards/2026-12-28/0825-2.jpg",
+  "image_bn": "cards/2026-12-28/0825-2-bn.jpg",
+  "status": "published",
+  "media_id": "18449602399176661",
+  "permalink": "https://www.instagram.com/p/DhebH9jEUME/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "max 1 Facebook card per run; all-party meeting card went out 16 minutes earlier",
+  "note": "Hasina's own location was unconfirmed at posting time."
  }
 ]

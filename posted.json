@@ -2971,5 +2971,32 @@
   "fb_skipped": true,
   "fb_reason": "max 1 Facebook card per run; the gold price card (daily life) goes to Facebook",
   "note": "Death toll of 2 agreed by police and hospital; injured count left out because outlets disagree; who fired is not stated as fact."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "11:26",
+  "headline": "Gold falls below Tk 2 lakh per bhori again after a second cut in two days",
+  "layout": "L1",
+  "palette": "P7",
+  "layout_reason": "one striking value: giant price over a real jewellery photo at native size, unlike the map card before it",
+  "palette_reason": "gold and money story",
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/business/industry/mcynhl5vch",
+   "https://www.dhakapost.com/economy/508577"
+  ],
+  "photo_credit": "Dhaka Post (file photo)",
+  "image": "cards/2026-12-28/1127-2.jpg",
+  "image_bn": "cards/2026-12-28/1127-2-bn.jpg",
+  "status": "published",
+  "media_id": "18122913844807147",
+  "permalink": "https://www.instagram.com/p/Dhev4wMAEZ2/",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122104708641594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104708641594138",
+  "note": "New development after the 27 Dec gold reel (new price, below Tk 2 lakh)."
  }
 ]

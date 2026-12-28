@@ -3161,7 +3161,7 @@
   "image_bn": "cards/2026-12-28/1330-hasina-went-back-bn.jpg",
   "fb_post_id": "1427873580419744_122104781997594138",
   "fb_time": "13:33",
-  "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again."
+  "note": "Facebook Bangla version of the turn-back story; Instagram already covered it in the 13:24 run post. Do not post this story again. DELETED by the user; replaced by the 13:46 drama card."
  },
  {
   "date": "2026-12-28",
@@ -3191,5 +3191,27 @@
   "fb_skipped": true,
   "fb_reason": "the chat session's Bangla version went out at 13:27; a duplicate from this run (13:28) was deleted at once",
   "note": "Story watch: turn-back is posted. Outlets disagree on the reason (documents, unrest). Next update only if she tries again, crosses or is arrested."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:46",
+  "headline": "After a day-long drama, Hasina goes back",
+  "layout": "L2",
+  "palette": "P1",
+  "layout_reason": "user chose a saved layout with big text: giant '0' steps into Bangladesh",
+  "palette_reason": "light blue number on dark photo",
+  "sources": [
+   "Anandabazar (via Amar Desh)",
+   "TV9 Bangla",
+   "The Wall"
+  ],
+  "photo_credit": "TV9 Bangla",
+  "media_id": "18138797677682594",
+  "permalink": "https://www.instagram.com/p/Dhe_4gbHw9j/",
+  "image": "cards/2026-12-28/1341-hasina-drama.jpg",
+  "image_bn": "cards/2026-12-28/1341-hasina-drama-bn.jpg",
+  "fb_post_id": "1427873580419744_122104790631594138",
+  "fb_time": "13:46",
+  "note": "user-approved witty headline ('drama') after the user deleted the earlier turn-back posts. Do not post this story again."
  }
 ]

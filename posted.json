@@ -3400,5 +3400,32 @@
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today",
   "note": "Attackers' party is alleged by outlets, so no party is named as attacker on the card or in the caption."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "16:09",
+  "headline": "Awami League's central office in Gulistan is being torn down",
+  "layout": "L20",
+  "palette": "P3",
+  "layout_reason": "L20, 1 use in 7 days; bright city photo of the building with a centred caps headline (no official in the story, so no person cut-out)",
+  "palette_reason": "destruction during political unrest",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/awami-league-office-bangabandhu-avenue-being-demolished-1645296",
+   "https://www.prothomalo.com/bangladesh/capital/f4pc34kf1u"
+  ],
+  "photo_credit": "TBS",
+  "note": "Outlets name the party whose activists did it; left off the card and caption under the HOLD rule.",
+  "status": "published",
+  "media_id": "18134508643798791",
+  "permalink": "https://www.instagram.com/p/DhfQUJcDk0f/",
+  "image": "cards/2026-12-28/1610-1.jpg",
+  "image_bn": "cards/2026-12-28/1610-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today"
  }
 ]

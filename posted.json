@@ -3533,5 +3533,33 @@
   "image": "cards/2026-12-28/1710-2-held.jpg",
   "image_bn": "cards/2026-12-28/1710-2-held-bn.jpg",
   "note": "HELD: replaces the 10:25 held card. Toll of 7 comes only from BBC Bangla (Protidiner Bangladesh repeats BBC); Prothom Alo said 3. Who fired is disputed. Re-check the toll before posting."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "18:12",
+  "headline": "Army officers get magistrate powers at the Padma and Jamuna bridges",
+  "layout": "L36",
+  "palette": "P1",
+  "layout_reason": "L36, 0 uses in 7 days, fits a big official announcement with two short facts",
+  "palette_reason": "official government decision",
+  "sources": [
+   "The Business Standard",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/army-officers-granted-magistracy-powers-six-months-jamuna-bridge-area-1645436",
+   "https://www.dhakapost.com/national/508694",
+   "https://www.dailyamardesh.com/national/amdnmat62ezvk"
+  ],
+  "photo_credit": "via TBS (file photo)",
+  "image": "cards/2026-12-28/1810-1.jpg",
+  "image_bn": "cards/2026-12-28/1810-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has 10 cards today (daily limit)",
+  "status": "published",
+  "media_id": "17920301319471652",
+  "permalink": "https://www.instagram.com/p/DhfeD7YDtTY/",
+  "note": "Daily count after this post: 24 of 25. Passed over: measles deaths at 1,500 (DGHS total, Rising BD), Bhairab and Teknaf clash deaths (tolls still changing), PPRC meal survey."
  }
 ]

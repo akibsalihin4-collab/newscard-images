@@ -3038,5 +3038,30 @@
   "image_bn": "cards/2026-12-28/1208-hasina-public-bn.jpg",
   "fb_pending": "Bangla card scheduled for about 12:27 (60 min after the 11:26 FB post)",
   "note": "user-requested check; posted manually from the chat session. Next runs: do NOT post this story again; follow-ups only if she crosses/speaks on stage/is arrested."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "12:19",
+  "headline": "BGB is to become BDR again: border force to get its old name back",
+  "layout": "L29",
+  "palette": "P1",
+  "layout_reason": "the returning name itself is the story: giant BDR word behind a real border guard on a white fade, unlike today's dark and full-photo cards",
+  "palette_reason": "official government decision",
+  "sources": [
+   "Prothom Alo",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/b5kcm00vip",
+   "https://www.dailyamardesh.com/national/amdm3ly10vk3m"
+  ],
+  "photo_credit": "Prothom Alo (file photo, BGB exercise in Sylhet, Sept 2026)",
+  "image": "cards/2026-12-28/1210-1.jpg",
+  "image_bn": "cards/2026-12-28/1210-1-bn.jpg",
+  "status": "published",
+  "media_id": "18111441365367373",
+  "permalink": "https://www.instagram.com/p/Dhe1_v_jSiq/",
+  "fb_post_id": "1427873580419744_122104740495594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104740495594138"
  }
 ]

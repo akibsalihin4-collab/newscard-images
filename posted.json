@@ -3619,5 +3619,32 @@
   "fb_video_id": "2415737299254318",
   "fb_permalink": "https://www.facebook.com/reel/2415737299254318/",
   "note": "19:05-run reel. Same story as the 14:30 card, with new details (32 bombs, 1 injured, reactions)."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "20:11",
+  "headline": "Dollar crosses Tk 125 for the first time",
+  "layout": "L45",
+  "palette": "P6",
+  "layout_reason": "L45, 0 uses in 7 days (never used), made for price stories: hand holding dollars with the rate as the number-object",
+  "palette_reason": "economy figures",
+  "sources": [
+   "The Daily Star",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.thedailystar.net/business/economy/news/dollar-crosses-tk-125-interbank-trade-first-time-4371376",
+   "https://www.channelionline.com/dollar-price-falls-below-125-taka/"
+  ],
+  "photo_credit": "Courtesy, via TBS (file photo)",
+  "image": "cards/2026-12-28/2012-1.jpg",
+  "image_bn": "cards/2026-12-28/2012-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18008987349037276",
+  "permalink": "https://www.instagram.com/p/Dhfr_W2Fitv/",
+  "fb_post_id": "1427873580419744_122105088333594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105088333594138",
+  "note": "Card 26 today, over the 25 limit: posted as a big national economy story (first time ever above Tk 125). Skipped: Jatiya Party office vandalism (no good photo, not big enough over the limit), AL office fire (follow-up). Kalna Bridge toll of 7 stays HELD for the user."
  }
 ]

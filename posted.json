@@ -3592,5 +3592,32 @@
   "fb_post_id": "1427873580419744_122105033799594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105033799594138",
   "note": "New development after the 16:21 card (which said no casualties): official toll of 2. Daily count after this post: 25 of 25, so only genuinely big stories from now on. Facebook: 7 scheduled cards today (user-requested ones not counted). Inmates' party affiliation left out, as in the 16:21 card. Some outlets say the two died by gunfire; the prisons notice does not, so cause of death is not stated. Kalna Bridge card stays HELD for the user; toll of 7 is now also reported by Channel i (naming police and hospital records), bdnews24 and Reuters headlines."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "19:19",
+  "type": "reel",
+  "headline": "US bombs Cuba: what we know",
+  "palette": "P3",
+  "style": "R4 map-led: dark Natural Earth map with camera zoom to Havana, pin drop, pulsing rings, dashed distance line; mask-wipe text, 32-dot counter roll-up, slam-in country names, red sweep transitions; music 112bpm D-minor tense pulse bass; SFX deep and soft impacts, tom, whooshes, typing, riser, shutter, paper",
+  "voice": "michael",
+  "sources": [
+   "BBC",
+   "Al Jazeera"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+  ],
+  "photo_credit": "Reuters, AFP (via Al Jazeera)",
+  "status": "published",
+  "media_id": "18117058196087683",
+  "permalink": "https://www.instagram.com/reel/DhflghXzPDY/",
+  "video": "cards/2026-12-28/1920-reel.mp4",
+  "cover": "cards/2026-12-28/1920-reel-cover.jpg",
+  "fb_video_id": "2415737299254318",
+  "fb_permalink": "https://www.facebook.com/reel/2415737299254318/",
+  "note": "19:05-run reel. Same story as the 14:30 card, with new details (32 bombs, 1 injured, reactions)."
  }
 ]

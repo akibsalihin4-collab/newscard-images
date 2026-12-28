@@ -116,6 +116,25 @@ next run makes it). Each reel covers a DIFFERENT story (never the same story twi
 or reuse anyone else's video (YouTube, Facebook, TV, other pages) - the reel is MADE by us from our own card design,
 real news photos (same photo rules as cards) and our own text/graphics. No copyrighted music.
 - Story: the strongest fresh story of the moment (may be one already posted as a card today; a reel reaches new people).
+- REAL VIDEO FOOTAGE IN EVERY REEL (user, 29 Dec 2026 - overrides "made from card design and photos only"):
+  every reel must contain real, moving video footage (at least 50% of its length), mixed with our text/graphics
+  and, where needed, the real news photo of the people in the story. Only footage we are allowed to use:
+  1. Mixkit free stock video (Mixkit licence: free, commercial use OK). Find clips on mixkit.co/free-stock-video/<topic>/
+     pages (curl with a browser User-Agent) and download the 1080p file: replace "-360.mp4" with "-1080.mp4" in the
+     assets.mixkit.co link. Credit "Footage: Mixkit" in the caption.
+  2. Wikimedia Commons videos with a CC0/PD/CC BY/CC BY-SA licence (credit author + licence exactly), when reachable.
+  3. Public-domain government footage (e.g. NASA, US DVIDS) when reachable and relevant.
+  4. Videos the user sends in chat as their own or with permission (credit as the user says).
+  NEVER use TV channel, news agency (ANI, Reuters TV, AFP TV), YouTube, Facebook, TikTok or other pages' videos, and
+  never screen-record them, even with credit.
+  Stock clips are NOT of the real event, so put a small on-screen label "Representative footage" (English reel) for
+  the length of each such clip, and never imply it shows the actual place, people or incident. Pick footage that fits
+  the topic (rain/fog for weather, traffic/roads for transport, money/market for prices, aircraft for defence and
+  aviation, cricket/football for sport, city skyline/flags for politics). For crime, death or tragedy stories use only
+  neutral footage (city at night, police lights from afar, empty road, sky) - never stock people acting as victims.
+  Quality: 1080p sources only, crop to 1080x1920, never upscale more than 1.3x; 3-6 clips of 2-5 s with smooth cuts
+  or quick zooms; keep our text readable (dark gradient behind text). Log "footage": [list of clip URLs + licence]
+  in posted.json for every reel.
 - Format: MP4 H.264, 1080x1920 (9:16), 30 fps, 20-40 s, yuv420p, AAC audio, under 50 MB, +faststart.
 - Build: HTML/CSS frames with Playwright (or PIL) + ffmpeg. Scenes: (1) 0-3 s hook: real photo full screen with a slow
   zoom (Ken Burns), big bold headline words popping in (Anton / Inter 900, palette colours, logo top); (2) 3-18 s:

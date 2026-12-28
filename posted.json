@@ -3427,5 +3427,34 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "16:21",
+  "headline": "Inmates try to break out of Kushtia jail",
+  "layout": "L53",
+  "palette": "P3",
+  "layout_reason": "L53, 0 uses in 7 days; real wide photo of the site with a fact panel and locator map suits a located event with four clear facts",
+  "palette_reason": "jail unrest, fire and shots",
+  "sources": [
+   "Ajker Patrika",
+   "Channel i",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.ajkerpatrika.com/bangladesh/kushtia/ajpc9obnrr0fr",
+   "https://www.channelionline.com/kustia-jail-prisoner-revolt-gunfire-heard/",
+   "https://www.dhakapost.com/country/508659"
+  ],
+  "photo_credit": "Dhaka Post",
+  "note": "Inmates' party affiliation is named by outlets as preliminary information; left off the card and caption.",
+  "status": "published",
+  "media_id": "17926031076244939",
+  "permalink": "https://www.instagram.com/p/DhfRn03DTrS/",
+  "image": "cards/2026-12-28/1620-2.jpg",
+  "image_bn": "cards/2026-12-28/1620-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today"
  }
 ]

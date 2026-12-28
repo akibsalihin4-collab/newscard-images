@@ -206,6 +206,16 @@ The user does NOT want repeated designs. There are many layouts and many posts a
    stories truly demand it.
 Record "layout", "palette", and one-line "layout_reason" and "palette_reason" in posted.json.
 
+ROTATION ACROSS DAYS (user, 28 Dec 2026 - "ghuraiye use korba, ekrokom design shobshomoy na"):
+- Before the shortlist, count each layout's uses in posted.json over the LAST 7 DAYS and find the date it was last used.
+- In the shortlist, prefer the layout used LONGEST AGO / LEAST often. A layout used 2+ times in the last 3 days goes to
+  the bottom of the shortlist. Layouts never used yet (L24, L31, L33-L36, L38, L45, L47-L49, L53 as of 28 Dec) get
+  first priority whenever the story truly fits them.
+- Stop leaning on the same few (L1-L5, L7, L9, L11, L14 were overused). The SHIP POSTER (L6, the user's favourite) is
+  back in rotation: use it for economy, trade, ports, ships, rail, roads, diplomacy and big politics, roughly once
+  every 2 days when such a story comes (it suited the train card well).
+- A custom design (not L1-L53) only when the user asks for it.
+
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool
   (owner akibsalihin4-collab, repo newscard-images, access "push"), then clone it as that tool says,
@@ -724,7 +734,13 @@ artwork or watermarks). Palettes and photo rules above apply (natural colours, s
    accent (default salmon-pink #f2a397 for P3/P5; P1 #6fa8dc, P4 #5DD62C, P7 #FCC706), line 2 in white. Under it an
    italic attribution "SAYS <TITLE> <NAME>" (Inter 600 italic 30px, white). Lower ~55%: the SPEAKER as a large REAL
    colour cut-out in the centre (chest-up, arms crossed or natural pose), with a thin 4px outline in the accent colour
-   around the silhouette (CSS drop-shadow stack) - in front. Behind him/her, left and right, 1-2 REAL cut-outs of the
+   around the silhouette (CSS drop-shadow stack) - in front. UPDATED BY THE USER (28 Dec 2026, demo approved): the
+   speaker photo must be SHARP - pick the highest-resolution photo (1000px+ wide source, subject well lit), cut it
+   from the FULL frame so both arms and shoulders are complete (never cut at the sides), sit it on the card bottom,
+   left-of-centre (left ~110px, height ~780px). The person/party it is about goes in the RIGHT CORNER, BIG (head and
+   shoulders, ~1050px tall, partly off the card edge), GRAYSCALE, HEAVILY BLURRED (Gaussian ~9px at 2x) and faded
+   (opacity ~0.55) so it reads as far behind; it starts below the attribution lines and never covers text.
+   Reference: assets/templates/L52-reference.jpg (Hasnat Abdullah sharp in front, Hasina blurred B&W). Behind him/her, left and right, 1-2 REAL cut-outs of the
    people/party the statement is about, in GRAYSCALE with slight contrast (the user's exception to the B&W rule for
    this layout only - secondary figures only, never the speaker), larger and partly cropped by the card edges. If
    it is about an organisation, add its official logo/emblem as a round white badge (about 220px) at the upper right

@@ -2801,5 +2801,34 @@
   "fb_skipped": true,
   "fb_reason": "max 1 Facebook card per run; all-party meeting card went out 16 minutes earlier",
   "note": "Hasina's own location was unconfirmed at posting time."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "09:09",
+  "headline": "Hasina is in Kolkata and heading for the border, her party says",
+  "layout": "L5",
+  "palette": "P1",
+  "layout_reason": "political development led by one person: blue poster with a framed portrait at native size, unlike the white and dark cards before it",
+  "palette_reason": "calm, neutral tone for a contested political claim",
+  "sources": [
+   "Dhaka Post",
+   "The Business Standard",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.dhakapost.com/international/508563",
+   "https://www.tbsnews.net/bangladesh/hasina-plans-return-bangladesh-through-benapole-border-despite-death-sentence-1644896",
+   "https://www.dailyamardesh.com/national/amdbub9afpkmn"
+  ],
+  "photo_credit": "via Dhaka Post (file photo)",
+  "image": "cards/2026-12-28/0909-1.jpg",
+  "image_bn": "cards/2026-12-28/0909-1-bn.jpg",
+  "status": "published",
+  "media_id": "18190069375430075",
+  "permalink": "https://www.instagram.com/p/DhegMb3DlW0/",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122104618893594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122104618893594138",
+  "note": "New development after the 08:25 convoy card, where her location was unconfirmed. Attributed to party leaders; India had not officially confirmed."
  }
 ]

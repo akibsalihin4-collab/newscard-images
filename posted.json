@@ -3747,5 +3747,31 @@
   "fb_post_id": "1427873580419744_122105155053594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105155053594138",
   "note": "Went out 2 minutes after the user-requested Mashrafe post (21:25) on both platforms; spacing rule missed by mistake. Next Facebook card not before 22:27."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "22:15",
+  "type": "reel",
+  "headline": "63 lakh students to get Tk 1,149 crore in stipends",
+  "palette": "P6",
+  "style": "R6 data/infographic: navy-cyan grid, big counter roll-up with 63 graduation-cap icons, class bars rising like stairs, girls/boys bars, month tiles lighting up, dots flowing along payment paths, calendar and clock hands; slanted cyan wipe transitions; music 104bpm D-major bright corporate plucks with soft kick; SFX soft whoosh, clicks, typing, chime, soft impact, shutter",
+  "voice": "fenrir",
+  "sources": [
+   "Dhaka Mail",
+   "Shikshabarta"
+  ],
+  "links": [
+   "https://dhakamail.com/education/352651",
+   "https://shikshabarta.com/243232/"
+  ],
+  "photo_credit": "Prothom Alo (file photos)",
+  "status": "published",
+  "media_id": "18129253945940087",
+  "permalink": "https://www.instagram.com/reel/Dhf6BeZNmC_/",
+  "video": "cards/2026-12-28/2215-reel.mp4",
+  "cover": "cards/2026-12-28/2215-reel-cover.jpg",
+  "fb_video_id": "1827347271830616",
+  "fb_permalink": "https://www.facebook.com/reel/1827347271830616/",
+  "note": "22:05-run reel. No card this run: the daily 25 was already passed and no new story was both big enough and settled (violence death tolls still changing)."
  }
 ]

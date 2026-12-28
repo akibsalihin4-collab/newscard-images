@@ -3318,5 +3318,34 @@
   "image_bn": "cards/2026-12-28/1414-1-bn.jpg",
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today and the last one was at 14:03 (under 60 minutes ago)"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "14:30",
+  "headline": "US strikes Cuba, Trump says",
+  "layout": "L37",
+  "palette": "P3",
+  "layout_reason": "country-vs-country story; red headline bars with both presidents side by side; L37 unused today",
+  "palette_reason": "military attack, very big world news",
+  "sources": [
+   "Al Jazeera",
+   "BBC Bangla",
+   "The Business Standard",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba",
+   "https://www.bbc.com/bengali/articles/c6eqq9px041zo",
+   "https://www.tbsnews.net/worldbiz/usa/trump-claims-us-strike-destroyed-cuban-military-facility-and-naval-shipyard-havana",
+   "https://www.prothomalo.com/world/usa/1shopx6kn5"
+  ],
+  "photo_credit": "AFP (file photos)",
+  "status": "published",
+  "media_id": "18000378321114616",
+  "permalink": "https://www.instagram.com/p/DhfE6JTFdoO/",
+  "image": "cards/2026-12-28/1430-2.jpg",
+  "image_bn": "cards/2026-12-28/1430-2-bn.jpg",
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today and the last one was at 14:03 (under 60 minutes ago)"
  }
 ]

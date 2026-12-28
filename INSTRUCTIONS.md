@@ -40,12 +40,13 @@ counts as Facebook pick) ONLY once TWO reliable outlets (e.g. Prothom Alo, Daily
 BBC, Anandabazar) report it in their own voice. A single aide's or party's claim is not enough. Never repeat an
 update already in posted.json. Use a strong layout not used earlier that day (e.g. the step-timeline design of the
 13:04 card, updated). Remove this section after 29 Dec 2026.
-FUNNY VERSION (user, 28 Dec 2026): if it is CONFIRMED (two reliable outlets) that she went to the border but did not
-enter Bangladesh and went back, ALSO make one light satire post (Instagram only, after the factual card, 10+ min
-apart): yellow "JUST FOR FUN" tag, playful line such as "Came all the way to the border... and went back" /
-"বর্ডার পর্যন্ত এসে ফিরে গেলেন", real news photo (credited), small "Satire - not a news report" line, no emojis,
-no "BREAKING". Facts in it must match the confirmed reports; no invented quotes, no insults, nothing about her
-death sentence or violence as a joke.
+FUNNY VERSION (user, 28 Dec 2026, replaces the plain update for this one case): if it is CONFIRMED (two reliable
+outlets) that she came to the border but did not enter Bangladesh and went back, post ONLY ONE card: the real news
+told in a light, witty headline - e.g. "Came all the way to the border... then went back" / "বর্ডার পর্যন্ত এসে
+ফিরে গেলেন হাসিনা". NO "JUST FOR FUN" or satire tag on top (user), no emojis, no "BREAKING". Every fact must be the
+confirmed facts (times, places, Dhaka's extradition-only position), sources and photo credit as usual. Wit only in
+wording; no invented quotes, no insults or the word "drama" as a claim, no jokes about her death sentence or the
+violence. IG (English) + FB (Bangla, counts as a Facebook pick).
 
 ## DAILY REELS" below). 
 Work fully on your own. Do not ask questions. Do not wait for the user (except for HELD cards, below).

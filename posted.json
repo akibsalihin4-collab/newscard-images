@@ -2942,5 +2942,34 @@
   "fb_post_id": "122104663341594138",
   "fb_permalink": "https://www.facebook.com/reel/1851451829437522/",
   "note": "10:05-run reel. Kalna Bridge shooting left out (held)."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "11:10",
+  "headline": "Gunfire near Chittagong University: two people shot dead overnight, police confirm",
+  "layout": "L51",
+  "palette": "P3",
+  "layout_reason": "clash tied to one exact place: real street map of the rail crossing and No 1 Gate; no good event photo existed",
+  "palette_reason": "deadly violence",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/two-al-activists-killed-chattogram-clash-1644956",
+   "https://www.prothomalo.com/bangladesh/district/bjyw1l5nul",
+   "https://www.dailyamardesh.com/bangladesh/chattogram/amdat70r5ojla"
+  ],
+  "photo_credit": "Map data: OpenStreetMap contributors",
+  "image": "cards/2026-12-28/1115-1.jpg",
+  "image_bn": "cards/2026-12-28/1115-1-bn.jpg",
+  "status": "published",
+  "media_id": "18166579417518250",
+  "permalink": "https://www.instagram.com/p/DheuEdxDBoT/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "max 1 Facebook card per run; the gold price card (daily life) goes to Facebook",
+  "note": "Death toll of 2 agreed by police and hospital; injured count left out because outlets disagree; who fired is not stated as fact."
  }
 ]

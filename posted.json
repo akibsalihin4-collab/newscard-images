@@ -3113,7 +3113,8 @@
   "permalink": "https://www.instagram.com/p/Dhe7FIuDOgt/",
   "image": "cards/2026-12-28/1259-hasina-immigration.jpg",
   "image_bn": "cards/2026-12-28/1259-hasina-immigration-bn.jpg",
-  "fb_pending": "Bangla card after the Hasnat FB post (13:28) + 60 min, about 14:28",
-  "note": "user asked to verify and post. Next update only if she crosses, turns back or is arrested."
+  "note": "user asked to verify and post. Next update only if she crosses, turns back or is arrested.",
+  "fb_skipped": true,
+  "fb_reason": "held: story moving fast (reports she was sent back, unconfirmed at 13:10); post a fresh update instead once confirmed"
  }
 ]

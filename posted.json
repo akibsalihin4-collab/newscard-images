@@ -3646,5 +3646,55 @@
   "fb_post_id": "1427873580419744_122105088333594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105088333594138",
   "note": "Card 26 today, over the 25 limit: posted as a big national economy story (first time ever above Tk 125). Skipped: Jatiya Party office vandalism (no good photo, not big enough over the limit), AL office fire (follow-up). Kalna Bridge toll of 7 stays HELD for the user."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "21:12",
+  "headline": "Jatiya Party office vandalised, then set on fire",
+  "layout": "L34",
+  "palette": "P3",
+  "layout_reason": "L34, 0 uses in 7 days (never used); strong fire photo tells the story with one short line",
+  "palette_reason": "attack and arson",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://www.prothomalo.com/politics/gingumauov",
+   "https://www.tbsnews.net/bangladesh/police-ncp-clash-after-jatiya-party-office-kakrail-vandalised-partially-demolished"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-28/2112-1.jpg",
+  "image_bn": "cards/2026-12-28/2112-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "60-minute Facebook spacing; the slot goes to the 700-post BCS news, more useful to share",
+  "status": "published",
+  "media_id": "18119810735621372",
+  "permalink": "https://www.instagram.com/p/Dhfy4sxlBjR/"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "21:12",
+  "headline": "Mashrafe Bin Mortaza and his father arrested in Dhaka",
+  "layout": "L28",
+  "palette": "P1",
+  "layout_reason": "L28, 1 use in 7 days, cricket star portrait with headline",
+  "palette_reason": "neutral tone, no judgement on guilt",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "The Daily Star"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/mudmojrfun",
+   "https://www.tbsnews.net/bangladesh/mashrafe-bin-mortaza-his-father-arrested-dhaka-1645616",
+   "https://www.thedailystar.net/news/crime-justice/news/mashrafe-bin-mortaza-father-detained-dhakas-mirpur-12-4372051"
+  ],
+  "photo_credit": "Collected, via The Daily Star",
+  "image": "cards/2026-12-28/2112-3-held.jpg",
+  "image_bn": "cards/2026-12-28/2112-3-held-bn.jpg",
+  "status": "held",
+  "note": "HOLD rule: crime news naming an accused person"
  }
 ]

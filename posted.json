@@ -3695,6 +3695,29 @@
   "image": "cards/2026-12-28/2112-3-held.jpg",
   "image_bn": "cards/2026-12-28/2112-3-held-bn.jpg",
   "status": "held",
-  "note": "HOLD rule: crime news naming an accused person"
+  "note": "HOLD rule: crime news naming an accused person | Released by the user at 21:24 with a new design (see next entry); this held card was not posted."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "21:25",
+  "headline": "Mashrafe and his father arrested",
+  "layout": "L18",
+  "palette": "P1",
+  "layout_reason": "user asked for a different design than the held L28 card; two people side by side with name tags on a light background",
+  "palette_reason": "neutral blue, no judgement on guilt",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "The Daily Star"
+  ],
+  "photo_credit": "TBS",
+  "media_id": "18032198246946550",
+  "permalink": "https://www.instagram.com/p/Dhf0Z0fH7jz/",
+  "image": "cards/2026-12-28/2124-mashrafe.jpg",
+  "image_bn": "cards/2026-12-28/2124-mashrafe-bn.jpg",
+  "fb_post_id": "1427873580419744_122105152953594138",
+  "fb_time": "21:25",
+  "user_requested": true,
+  "note": "user lifted the HOLD and approved this card. Do not post this story again unless the case is named or there is a court update."
  }
 ]

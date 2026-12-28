@@ -3456,5 +3456,30 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "16:34",
+  "type": "reel",
+  "headline": "Vitamin A Plus campaign tomorrow: what parents need to know",
+  "palette": "P4",
+  "style": "R9 calm/kindness service reel: soft off-white and green, circular photo reveal, rolling SVG capsules, clock hands sweeping, checklist cards rising; music 76bpm F-major soft plucks with warm pad; SFX chime, soft whoosh, paper, click",
+  "voice": "heart",
+  "sources": [
+   "The Business Standard",
+   "The Financial Express"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/health/vitamin-plus-campaign-tomorrow-targets-227cr-children-1645261",
+   "https://thefinancialexpress.com.bd/health/vitamin-a-plus-campaign-on-dec-29-targets-227m-children"
+  ],
+  "photo_credit": "TBS (file)",
+  "status": "published",
+  "media_id": "17983216059172043",
+  "permalink": "https://www.instagram.com/reel/DhfTFAwKv-V/",
+  "video": "cards/2026-12-28/1605-reel.mp4",
+  "cover": "cards/2026-12-28/1605-reel-cover.jpg",
+  "fb_video_id": "1012345518620927",
+  "fb_permalink": "https://www.facebook.com/reel/1012345518620927/"
  }
 ]

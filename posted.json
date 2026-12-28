@@ -3184,13 +3184,13 @@
   "photo_credit": "Reuters",
   "image": "cards/2026-12-28/1324-2.jpg",
   "image_bn": "cards/2026-12-28/1324-2-bn.jpg",
-  "status": "published",
+  "status": "deleted",
   "media_id": "18001428846024692",
   "permalink": "https://www.instagram.com/p/Dhe9XdkD_EY/",
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "the chat session's Bangla version went out at 13:27; a duplicate from this run (13:28) was deleted at once",
-  "note": "Story watch: turn-back is posted. Outlets disagree on the reason (documents, unrest). Next update only if she tries again, crosses or is arrested."
+  "note": "Story watch: turn-back is posted. Outlets disagree on the reason (documents, unrest). Next update only if she tries again, crosses or is arrested. Post later removed from Instagram; the chat-session log says the user deleted it and replaced it with the 13:46 card. Do not repost."
  },
  {
   "date": "2026-12-28",
@@ -3213,5 +3213,63 @@
   "fb_post_id": "1427873580419744_122104790631594138",
   "fb_time": "13:46",
   "note": "user-approved witty headline ('drama') after the user deleted the earlier turn-back posts. Do not post this story again."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:36",
+  "type": "reel",
+  "headline": "Going south? Buses are stopped, launches add trips",
+  "style": "R1 variant in blue: blurred photo background + framed photo; mask-wipe scene changes, sliding frames, line pop-ups, growing travel-time bars; music 96bpm B-minor marimba plucks with soft water noise; SFX tom, whooshes, shutter, soft impact, paper, click, chime",
+  "voice": "fenrir",
+  "palette": "P1",
+  "palette_reason": "practical travel information",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo",
+   "bdnews24.com",
+   "Ajker Patrika"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/road-blockades-halt-bus-services-push-passengers-launches-1645041",
+   "https://www.prothomalo.com/bangladesh/capital/21x11gluib",
+   "https://bangla.bdnews24.com/bangladesh/8nzhd4mxng",
+   "https://www.ajkerpatrika.com/bangladesh/dhaka/ajpogrokdne39"
+  ],
+  "photo_credit": "Prothom Alo, The Business Standard, bdnews24.com, Ajker Patrika",
+  "image": "cards/2026-12-28/1325-reel.mp4",
+  "cover": "cards/2026-12-28/1325-reel-cover.jpg",
+  "status": "deleted",
+  "media_id": "18080863379780847",
+  "permalink": "https://www.instagram.com/reel/Dhe-qdQBPFz/",
+  "fb_video_id": "1168596602725077",
+  "fb_post_id": "122104785099594138",
+  "note": "13:05-run reel, published on both at 13:36. By 13:58 it was gone from Instagram and no longer in the Facebook post list; this run did not delete it, probably the user did. Do not repost."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "13:57",
+  "headline": "At least 10 journalists hurt in attack at Benapole border",
+  "layout": "L11",
+  "palette": "P3",
+  "layout_reason": "serious event with a small but strong photo: dark serif headline and framed photo at native size",
+  "palette_reason": "violence against journalists",
+  "sources": [
+   "Dhaka Post",
+   "Risingbd"
+  ],
+  "links": [
+   "https://www.dhakapost.com/country/508607",
+   "https://www.risingbd.com/bangladesh/news/677858"
+  ],
+  "photo_credit": "Khulna Gazette",
+  "image": "cards/2026-12-28/1358-3.jpg",
+  "image_bn": "cards/2026-12-28/1358-3-bn.jpg",
+  "status": "published",
+  "media_id": "18131754388684647",
+  "permalink": "https://www.instagram.com/p/DhfBIzSIOx9/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "60-minute spacing; the Hasina card went to Facebook at 13:46",
+  "note": "Outlets accuse different groups, so no party is named on the card or in the caption."
  }
 ]

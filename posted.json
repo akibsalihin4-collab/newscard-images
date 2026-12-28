@@ -2830,5 +2830,35 @@
   "fb_post_id": "1427873580419744_122104618893594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122104618893594138",
   "note": "New development after the 08:25 convoy card, where her location was unconfirmed. Attributed to party leaders; India had not officially confirmed."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "09:25",
+  "headline": "Crude bombs explode at Benapole, and trucks now block the road to the land port",
+  "layout": "L7",
+  "palette": "P3",
+  "layout_reason": "event story with one counted fact: headline panel over the strongest real photo of the blast smoke",
+  "palette_reason": "explosions and a tense border",
+  "sources": [
+   "Dhaka Post",
+   "BBC Bangla",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508566",
+   "https://www.dhakapost.com/national/508561",
+   "https://www.bbc.co.uk/bengali/live/cj044nvedw32t",
+   "https://www.dailyamardesh.com/national/amdemi4ausruy"
+  ],
+  "photo_credit": "BBC Bangla",
+  "image": "cards/2026-12-28/0924-2.jpg",
+  "image_bn": "cards/2026-12-28/0924-2-bn.jpg",
+  "status": "published",
+  "media_id": "17930270136446323",
+  "permalink": "https://www.instagram.com/p/Dheh_4PGgz1/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "max 1 Facebook card per run; the Hasina card went out about 15 minutes earlier",
+  "note": "Not carded because facts are still changing: Kalna bridge gunfire (Gopalganj-Narail) and the Chittagong University rail crossing clash (2 reported dead)."
  }
 ]

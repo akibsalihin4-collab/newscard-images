@@ -3347,5 +3347,31 @@
   "image_bn": "cards/2026-12-28/1430-2-bn.jpg",
   "fb_skipped": true,
   "fb_reason": "10 Facebook cards already posted today and the last one was at 14:03 (under 60 minutes ago)"
+ },
+ {
+  "date": "2026-12-28",
+  "time": "15:10",
+  "headline": "High Court suspends session charges for promoted students",
+  "layout": "L18",
+  "palette": "P1",
+  "layout_reason": "L18, 1 use in 7 days; official announcement over a landmark, white card after several dark ones",
+  "palette_reason": "calm court order on education",
+  "sources": [
+   "The Business Standard",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/court/hc-suspends-collection-session-charges-students-promoted-next-class-1645211",
+   "https://www.dhakapost.com/law-courts/508614"
+  ],
+  "photo_credit": "Barta24 (file photo)",
+  "status": "published",
+  "media_id": "18033163895702292",
+  "permalink": "https://www.instagram.com/p/DhfJhiUpDWr/",
+  "image": "cards/2026-12-28/1514-1.jpg",
+  "image_bn": "cards/2026-12-28/1514-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today"
  }
 ]

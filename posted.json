@@ -3565,5 +3565,32 @@
   "media_id": "17920301319471652",
   "permalink": "https://www.instagram.com/p/DhfeD7YDtTY/",
   "note": "Daily count after this post: 24 of 25. Passed over: measles deaths at 1,500 (DGHS total, Rising BD), Bhairab and Teknaf clash deaths (tolls still changing), PPRC meal survey."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "19:09",
+  "headline": "Two inmates killed in Kushtia jail unrest",
+  "layout": "L19",
+  "palette": "P3",
+  "layout_reason": "L19, 2 uses in 7 days, last used 26 Dec; the 0-1 use layouts (sports, quote, deal, calendar, kindness) do not fit a jail death story. Centred stack over the moody jail photo; photo kept to the lower part because the source is 1200px wide",
+  "palette_reason": "deaths",
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/district/wx6bt96p98",
+   "https://www.dhakapost.com/national/508717"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-28/1910-1.jpg",
+  "image_bn": "cards/2026-12-28/1910-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18111574139355222",
+  "permalink": "https://www.instagram.com/p/Dhfk2cvnkU4/",
+  "fb_post_id": "1427873580419744_122105033799594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105033799594138",
+  "note": "New development after the 16:21 card (which said no casualties): official toll of 2. Daily count after this post: 25 of 25, so only genuinely big stories from now on. Facebook: 7 scheduled cards today (user-requested ones not counted). Inmates' party affiliation left out, as in the 16:21 card. Some outlets say the two died by gunfire; the prisons notice does not, so cause of death is not stated. Kalna Bridge card stays HELD for the user; toll of 7 is now also reported by Channel i (naming police and hospital records), bdnews24 and Reuters headlines."
  }
 ]

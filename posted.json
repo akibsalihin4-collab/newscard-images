@@ -3293,5 +3293,30 @@
   "fb_post_id": "1427873580419744_122104802049594138",
   "fb_time": "14:03",
   "note": "user-approved 'crocodile tears' wording (opinion, user's call). Do not post this story again."
+ },
+ {
+  "date": "2026-12-28",
+  "time": "14:14",
+  "headline": "BNP, Jamaat, NCP and others to unite against Awami League",
+  "layout": "L15",
+  "palette": "P1",
+  "layout_reason": "people-in-the-news layout fits the meeting photo; L15 unused today",
+  "palette_reason": "official political decision",
+  "sources": [
+   "The Business Standard",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/bnp-jamaat-ncp-other-parties-agree-unconditional-unity-against-awami-league-1645181",
+   "https://www.dailyamardesh.com/national/amdkt6zhxrb99"
+  ],
+  "photo_credit": "Syed Zakir Hossain / TBS",
+  "status": "published",
+  "media_id": "17962489695336952",
+  "permalink": "https://www.instagram.com/p/DhfDI1YGuhk/",
+  "image": "cards/2026-12-28/1414-1.jpg",
+  "image_bn": "cards/2026-12-28/1414-1-bn.jpg",
+  "fb_skipped": true,
+  "fb_reason": "10 Facebook cards already posted today and the last one was at 14:03 (under 60 minutes ago)"
  }
 ]

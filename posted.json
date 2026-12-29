@@ -3938,5 +3938,34 @@
   "media_id": "18137451988690955",
   "permalink": "https://www.instagram.com/p/DhhHEZIpQdO/",
   "note": "Under discussion only. Final NBR decision = new card. Still held: violence toll (outlets give 9 to 17)."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "10:09",
+  "headline": "BNP leader Selima Rahman passes away",
+  "layout": "L10",
+  "palette": "P1",
+  "layout_reason": "L10, 2 uses in 7 days (24 and 25 Dec, 120+ posts ago), so at the cap; used because it is the only obituary/portrait layout and no layout under the cap suits a death",
+  "palette_reason": "calm, respectful obituary; B&W allowed for death news",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "Channel i",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/politics/zopfndktft",
+   "https://www.tbsnews.net/bangladesh/bnp-standing-committee-member-selima-rahman-dies-1645791"
+  ],
+  "photo_credit": "via Dhaka Post",
+  "image": "cards/2026-12-29/1010-1.jpg",
+  "image_bn": "cards/2026-12-29/1010-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18103768766537894",
+  "permalink": "https://www.instagram.com/p/DhhL4iKlnAd/",
+  "fb_post_id": "1427873580419744_122105738631594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105738631594138",
+  "fb_time": "10:12"
  }
 ]

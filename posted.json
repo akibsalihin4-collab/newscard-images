@@ -4471,5 +4471,33 @@
   "status": "published",
   "media_id": "18116105012217345",
   "permalink": "https://www.instagram.com/p/DhiDMS2kRUJ/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "18:37",
+  "headline": "A girl, 11, wrote to Messi for her flooded town, and his family got in touch",
+  "kindness": true,
+  "layout": "L12",
+  "palette": "P1",
+  "layout_reason": "L12, 1 use in 7 days (27 Dec, 60+ entries ago); the girl's own words lead the story, with Messi as the cut-out and the flood as the context photo",
+  "palette_reason": "calm, warm kindness story",
+  "sources": [
+   "Infobae",
+   "Ámbito"
+  ],
+  "links": [
+   "https://infobae.com/deportes/2026/12/27/lionel-messi-respondio-a-la-conmovedora-carta-de-una-nena-que-pidio-ayuda-para-los-inundados-de-corrientes",
+   "https://www.ambito.com/informacion-general/lionel-messi-respondio-el-pedido-una-nena-que-pidio-ayuda-los-inundados-corrientes-n6360069"
+  ],
+  "photo_credit": "Ámbito (Messi, background removed); Infobae (flood, cropped)",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "note": "Minor not named or shown. Outlets do not confirm that any aid has arrived.",
+  "image": "cards/2026-12-29/1837-2.jpg",
+  "image_bn": "cards/2026-12-29/1837-2-bn.jpg",
+  "status": "published",
+  "media_id": "18151578673568986",
+  "permalink": "https://www.instagram.com/p/DhiF-fGoEOE/"
  }
 ]

@@ -4560,5 +4560,34 @@
   "fb_post_id": "122106107973594138",
   "fb_permalink": "https://www.facebook.com/reel/4677632169146107/",
   "note": "Reel 4 of 5 today; next voice: michael. Dhaka Post's photo for this story looked AI-generated, so it was not used."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "19:34",
+  "headline": "Bangladesh voices deep concern over US strikes on Cuba, urges no further military action",
+  "layout": "L19",
+  "palette": "P1",
+  "layout_reason": "L19, 3 uses in 7 days (over the cap of 2; last used 28 Dec, over 30 posts ago): no unused low-count layout fits a ministry statement without a speaker photo",
+  "palette_reason": "official diplomatic statement",
+  "sources": [
+   "Dhaka Post",
+   "Protidiner Bangladesh",
+   "Al Jazeera",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508988",
+   "https://protidinerbangladesh.com/national/192657",
+   "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+  ],
+  "photo_credit": "AFP via Al Jazeera",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "image": "cards/2026-12-29/1915-2.jpg",
+  "image_bn": "cards/2026-12-29/1915-2-bn.jpg",
+  "status": "published",
+  "media_id": "18162972262525715",
+  "permalink": "https://www.instagram.com/p/DhiMjvCjeZ6/"
  }
 ]

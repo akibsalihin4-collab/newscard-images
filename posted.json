@@ -4145,5 +4145,42 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122105885325594138",
   "fb_time": "13:12",
   "note": "Follow-up allowed by the 00:09 note: signed, number six (Daily Campus; SSBulten also says six). Price not public. Do not repeat unless price or delivery is announced."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "13:22",
+  "type": "reel",
+  "headline": "Fireworks on New Year's Eve? Up to Tk 50,000 fine; Chattogram beaches closed",
+  "palette": "P5",
+  "voice": "michael",
+  "style": "R8 timeline: footage fading into near-black, sliding time rail, left-to-right mask-wipe text, fine counter roll-up, 6 PM to 6 PM line draw; music 118bpm A-minor electronic arpeggio with soft kick; SFX soft and deep impact, whooshes, tom, click, chime",
+  "footage": [
+   "https://assets.mixkit.co/videos/4064/4064-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4151/4151-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42342/42342-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42357/42357-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/44496/44496-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Bangladesh Pratidin",
+   "Dhaka Post",
+   "Ajker Patrika",
+   "Rising BD"
+  ],
+  "links": [
+   "https://en.bd-pratidin.com/national/2026/12/29/75459",
+   "https://www.dhakapost.com/national/508874",
+   "https://www.ajkerpatrika.com/bangladesh/chattogram/ajpkllhk3xy6a",
+   "https://www.risingbd.com/bangladesh/news/677915"
+  ],
+  "image": "cards/2026-12-29/1316-reel-cover.jpg",
+  "video": "cards/2026-12-29/1316-reel.mp4",
+  "status": "published",
+  "fb": true,
+  "media_id": "18105516539538075",
+  "permalink": "https://www.instagram.com/reel/DhhhhuUuIFr/",
+  "fb_video_id": "3091135674563792",
+  "fb_permalink": "https://www.facebook.com/reel/3091135674563792/",
+  "note": "Pratidin page blocks bots; Tk 50,000 rule read through search extracts and matching Jago News headline. mixkit.co pages returned 429 this run; clips found by search, CDN works. Mixkit clips without a 1080p file are personal-use only: do not use."
  }
 ]

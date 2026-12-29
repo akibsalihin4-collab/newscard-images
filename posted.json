@@ -4673,5 +4673,39 @@
   "media_id": "18656790490052176",
   "permalink": "https://www.instagram.com/p/Dhie3ciHNza/",
   "note": "Outlets differ on the hour of death (4 PM or 4:45 PM Dhaka), so the hour was left out."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "22:25",
+  "type": "reel",
+  "headline": "Nationwide joint operation in Bangladesh: what we know",
+  "palette": "P3",
+  "voice": "michael",
+  "style": "R7 quote reel: real press photo panel over night-city footage, minister's words typed letter by letter in Playfair, left-to-right wipe tags, rising Anton words, 45 counter roll-up, red progress line; music 80bpm G-minor strings-like pad with low hits; SFX deep and soft impact, whooshes, tom, shutter, typing, click, riser",
+  "footage": [
+   "https://assets.mixkit.co/videos/42041/42041-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/49847/49847-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42346/42346-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/41575/41575-2160.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/law-order/nationwide-joint-operation-launched-eliminate-terrorism-ensure-public-safety",
+   "https://www.prothomalo.com/bangladesh/0tasyndhl0"
+  ],
+  "photo_credit": "Home Ministry, via Prothom Alo; Courtesy, via The Business Standard",
+  "video": "cards/2026-12-29/2211-reel.mp4",
+  "cover": "cards/2026-12-29/2211-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18109227734049054",
+  "permalink": "https://www.instagram.com/reel/Dhie43QBdbP/",
+  "fb_video_id": "1370493125202260",
+  "fb_post_id": "122106191331594138",
+  "fb_permalink": "https://www.facebook.com/reel/1370493125202260/",
+  "note": "Reel 5 of 5 today; next voice: fenrir. mixkit.co pages block curl; WebFetch opens them and the CDN works."
  }
 ]

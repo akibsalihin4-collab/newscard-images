@@ -3853,5 +3853,34 @@
   "fb_post_id": "1427873580419744_122105644587594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105644587594138",
   "fb_time": "08:12"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "08:24",
+  "headline": "Her eyes live on: Rupa Barua, 97, gives sight back to two people",
+  "layout": "L39",
+  "palette": "P4",
+  "kindness": true,
+  "layout_reason": "L39, 1 use in 7 days (25 Dec); the only photo is small, so giant type with a small framed portrait suits it",
+  "palette_reason": "warm, positive health and kindness story",
+  "sources": [
+   "Amar Desh",
+   "Dhaka Mail",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/others/amdnzr3g9czye",
+   "https://dhakamail.com/health/352679",
+   "https://www.risingbd.com/national/news/678012"
+  ],
+  "photo_credit": "Amar Desh",
+  "image": "cards/2026-12-29/0811-2.jpg",
+  "image_bn": "cards/2026-12-29/0811-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run and 60 min spacing (weather card at 08:12). The Bangla card is ready and suits Facebook in a later run, not before 09:12.",
+  "status": "published",
+  "media_id": "17970573078253357",
+  "permalink": "https://www.instagram.com/p/Dhg_0f3FWH_/"
  }
 ]

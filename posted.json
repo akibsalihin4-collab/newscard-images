@@ -4389,5 +4389,33 @@
   "fb_video_id": "1715099423486846",
   "fb_permalink": "https://www.facebook.com/reel/1715099423486846/",
   "note": "Reel 3 of 5 today; next voice: heart. Some Mixkit clips have a -2160.mp4 (4K) file, needed for sharp vertical crops. WebFetch opens mixkit.co pages when curl gets 429."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "17:12",
+  "headline": "No bank transactions on Thursday, 31 December; ATMs stay open",
+  "layout": "L36",
+  "palette": "P7",
+  "layout_reason": "L36, 1 use in 7 days (28 Dec, 30 posts ago), under the cap; date-driven announcement, with a real bank queue as the low-key cut-out",
+  "palette_reason": "money and banking alert, not tragic",
+  "sources": [
+   "Amar Desh",
+   "Ajker Patrika"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/business/bank-financial-institutions/amdocukn7j290",
+   "https://www.ajkerpatrika.com/business/ajp5d5q2enks2"
+  ],
+  "photo_credit": "via The Daily Star (file, June 2025, background removed, darkened)",
+  "image": "cards/2026-12-29/1711-1.jpg",
+  "image_bn": "cards/2026-12-29/1711-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18084645941735904",
+  "permalink": "https://www.instagram.com/p/Dhh8ORwlLFu/",
+  "fb_post_id": "1427873580419744_122106060717594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106060717594138",
+  "fb_time": "17:12",
+  "note": "Facebook card 10 of 10 today: later cards go to Facebook only for a true national emergency."
  }
 ]

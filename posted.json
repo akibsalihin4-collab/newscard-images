@@ -4645,5 +4645,33 @@
   "status": "published",
   "media_id": "18215695636370725",
   "permalink": "https://www.instagram.com/p/DhiXWi7jyI5/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "22:14",
+  "headline": "Dr Sitara Begum, Bir Protik, who ran a 1971 war hospital, dies",
+  "layout": "L29",
+  "palette": "P4",
+  "layout_reason": "L29, 4 uses in 7 days (over the cap of 2; last used 28 Dec 12:19): one portrait only, and the title BIR PROTIK works as the ghost word; the less-used layouts did not fit an obituary with a single small photo",
+  "palette_reason": "dignified green for a freedom fighter; the last cards were P1, P7 and P3",
+  "sources": [
+   "Dhaka Post",
+   "The Daily Star"
+  ],
+  "links": [
+   "https://www.dhakapost.com/country/509024",
+   "https://www.thedailystar.net/supplements/victory-day-2016-special/the-women-our-liberation-war-1330396",
+   "https://www.desh.tv/national/109744",
+   "https://dhakamail.com/national/352913"
+  ],
+  "photo_credit": "Collected, via Khulna Gazette (background removed)",
+  "image": "cards/2026-12-29/2211-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "status": "published",
+  "media_id": "18656790490052176",
+  "permalink": "https://www.instagram.com/p/Dhie3ciHNza/",
+  "note": "Outlets differ on the hour of death (4 PM or 4:45 PM Dhaka), so the hour was left out."
  }
 ]

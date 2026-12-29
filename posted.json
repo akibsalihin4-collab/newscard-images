@@ -4182,5 +4182,37 @@
   "fb_video_id": "3091135674563792",
   "fb_permalink": "https://www.facebook.com/reel/3091135674563792/",
   "note": "Pratidin page blocks bots; Tk 50,000 rule read through search extracts and matching Jago News headline. mixkit.co pages returned 429 this run; clips found by search, CDN works. Mixkit clips without a 1080p file are personal-use only: do not use."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "14:11",
+  "headline": "India has given assurances that Hasina's border visit will not be repeated, state minister says",
+  "layout": "L40",
+  "palette": "P1",
+  "layout_reason": "L40, 1 use in 7 days (26 Dec, 90 posts ago); a short word-for-word answer by a named official fits the highlighted quote. L13 (0 uses) needs a long quote",
+  "palette_reason": "official diplomacy",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "BBC Bangla",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/9z92h4ybp8",
+   "https://www.tbsnews.net/bangladesh/bangladesh-wont-take-back-hasina-without-extradition-treaty-humaiun-1646026",
+   "https://www.bbc.com/bengali/live/c60qq112gww9t",
+   "https://www.dailyamardesh.com/national/amdjp2aixn0ct"
+  ],
+  "photo_credit": "Prothom Alo (briefing, 29 Dec 2026, background removed)",
+  "image": "cards/2026-12-29/1421-1.jpg",
+  "image_bn": "cards/2026-12-29/1421-1-bn.jpg",
+  "status": "published",
+  "fb": true,
+  "media_id": "18131397853920422",
+  "permalink": "https://www.instagram.com/p/DhhnmwbJIkP/",
+  "fb_post_id": "1427873580419744_122105930475594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105930475594138",
+  "fb_time": "14:11",
+  "note": "New development after the 11:12 summons card. The assurance is Dhaka's account; follow up only if India confirms or denies it."
  }
 ]

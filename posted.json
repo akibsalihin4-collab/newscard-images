@@ -4525,5 +4525,40 @@
   "status": "published",
   "media_id": "18127322995977429",
   "permalink": "https://www.instagram.com/p/DhiJ40RoVcI/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "19:22",
+  "type": "reel",
+  "headline": "HSC supplementary results come out Thursday at 4 PM: how to check",
+  "palette": "P1",
+  "voice": "heart",
+  "style": "R5 newspaper/paper: cream graph paper, taped photo-frame footage dropping in, marker highlights drawn on, Playfair headlines, counter roll-up, typed SMS bubble; music 92bpm G-major mallets with soft bass; SFX paper, shutter, click, typing, chime, soft impact",
+  "footage": [
+   "https://assets.mixkit.co/videos/4519/4519-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4915/4915-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/50109/50109-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/50112/50112-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/242/242-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/39774/39774-2160.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/education/examination/wanbvhqi8y",
+   "https://www.dhakapost.com/education/508989"
+  ],
+  "video": "cards/2026-12-29/1915-reel.mp4",
+  "cover": "cards/2026-12-29/1915-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "17981881629076600",
+  "permalink": "https://www.instagram.com/reel/DhiLNIntYMI/",
+  "fb_video_id": "4677632169146107",
+  "fb_post_id": "122106107973594138",
+  "fb_permalink": "https://www.facebook.com/reel/4677632169146107/",
+  "note": "Reel 4 of 5 today; next voice: michael. Dhaka Post's photo for this story looked AI-generated, so it was not used."
  }
 ]

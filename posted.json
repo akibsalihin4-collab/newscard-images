@@ -4300,5 +4300,60 @@
   "media_id": "18008241885047760",
   "permalink": "https://www.instagram.com/p/DhhwKcWlDa8/",
   "note": "Truck counts by 11am and passenger-crossing status differ between outlets, so left off the card."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "16:11",
+  "headline": "One more month to file your tax return: NBR moves deadline to 31 January",
+  "layout": "L42",
+  "palette": "P1",
+  "layout_reason": "L42, 0 uses in 7 days (never used); the NBR building standing on big TAX RETURN blocks fits a service story",
+  "palette_reason": "official tax policy news",
+  "sources": [
+   "Channel i",
+   "Daily Times of Bangladesh",
+   "bdnews24",
+   "Nagorik TV"
+  ],
+  "links": [
+   "https://www.channelionline.com/tax-return-deadline-january-31/",
+   "https://tob.news/nbr-extends-income-tax-return-deadline-to-31-jan/",
+   "https://bdnews24.com/economy/xldbbi0x1z",
+   "https://nagorik.com/299477"
+  ],
+  "photo_credit": "Daily Times of Bangladesh (file); TBS (file), backgrounds removed",
+  "image": "cards/2026-12-29/1610-1.jpg",
+  "image_bn": "cards/2026-12-29/1610-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "17877672888646222",
+  "permalink": "https://www.instagram.com/p/Dhh1T_nkY62/",
+  "fb_post_id": "1427873580419744_122106036735594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106036735594138",
+  "fb_time": "16:11",
+  "note": "Final decision after the 09:27 'may move' card. Outlets differ on the assessment year (2025-26 or 2026-27), so it is left off."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "16:16",
+  "headline": "Mashrafe and father placed on 6-day remand, bail denied",
+  "layout": "L28",
+  "palette": "P1",
+  "layout_reason": "L28, 1 use in 7 days (24 Dec)",
+  "palette_reason": "neutral, no judgement on guilt",
+  "sources": [
+   "Dhaka Post",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.dhakapost.com/law-courts/508935",
+   "https://www.dailyamardesh.com/court-law/amdcps1jy63py"
+  ],
+  "photo_credit": "Dhaka Post",
+  "image": "cards/2026-12-29/1616-2-held.jpg",
+  "image_bn": "cards/2026-12-29/1616-2-held-bn.jpg",
+  "caption": "HELD for approval:\nA Dhaka court has placed former national cricket captain and ex-MP Mashrafe Bin Mortaza and his father, Golam Mortaza Swapan, on a six-day remand for questioning.\n\nMetropolitan Magistrate Jewel Rana gave the order on Tuesday, 29 December. Police had asked for 10 days. The defence asked for bail, which the court rejected, Dhaka Post reports.\n\nThe case was filed with Cantonment police station under the anti-terrorism and explosives laws. It concerns a procession on Airport Road on 5 November, where police say crude bombs were thrown and a constable was hurt. The two were arrested in Mirpur on Monday night. The allegations have not been proven in court.\n\nSource: Dhaka Post, Amar Desh\nPhoto: Dhaka Post\n\n#Bangladesh #Mashrafe #Dhaka #Court\n",
+  "status": "held",
+  "note": "HOLD rule: court news naming accused people. Bail rejection read in Dhaka Post only."
  }
 ]

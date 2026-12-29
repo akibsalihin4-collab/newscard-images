@@ -3882,5 +3882,34 @@
   "status": "published",
   "media_id": "17970573078253357",
   "permalink": "https://www.instagram.com/p/Dhg_0f3FWH_/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "09:12",
+  "headline": "Dhaka's air hazardous: AQI 468, worst in the world this morning",
+  "layout": "L53",
+  "palette": "P3",
+  "layout_reason": "L53, 1 use in 7 days (17 posts ago); fact-icon panel and locator map suit one place with three key facts over a hazy wide photo",
+  "palette_reason": "dangerous air, a health alert",
+  "sources": [
+   "Dhaka Post",
+   "Rising BD",
+   "IQAir"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508799",
+   "https://www.risingbd.com/environment/news/678015"
+  ],
+  "photo_credit": "Khaled Sarker / Prothom Alo (file, Diabari, 17 Nov 2026)",
+  "image": "cards/2026-12-29/0912-1.jpg",
+  "image_bn": "cards/2026-12-29/0912-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "17985574986152287",
+  "permalink": "https://www.instagram.com/p/DhhFUMCHdkX/",
+  "fb_post_id": "1427873580419744_122105693295594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105693295594138",
+  "fb_time": "09:12",
+  "note": "New development vs 25 Dec card (then 2nd in the world)."
  }
 ]

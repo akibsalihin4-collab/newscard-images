@@ -4444,5 +4444,32 @@
   "media_id": "17934332880182856",
   "permalink": "https://www.instagram.com/p/Dhh_J-tCZQB/",
   "note": "Survey of November 2026, presented 28 December."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "18:12",
+  "headline": "1,503 deaths in the measles outbreak since 15 March",
+  "layout": "L45",
+  "palette": "P3",
+  "layout_reason": "L45, 1 use in 7 days (28 Dec, 29 entries ago); a health and vaccine story led by one number, with a real gloved hand holding a syringe",
+  "palette_reason": "deaths in a health crisis",
+  "sources": [
+   "Amar Desh",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/health/amdyrf2bylev5",
+   "https://www.channelionline.com/3-more-deaths-reported/"
+  ],
+  "photo_credit": "Pexels (illustrative photo 3786166, background removed)",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "note": "Official DGHS cumulative total as of 8am 29 Dec, the same in both outlets: 107 confirmed plus 1,396 with symptoms.",
+  "image": "cards/2026-12-29/1812-1.jpg",
+  "image_bn": "cards/2026-12-29/1812-1-bn.jpg",
+  "status": "published",
+  "media_id": "18116105012217345",
+  "permalink": "https://www.instagram.com/p/DhiDMS2kRUJ/"
  }
 ]

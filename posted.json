@@ -4620,5 +4620,30 @@
   "media_id": "18096607577229955",
   "permalink": "https://www.instagram.com/p/DhiQ0tAIbrx/",
   "note": "Card 22 today. Average likes per post are down more than 40% on yesterday, so only one BIG story was posted this run (health check rule 2)."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "21:09",
+  "headline": "Joint operation starts across Bangladesh, home minister says",
+  "layout": "L52",
+  "palette": "P3",
+  "layout_reason": "L52, 1 use in 7 days (28 Dec, 56 entries ago); a minister's announcement with him in front and police chiefs beside him. The real group photo replaces the blurred B&W figure",
+  "palette_reason": "security crisis, soft P3 accent",
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/0tasyndhl0",
+   "https://www.dhakapost.com/national/509007"
+  ],
+  "photo_credit": "Home Ministry, via Prothom Alo (background removed)",
+  "image": "cards/2026-12-29/2111-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "status": "published",
+  "media_id": "18215695636370725",
+  "permalink": "https://www.instagram.com/p/DhiXWi7jyI5/"
  }
 ]

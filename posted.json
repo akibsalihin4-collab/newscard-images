@@ -3967,5 +3967,67 @@
   "fb_post_id": "1427873580419744_122105738631594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105738631594138",
   "fb_time": "10:12"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "10:20",
+  "type": "reel",
+  "headline": "Dhaka's air hits 468: worst in the world this morning",
+  "palette": "P3",
+  "style": "R3 split screen: real footage on top, solid charcoal panel below; blur-to-sharp fog reveals, counter roll-up, AQI scale with sliding pointer, growing comparison bars, red progress line; music 88bpm E-minor airy pad with soft plucks and low pulse; SFX tom, soft whoosh, soft impact, click, chime",
+  "voice": "heart",
+  "footage": [
+   "https://assets.mixkit.co/videos/50943/50943-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/34562/34562-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4362/4362-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/2034/2034-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/40670/40670-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Dhaka Post",
+   "Rising BD",
+   "IQAir"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/508799",
+   "https://www.risingbd.com/environment/news/678015"
+  ],
+  "photo_credit": "File photo via Dhaka Post",
+  "video": "cards/2026-12-29/1020-reel.mp4",
+  "image": "cards/2026-12-29/1020-reel-cover.jpg",
+  "status": "published",
+  "media_id": "18043136792855343",
+  "permalink": "https://www.instagram.com/reel/DhhMlfXh9Ix/",
+  "fb_video_id": "1532751328712478",
+  "fb_permalink": "https://www.facebook.com/reel/1532751328712478/",
+  "note": "Reel 1 of 5 today; next voice: michael. Mixkit tip: some clips are marked 'Mixkit Restricted License' on their page - do not use those, only 'Stock Video Free License'."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "10:31",
+  "headline": "Gaza war death toll reaches 75,000, the territory's health ministry says",
+  "layout": "L50",
+  "palette": "P3",
+  "layout_reason": "L50, 2 uses in 7 days (last 27 Dec, 59+ posts ago), so at the cap; no unused layout suits a death-toll milestone, and this one is made for one key number over a place photo. Number placed in front of the buildings so it stays readable",
+  "palette_reason": "war deaths",
+  "sources": [
+   "AP (NBC News)",
+   "AFP (The Business Standard)",
+   "Channel i",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.nbcnews.com/world/middle-east/palestinian-death-toll-israel-hamas-war-reaches-75000-rcna616857",
+   "https://tbsnews.net/worldbiz/middle-east/gaza-war-death-toll-reaches-75000-health-ministry-1645796"
+  ],
+  "photo_credit": "Hla.bashbash, CC BY 4.0 (file, Feb 2025)",
+  "image": "cards/2026-12-29/1020-2.jpg",
+  "image_bn": "cards/2026-12-29/1020-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run (Selima Rahman at 10:12); international story",
+  "status": "published",
+  "media_id": "17965193802273868",
+  "permalink": "https://www.instagram.com/p/DhhOWimD8Ys/"
  }
 ]

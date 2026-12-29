@@ -4417,5 +4417,32 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122106060717594138",
   "fb_time": "17:12",
   "note": "Facebook card 10 of 10 today: later cards go to Facebook only for a true national emergency."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "17:37",
+  "headline": "Hunger is coming back: one in eight surveyed households skipped a meal in a week, PPRC finds",
+  "layout": "L47",
+  "palette": "P3",
+  "layout_reason": "L47, 0 uses ever; real photo of reaching hands receiving rice with a stacked headline. No sky in the photo, and the heart was left out because this is not a kindness story",
+  "palette_reason": "alarming social news",
+  "sources": [
+   "The Business Standard",
+   "Ajker Patrika"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/127-households-missed-least-one-meal-past-week-survey-1645366",
+   "https://www.ajkerpatrika.com/national/ajpp1o20d9sf8"
+  ],
+  "photo_credit": "The Daily Star (file, December 2023)",
+  "image": "cards/2026-12-29/1711-2.jpg",
+  "image_bn": "cards/2026-12-29/1711-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run and the daily 10 are used (bank holiday at 17:12)",
+  "status": "published",
+  "media_id": "17934332880182856",
+  "permalink": "https://www.instagram.com/p/Dhh_J-tCZQB/",
+  "note": "Survey of November 2026, presented 28 December."
  }
 ]

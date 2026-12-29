@@ -3911,5 +3911,32 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122105693295594138",
   "fb_time": "09:12",
   "note": "New development vs 25 Dec card (then 2nd in the world)."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "09:27",
+  "headline": "Tax return deadline may move back by a month",
+  "layout": "L31",
+  "palette": "P1",
+  "layout_reason": "L31, 0 uses in 7 days; story about an online service, shown with a real screenshot of the official NBR eReturn portal",
+  "palette_reason": "calm official tax policy news",
+  "sources": [
+   "The Daily Star",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://www.thedailystar.net/business/economy/news/nbr-may-extend-return-filing-deadline-month-4372271",
+   "https://www.tbsnews.net/nbr/nbr-mulls-one-month-extension-tax-return-submission-deadline-amid-server-glitches-1644966"
+  ],
+  "photo_credit": "The Daily Star (file); NBR eReturn portal screenshot",
+  "image": "cards/2026-12-29/0927-2.jpg",
+  "image_bn": "cards/2026-12-29/0927-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run (air quality at 09:12) and no final decision yet; post on Facebook when NBR announces it",
+  "status": "published",
+  "media_id": "18137451988690955",
+  "permalink": "https://www.instagram.com/p/DhhHEZIpQdO/",
+  "note": "Under discussion only. Final NBR decision = new card. Still held: violence toll (outlets give 9 to 17)."
  }
 ]

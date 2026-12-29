@@ -4707,5 +4707,31 @@
   "fb_post_id": "122106191331594138",
   "fb_permalink": "https://www.facebook.com/reel/1370493125202260/",
   "note": "Reel 5 of 5 today; next voice: fenrir. mixkit.co pages block curl; WebFetch opens them and the CDN works."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "23:05",
+  "headline": "Unrest around Hasina's failed return has killed at least 17 people",
+  "layout": "L16",
+  "palette": "P3",
+  "layout_reason": "L16, 3 uses in 7 days (over the cap of 2; last used 26 Dec): stacked sentence ending on the toll suits the story; photo kept in the lower part so it is not upscaled",
+  "palette_reason": "deaths",
+  "status": "held",
+  "sources": [
+   "The Straits Times",
+   "bdnews24.com",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.straitstimes.com/asia/south-asia/deaths-in-bangladesh-from-unrest-over-hasina-rise-to-17-ex-cricket-captain-held",
+   "https://bdnews24.com/bangladesh/m67ld3snac",
+   "https://www.prothomalo.com/bangladesh/district/umrbnjgssd"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-29/2305-1-held.jpg",
+  "image_bn": "cards/2026-12-29/2305-1-held-bn.jpg",
+  "caption": "At least 17 people have been killed in violence around former prime minister Sheikh Hasina's failed attempt to return to Bangladesh, The Straits Times reports, citing the authorities.\n\nThe deadliest clashes were at Kalna Bridge, between Gopalganj and Narail, on Monday, 28 December. Awami League activists, whose party is barred from political activities, clashed there with law enforcers. Two more of the injured have died in hospital, taking that toll to 10, bdnews24.com and Prothom Alo report. bdnews24.com says 76 people are still in hospital, one of them in critical condition.\n\nOfficial accounts of what happened at the bridge have not been made public. The figures are as of 9 PM on Tuesday, 29 December, and may change.\n\nSource: The Straits Times, bdnews24.com, Prothom Alo\nPhoto: Prothom Alo\n\n#Bangladesh #Gopalganj #Narail #KalnaBridge #BangladeshNews",
+  "caption_bn": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ব্যর্থ চেষ্টা ঘিরে সহিংসতায় অন্তত ১৭ জন নিহত হয়েছেন। কর্তৃপক্ষের বরাতে এ তথ্য জানিয়েছে দ্য স্ট্রেইটস টাইমস।\n\nসবচেয়ে বেশি প্রাণহানি হয়েছে গোপালগঞ্জ ও নড়াইলের সংযোগস্থল কালনা সেতু এলাকায়। সোমবার সেখানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সঙ্গে আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সংঘর্ষ হয়। আহত আরও দুজনের মৃত্যুতে সেখানে নিহতের সংখ্যা বেড়ে ১০ হয়েছে। বিডিনিউজ টোয়েন্টিফোর জানিয়েছে, ৭৬ জন এখনো হাসপাতালে, একজনের অবস্থা সংকটাপন্ন।\n\nতথ্য ২৯ ডিসেম্বর রাত ৯টা পর্যন্ত। সংখ্যা বদলাতে পারে।\n\nসূত্র: দ্য স্ট্রেইটস টাইমস, বিডিনিউজ টোয়েন্টিফোর, প্রথম আলো\nছবি: প্রথম আলো\n\n#বাংলাদেশ #গোপালগঞ্জ #নড়াইল #কালনাসেতু",
+  "note": "HELD: death toll still changing. Supersedes the held toll cards of 28 Dec. Tolls differ by outlet: The Straits Times counted 9 near Gopalganj within its 17; bdnews24 and Prothom Alo now say 10 at Kalna Bridge. Re-check before posting."
  }
 ]

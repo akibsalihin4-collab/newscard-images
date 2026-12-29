@@ -4271,5 +4271,34 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122105985603594138",
   "fb_time": "15:12",
   "note": "New development after the 28 Dec 21:27 card (posts only planned then)."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "15:27",
+  "headline": "Benapole trade is moving again after a two-day stop",
+  "layout": "L26",
+  "palette": "P6",
+  "layout_reason": "L26, 2 uses in 7 days (last 26 Dec, 95+ posts ago); story explained by four numbers plus an object cut-out; under-cap layouts need a person, match or deal",
+  "palette_reason": "trade and transport data",
+  "sources": [
+   "The Business Standard",
+   "Amar Desh",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/import-export-resumes-benapole-port-after-two-day-suspension-1646041",
+   "https://www.dailyamardesh.com/bangladesh/khulna/amdgxqc7mqm8k",
+   "https://www.prothomalo.com/bangladesh/district/clzh3x8c42"
+  ],
+  "photo_credit": "Amar Desh (background removed)",
+  "image": "cards/2026-12-29/1527-2.jpg",
+  "image_bn": "cards/2026-12-29/1527-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run (BCS circular at 15:12)",
+  "status": "published",
+  "media_id": "18008241885047760",
+  "permalink": "https://www.instagram.com/p/DhhwKcWlDa8/",
+  "note": "Truck counts by 11am and passenger-crossing status differ between outlets, so left off the card."
  }
 ]

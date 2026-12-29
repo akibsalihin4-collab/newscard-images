@@ -4060,7 +4060,7 @@
  },
  {
   "date": "2026-12-29",
-  "time": "[exited with code 0]",
+  "time": "11:27",
   "headline": "Cuba cuts diplomatic ties with the US after strikes on Havana",
   "layout": "L25",
   "palette": "P3",
@@ -4114,5 +4114,36 @@
   "permalink": "https://www.instagram.com/p/DhhZ6oSjwtZ/",
   "fb_post_id": "1427873580419744_122105837391594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122105837391594138"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "13:12",
+  "headline": "T129 ATAK: deal for six attack helicopters from Türkiye signed",
+  "layout": "L35",
+  "palette": "P7",
+  "layout_reason": "L35, 0 uses in 7 days (never used); poster with a cut-out hero object and one giant word fits a signed deal",
+  "palette_reason": "big defence deal, gold on black",
+  "sources": [
+   "News24",
+   "The Daily Campus",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://www.news24bd.tv/details/312008",
+   "https://thedailycampus.com/government/289647",
+   "https://www.tbsnews.net/bangladesh/bangladesh-turkey-sign-deal-t-129-atak-helicopters-today-1645816",
+   "https://ssbulten.com.tr/en/gundem/detay/turkey-and-bangladesh-plan-six-t129-atak-helicopter-deal-deliveries-from-2027--34441"
+  ],
+  "photo_credit": "Steve Lynes, CC BY 2.0, Wikimedia Commons (file, background removed)",
+  "image": "cards/2026-12-29/1311-1.jpg",
+  "image_bn": "cards/2026-12-29/1311-1-bn.jpg",
+  "status": "published",
+  "fb": true,
+  "media_id": "18078335216789026",
+  "permalink": "https://www.instagram.com/p/DhhgxM0JG8Y/",
+  "fb_post_id": "1427873580419744_122105885325594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122105885325594138",
+  "fb_time": "13:12",
+  "note": "Follow-up allowed by the 00:09 note: signed, number six (Daily Campus; SSBulten also says six). Price not public. Do not repeat unless price or delivery is announced."
  }
 ]

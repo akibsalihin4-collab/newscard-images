@@ -4057,5 +4057,36 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122105786439594138",
   "fb_time": "11:12",
   "note": "Who met the envoy differs between outlets (foreign secretary / state minister), so left out. Prothom Alo English also had the headline but its page gave 404. Follow-up only for an official statement or India's reply."
+ },
+ {
+  "date": "2026-12-29",
+  "time": "[exited with code 0]",
+  "headline": "Cuba cuts diplomatic ties with the US after strikes on Havana",
+  "layout": "L25",
+  "palette": "P3",
+  "layout_reason": "L25, 2 uses in 7 days (26 and 27 Dec, 80+ posts ago), so at the cap; used because it is made for ties that ended and the flags break out of the photo; layouts under the cap need a speaker, sport or product",
+  "palette_reason": "military strike and diplomatic crisis",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo",
+   "AP (NBC 6 South Florida)",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.tbsnews.net/worldbiz/usa/cuba-severs-diplomatic-ties-us-after-overnight-military-strike-havana-1645831",
+   "https://www.prothomalo.com/world/south-america/w8km76rnuw",
+   "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/",
+   "https://www.channelionline.com/cuba-us-diplomatic-relations-severed/"
+  ],
+  "photo_credit": "AFP via Al Jazeera (US Embassy in Havana, 28 Dec 2026)",
+  "image": "cards/2026-12-29/1127-2.jpg",
+  "image_bn": "cards/2026-12-29/1127-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "1 Facebook card per run (India envoy at 11:12); international story",
+  "status": "published",
+  "media_id": "18149869876597608",
+  "permalink": "https://www.instagram.com/p/DhhUxJBjpbN/",
+  "note": "New development after the 28 Dec strike card and reel. Still held: violence toll (Rising BD and Amar Desh 17, Indian outlets 7 to 17; Amar Desh lead says 35)."
  }
 ]

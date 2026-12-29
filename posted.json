@@ -4589,5 +4589,36 @@
   "status": "published",
   "media_id": "18162972262525715",
   "permalink": "https://www.instagram.com/p/DhiMjvCjeZ6/"
+ },
+ {
+  "date": "2026-12-29",
+  "time": "20:12",
+  "headline": "India says Hasina wanted to return of her own free will and wrote to it on 24 December",
+  "layout": "L13",
+  "palette": "P7",
+  "layout_reason": "L13, 0 uses ever; a spokesman's long reply about another person, with both people shown",
+  "palette_reason": "big, non-tragic political statement; the last three cards were P1",
+  "sources": [
+   "Siasat",
+   "The Wire",
+   "Dhaka Post",
+   "The Tribune"
+  ],
+  "links": [
+   "https://www.siasat.com/hasina-wanted-to-go-back-home-but-was-not-allowed-says-mea-3610412/",
+   "https://m.thewire.in/article/south-asia/india-says-hasina-chose-to-return-of-her-own-free-will-dhaka-calls-it-a-sinister-drama",
+   "https://www.dhakapost.com/international/508997",
+   "https://www.tribuneindia.com/news/india/india-says-hasinas-return-bid-was-voluntary-flags-border-firing-diplomats-safety"
+  ],
+  "photo_credit": "Adnan Abidi/Reuters via Al Jazeera (Hasina); Dhaka Post (Jaiswal, background removed)",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "image": "cards/2026-12-29/2011-1.jpg",
+  "image_bn": "cards/2026-12-29/2011-1-bn.jpg",
+  "status": "published",
+  "media_id": "18096607577229955",
+  "permalink": "https://www.instagram.com/p/DhiQ0tAIbrx/",
+  "note": "Card 22 today. Average likes per post are down more than 40% on yesterday, so only one BIG story was posted this run (health check rule 2)."
  }
 ]

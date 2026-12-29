@@ -232,19 +232,19 @@ Record "layout", "palette", and one-line "layout_reason" and "palette_reason" in
 ROTATION ACROSS DAYS (user, 28 Dec 2026 - "ghuraiye use korba, ekrokom design shobshomoy na"):
 - Before the shortlist, count each layout's uses in posted.json over the LAST 7 DAYS and find the date it was last used.
 - In the shortlist, prefer the layout used LONGEST AGO / LEAST often. A layout used 2+ times in the last 3 days goes to
-  the bottom of the shortlist. Layouts never used yet (L24, L31, L33-L36, L38, L45, L47-L49, L53 as of 28 Dec) get
+  the bottom of the shortlist. Layouts never used yet (L24, L31, L33-L36, L38, L45, L47-L49, L53, L54 as of 29 Dec) get
   first priority whenever the story truly fits them.
 - Stop leaning on the same few (L1-L5, L7, L9, L11, L14 were overused). The SHIP POSTER (L6, the user's favourite) is
   back in rotation: use it for economy, trade, ports, ships, rail, roads, diplomacy and big politics, roughly once
   every 2 days when such a story comes (it suited the train card well).
-- A custom design (not L1-L53) only when the user asks for it.
+- A custom design (not L1-L54) only when the user asks for it.
 - HARD CAPS (user, 28 Dec 2026 - "beshi use hoise je design gula, oigula beshi use korba na"):
   * A layout may be used at most 2 times in any 7 days, and never again within its next 15 posts.
   * Among the layouts that fit the story, ALWAYS pick the one with the FEWEST uses in the last 7 days (tie: the one
     used longest ago). Fit still matters: do not force a sports layout on politics, etc.
   * Each run, before building cards, print a small usage table (layout: uses in 7 days, last used) from posted.json
     and log the chosen layout's count in "layout_reason" (e.g. "L33, 0 uses in 7 days, fits a deal story").
-  * Goal: across a week, EVERY one of the 52 layouts gets used, none dominates.
+  * Goal: across a week, EVERY one of the 53 layouts gets used, none dominates.
 
 ## 0. Setup
 - This repo is the shared state between runs. If it is not already in your session, call the add_repo tool

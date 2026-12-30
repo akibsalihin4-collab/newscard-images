@@ -5033,6 +5033,48 @@
   "status": "published",
   "media_id": "17975128188233943",
   "permalink": "https://www.instagram.com/p/DhkF-a_EYij/",
-  "note": "Draft only; follow up after the 21 January inter-ministerial meeting."
+  "note": "Draft only; follow up after the 21 January inter-ministerial meeting. Facebook card 6 of 10 today, posted 13:31; next Facebook card not before 14:31.",
+  "fb_post_id": "1427873580419744_122106537015594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106537015594138"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "13:30",
+  "type": "reel",
+  "headline": "Colder days from 1 January: 8-10°C possible in some parts of Bangladesh",
+  "style": "R4 map-led: Bangladesh map over misty footage, cyan cold fill sweeping south, zoom to Tetulia pin, temperature roll-down, tilted photo frame with fact panels, white fog wipes between scenes; music 84bpm D-minor glassy bells with warm pad; SFX soft whoosh, soft impact, chime, click, shutter, tom",
+  "voice": "heart",
+  "palette": "P6",
+  "palette_reason": "weather and temperature data",
+  "footage": [
+   "https://assets.mixkit.co/videos/2120/2120-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/28339/28339-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/28342/28342-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/50943/50943-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/51572/51572-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1243/1243-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "The Business Standard/BSS",
+   "Daily Times of Bangladesh",
+   "Risingbd",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/mercury-start-dipping-1-january-bmd-1646886",
+   "https://tob.news/temperature-may-drop-to-8-10c-in-parts-of-country-from-jan-1/",
+   "https://www.risingbd.com/bangladesh/news/678199",
+   "https://www.tbsnews.net/bangladesh/ferry-services-resume-paturia-daulatdia-aricha-kazirhat-routes-after-6-hour-suspension",
+   "https://www.prothomalo.com/bangladesh/district/dws2swwgfe"
+  ],
+  "photo_credit": "UNB (file photo); Prothom Alo",
+  "video": "cards/2026-12-30/1330-reel.mp4",
+  "cover": "cards/2026-12-30/1330-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18055296881831441",
+  "permalink": "https://www.instagram.com/reel/DhkGd9cBk9f/",
+  "fb_video_id": "1916060346507258",
+  "fb_permalink": "https://www.facebook.com/reel/1916060346507258/"
  }
 ]

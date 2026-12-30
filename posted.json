@@ -5594,8 +5594,11 @@
   "media_id": "18037486061684606",
   "permalink": "https://www.instagram.com/p/DhlJCyQofhs/",
   "user_requested": true,
-  "fb": "pending",
-  "fb_note": "English card to the FB Page at 23:26 or later (60-min spacing after the 22:25 reel); the chat session posts it, scheduled runs must NOT post it",
-  "note": "Quote kept word for word; credit on card and caption."
+  "fb": true,
+  "note": "Quote kept word for word; credit on card and caption. FB posted at 23:03 on the user's explicit order ('ekhoni daw'), 38 min after the 22:25 reel; next FB post not before 00:03.",
+  "fb_post_id": "1427873580419744_122106768033594138",
+  "fb_time": "23:03",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106768033594138",
+  "fb_lang": "en"
  }
 ]

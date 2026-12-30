@@ -376,8 +376,16 @@ crime stories, or dead/injured bodies. If the story is about a company/brand, yo
 5b. ALSO post the BANGLA version of the card (…-bn.jpg, with the Bangla caption) to the user's Facebook Page "Insight ডকুমেন্টারি" (page id 1427873580419744), right
    after the Instagram publish. Page posts must be made with a PAGE token, fetched and used inside ONE bash command,
    never printed, echoed, logged, written to a file or committed:
-   `PT=$(curl -sg "https://graph.facebook.com/v21.0/1427873580419744?fields=access_token" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('access_token',''))"); curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/photos" --data-urlencode "url=<raw url of the -bn.jpg>" --data-urlencode "message=<Bangla caption>" --data-urlencode "access_token=$PT"`
-   -> {"id","post_id"}. Facebook link: https://www.facebook.com/<post_id>. If it fails, retry once; if it still
+   NEW METHOD (user, 30 Dec 2026): photos posted straight to /photos only showed under the Page's Photos tab and
+   did not reach people's feeds. ALWAYS post as a FEED post with the photo attached, in TWO steps inside ONE command:
+   (a) upload the photo UNPUBLISHED: POST /1427873580419744/photos with url=<raw url of the FB image>,
+       published=false, temporary=true -> {"id": PHOTO_ID}
+   (b) create the feed post: POST /1427873580419744/feed with message=<caption> and
+       attached_media=[{"media_fbid":"PHOTO_ID"}] -> {"id": POST_ID}
+   `PT=$(curl -sg "https://graph.facebook.com/v21.0/1427873580419744?fields=access_token" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('access_token',''))"); PH=$(curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/photos" --form-string "url=<raw url of the FB image>" --form-string "published=false" --form-string "temporary=true" --form-string "access_token=$PT" | python3 -I -c "import json,sys;print(json.load(sys.stdin).get('id',''))"); curl -sg -X POST "https://graph.facebook.com/v21.0/1427873580419744/feed" -F "message=<caption_file.txt" --form-string "attached_media=[{\"media_fbid\":\"$PH\"}]" --form-string "access_token=$PT"`
+   -> {"id": POST_ID}. Facebook link: https://www.facebook.com/<POST_ID>. Check the result once with
+   GET /<POST_ID>?fields=status_type,is_published,permalink_url (same PT pattern). Never use the old one-step
+   /photos post again. Reels stay as they are (video_reels). If it fails, retry once; if it still
    fails, the Instagram post stands - note "fb_error" in posted.json and mention it in the message to the user.
    Before posting, the FB Page must not already have this story (GET /1427873580419744/posts?fields=message&limit=25
    with the same PT pattern if needed).

@@ -4957,5 +4957,30 @@
   "status": "published",
   "media_id": "17882346084651079",
   "permalink": "https://www.instagram.com/p/Dhj5cM0FLo3/"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "12:08",
+  "headline": "Bangladeshi shot dead by India's BSF at Burimari border",
+  "layout": "L51",
+  "palette": "P3",
+  "layout_reason": "L51, 2 uses in 7 days, last used 28 Dec; a story tied to one border place",
+  "palette_reason": "a violent death",
+  "sources": [
+   "Risingbd",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.risingbd.com/bangladesh/news/678215",
+   "https://www.dailyamardesh.com/bangladesh/rangpur/amdjs3j9ou1k1"
+  ],
+  "photo_credit": "Map data: OpenStreetMap contributors",
+  "image": "cards/2026-12-30/1218-1.jpg",
+  "image_bn": "cards/2026-12-30/1218-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18124539497279171",
+  "permalink": "https://www.instagram.com/p/Dhj-UowiXq8/",
+  "note": "Outlets differ on whether he was working near the border or with cattle smugglers; both accounts are in the caption. Follow up only on a flag meeting, BGB statement or return of the body."
  }
 ]

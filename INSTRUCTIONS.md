@@ -530,6 +530,42 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - Add enough dark gradient behind text on photos.
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
+## DESIGN IDEAS FROM PINTEREST (user, 30 Dec 2026)
+The user does not want the saved layouts used all the time. Besides L1-L54, use these 8 design ideas (references in
+assets/templates/inspo/D1.jpg-D8.jpg, screenshots the user collected on Pinterest). Take the IDEA and composition
+only - never copy their logos, wording, artwork or AI images. News rules stay: REAL photos of real people/events, no
+AI images; flat graphic shapes, typography and simple drawn marks are fine. Aim: about 1 in 3 cards a day uses a
+D-idea (rotate D1-D8 too, never the same D twice in a day), the rest use L-layouts. Log "layout": "D<n>".
+ D1. TWO-TONE STACKED HEADLINE + ONE SUBJECT (red sheep poster) - witty or striking stories. Solid saturated colour
+   background (red, blue or green), huge stacked caps headline: first half black, second half white (Archivo Black
+   ~120px, tight), a short 3-word subline ("Fluffy. Familiar. Forgettable." style rhythm), one real subject as a
+   cut-out centred below, a small hand-drawn arrow pointing to it and 3 motion ticks.
+ D2. SYMBOL INSIDE A WORD (HELP with hands) - appeals, relief, crises, campaigns. One giant word in white block
+   letters on a solid colour; one letter is cut/split by a meaningful real-photo cut-out or a flat silhouette shape
+   (hands, a house, a boat). Quote or key line in white highlight strips top-left; facts small on the right.
+ D3. WHITE/NAVY SPLIT + B&W PERSON EDGE (introduce-yourself carousel) - profiles, new appointments, "who is". White
+   top 2/3, navy bottom band with a thin light-blue line; person as a B&W cut-out cropped on the right edge, large;
+   small lead-in line, then 3-line headline (navy / accent orange-red or our blue / navy, Inter 900 ~100px); name in
+   white on the navy band; optional "Swipe" chip for carousels.
+ D4. MINIMAL OBJECT + COLOUR CIRCLE (pencil poster) - policy, education, simple explainers. Off-white paper
+   texture, one real object cut-out standing vertical, a flat colour circle half behind it, headline on the right
+   (line 2 in accent), thin rule, 2-3 line dek, spaced-caps footer with thin lines. Lots of empty space.
+ D5. HALFTONE B&W CUT-OUT ON FLAT YELLOW (handshake) - deals, alliances, agreements, disputes. Real photo (e.g. the
+   leaders' handshake) turned into a high-contrast B&W halftone/engraving look, cut out, on a flat textured yellow
+   #f2e03a (or red/blue); headline small in black caps in a corner. The photo stays a real photo, only filtered.
+ D6. DARK NAVY + MAGNIFIER "LOOK CLOSER" (blood-test poster) - investigations, audits, reports, health tests, data.
+   Deep navy #14132b, white caps headline + yellow second line, a real object cut-out placed diagonally with a
+   magnifier/lens circle showing a zoomed detail, one thin multicolour line doodle.
+ D7. LIGHT MINIMAL + BIG OBJECT RIGHT (hourglass) - deadlines, countdowns, year-end, time-limited news. Light grey
+   white background, a big real object on the right half, mixed italic + bold headline left with one word in accent,
+   a small accent chip ("Deadline 31 Dec"), a hand-drawn underline, 3 spaced words at the bottom.
+ D8. TOP-DOWN GIANT NUMBER WITH TINY PEOPLE (2027 painters) - big numbers, milestones, budgets, counts. Flat
+   colour ground seen from above, a giant white number/word filling the card as if painted on the ground, 2-3 tiny
+   real people cut-outs (from real photos) "working" on it with soft shadows, short centred caption, 3-column micro
+   footer (source / date / credit).
+New ideas: when the user sends more Pinterest screenshots, add them here as D9, D10...
+(Pinterest pages cannot be read from this machine, so only the user's screenshots are used.)
+
 ## The 53 layouts (L1-L54, L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)
  L1. GIANT VALUE CENTRED (user's own "7.7°C" card, favourite) - weather, money or one striking value. Full-bleed photo, dark blue-black gradient (stronger at the bottom). Giant centred white Anton value (~300px, unit as light-blue superscript ~120px) with a soft light-blue glow near the top (top ~120px); under it a spaced caps location line (Inter 800, 30px, letter-spacing 10px). At the bottom a centred Archivo Black caps headline ~92px, 2 lines, key words light blue; under it centred "SOURCE: <OUTLET> · <DATE>" (Inter 600, 22px). Logo top-left. Headline 4-6 words.
  L2. GIANT NUMBER (user's own "9" card) - deaths, counts, amounts. Full-bleed photo, black gradient top (.7) and bottom (.95). Giant light-blue Anton number top-left (left 46px, top 110px, ~420px) with a 3-line white Inter 800 caps label beside it (36px). Archivo Black caps headline bottom-left (~78px, 3 lines, key words light blue), source line under it. Logo top-right. Headline 5-7 words.

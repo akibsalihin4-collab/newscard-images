@@ -5303,5 +5303,33 @@
   "fb_post_id": "1427873580419744_122106647253594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106647253594138",
   "note": "Card 17 today. Facebook card 10 today, posted 18:21. HSC RESULT TIME, NEXT RUN PLEASE CHECK: Dhaka Post (17:48) and Barta24 say a newly revised board notice moves the supplementary result to 12:30 PM on 31 December; Prothom Alo and Campus Times still say 4 PM. Our 29 December reel says 4 PM. If confirmed, post the new time on Instagram and Facebook."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "18:33",
+  "headline": "Army deployed across Khulna as joint operation begins",
+  "layout": "L20",
+  "palette": "P3",
+  "layout_reason": "L20, 2 uses in 7 days, last used 28 Dec, over 15 posts ago; caps headline over a street photo of the patrol. No official cut-out or arrow; two facts at the bottom instead",
+  "palette_reason": "security operation",
+  "sources": [
+   "The Business Standard",
+   "Daily Sangram",
+   "Khulna Gazette"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/law-order/army-deployed-khulna-curb-terrorism-recover-illegal-arms-1647206",
+   "https://dailysangram.com/bangladesh/country-news/eQB8qf7NxL64KxAH/",
+   "https://khulnagazette.com/khulnanchal/khulna/510599/"
+  ],
+  "photo_credit": "The Business Standard",
+  "image": "cards/2026-12-30/1833-2.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook has its 10 cards for today, and the run's one slot went to the NID card",
+  "status": "published",
+  "media_id": "18080520284769164",
+  "permalink": "https://www.instagram.com/p/DhkqT9cGCnm/",
+  "note": "Card 18 today. Left out: troop numbers (not disclosed officially) and the 87 killings figure (one unnamed source). Passed over: Gopalganj returning to normal (reports conflict, long-distance buses still off). Candidate for 19:05: NTRCA to recruit for 11,713 school and college posts (Jago News), needs a second source."
  }
 ]

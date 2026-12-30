@@ -531,11 +531,11 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 - "Newsprint" (L9, L12, L13) = #f2f2f0 with faint 4% repeating-linear-gradient lines.
 
 ## DESIGN IDEAS FROM PINTEREST (user, 30 Dec 2026)
-The user does not want the saved layouts used all the time. Besides L1-L54, use these 8 design ideas (references in
-assets/templates/inspo/D1.jpg-D8.jpg, screenshots the user collected on Pinterest). Take the IDEA and composition
+The user does not want the saved layouts used all the time. Besides L1-L54, use these design ideas (references in
+assets/templates/inspo/D1.jpg-D24.jpg, screenshots the user collected on Pinterest). Take the IDEA and composition
 only - never copy their logos, wording, artwork or AI images. News rules stay: REAL photos of real people/events, no
 AI images; flat graphic shapes, typography and simple drawn marks are fine. Aim: about 1 in 3 cards a day uses a
-D-idea (rotate D1-D8 too, never the same D twice in a day), the rest use L-layouts. Log "layout": "D<n>".
+D-idea (rotate D1-D24 too, never the same D twice in a day; prefer the one used longest ago), the rest use L-layouts. Log "layout": "D<n>".
  D1. TWO-TONE STACKED HEADLINE + ONE SUBJECT (red sheep poster) - witty or striking stories. Solid saturated colour
    background (red, blue or green), huge stacked caps headline: first half black, second half white (Archivo Black
    ~120px, tight), a short 3-word subline ("Fluffy. Familiar. Forgettable." style rhythm), one real subject as a
@@ -563,7 +563,49 @@ D-idea (rotate D1-D8 too, never the same D twice in a day), the rest use L-layou
    colour ground seen from above, a giant white number/word filling the card as if painted on the ground, 2-3 tiny
    real people cut-outs (from real photos) "working" on it with soft shadows, short centred caption, 3-column micro
    footer (source / date / credit).
-New ideas: when the user sends more Pinterest screenshots, add them here as D9, D10...
+ D9. NEW PARTNER: DISPLAY TITLE + TWO LOGOS (Vasco/RF Artes) - partnerships, MoUs, sponsorships between two
+   organisations. Dark grunge-texture background with one diagonal red block; big display/blackletter-style title
+   ("NEW PARTNER" / "নতুন চুক্তি") top-centre, the two OFFICIAL logos side by side split by a thin white vertical
+   line, a short centred paragraph below, a thin line footer.
+ D10. TEXT INSIDE AN EMPTY SPACE OF A REAL PHOTO (disability leg) - awareness days, health, rights. A real photo
+   where something is missing or empty (a gap, a shadow, an empty chair); the message is set in stacked hand-lettered
+   caps that fill exactly that space. Logo + hashtag small at the bottom.
+ D11. SUBJECT IN FRONT OF A GIANT WORD (wheelchair basketball) - sport, achievement, inspiration. Light bright photo;
+   a big blue 3-line headline sits BEHIND the person (cut-out layered on top of the text), small date + day name top-left.
+ D12. PHOTO LEFT FADING TO SOFT GRADIENT, TEXT RIGHT (Aghosh) - gentle awareness, charity, health. Real photo on
+   the left 55% fading into a soft light gradient; right-aligned headline (light + bold weights, one phrase in gold),
+   thin rule, 3-4 line quote/fact.
+ D13. WORDS WRAPPED ON THE BODY (football camp) - sports profiles. Athlete cut-out on light grey; their key stats or
+   a real quote hand-lettered so it follows the body/kit; big black caps headline top-left with a red hand-drawn
+   circle; small list of facts on the left; fine-print footer.
+ D14. NAME TUNNEL (Kelce) - sports star moments. The player's name repeated on 3D perspective walls forming a
+   tunnel (cream type on the team colour), player cut-out standing in the middle, spaced-caps name line at the bottom.
+ D15. CLEAN SKY + CENTRED SHORT LINE (rope bridge) - endurance, unity, rescue, mountains, weather. Real wide photo
+   with lots of sky; short 2-line centred headline + 1-line subline in the sky; tiny spaced labels in the corners.
+ D16. TINY PEOPLE ON A BIG OBJECT (hand over crack) - kindness, help, social stories. Warm beige studio-like ground;
+   a big real object (hand, book, coin, bridge) with tiny real people cut-outs on it; left headline with one accent
+   word in red; 3-column micro footer.
+ D17. FLAT BLUE STUDIO + ONE FIGURE WITH LONG SHADOW (food waste) - social awareness, prices, daily life. Flat blue
+   gradient floor/wall, one real person/object cut-out with a long soft shadow, two-line headline + subline on the right.
+ D18. DOUBLE EXPOSURE HEAD SILHOUETTE (cave head) - mental health, reflection, memorial-style features. A side-view
+   head silhouette filled with a real landscape/scene photo on white; a short line of text inside the open area.
+ D19. GIANT OUTLINE COMMA/QUOTE MARK FRAMING THE OBJECT (airliner) - aviation, travel, statements by companies. Real
+   sky photo, a huge white outline comma/quote mark, the aircraft passing through it; stacked white caps headline left
+   and a small outlined hashtag box.
+ D20. SOLID RED + BIG OBJECT + PERSON IN FRONT (engine + traveller) - aviation, travel, Hajj, airline news. Solid red
+   background, big real object cut-out (engine, plane, bus), one real person cut-out in front, thin white curve line,
+   white headline left, key numbers/info at the bottom.
+ D21. PORTRAIT WITH BIG RED COMMA SHAPE (Will Smith) - quotes by a named person. B&W portrait on light grey, a big red
+   comma block overlapping one eye with the name in script, the name in vertical spaced letters, the quote in bold
+   right-aligned at the bottom (first words bigger).
+ D22. OBJECT BREAKING OUT OF A PHOTO STRIP (plane strip) - aviation, sport jumps, launches. Off-white card, one tall
+   narrow photo strip in the centre; the object (cut-out from the same real photo) extends beyond the strip edges.
+ D23. PORTRAIT INSIDE A GIANT QUOTE MARK (Nyerere) - quotes, tributes, anniversaries. B&W portrait masked inside a big
+   black quotation mark shape on the left, a pale grey giant quote mark in the background right, italic bold quote, name.
+ D24. WORD STANDING IN THE LANDSCAPE (JUNE dunes) - month/season/milestone posts, place stories. Real wide landscape;
+   a big thin-line word placed into the scene with real-looking shadows on the ground, small kicker above, one
+   centred caps line at the bottom.
+New ideas: when the user sends more Pinterest screenshots, add them here as D25, D26...
 (Pinterest pages cannot be read from this machine, so only the user's screenshots are used.)
 
 ## The 53 layouts (L1-L54, L44 removed; L22-L24, L28, L34, L35, L36 and L38 are for sports)

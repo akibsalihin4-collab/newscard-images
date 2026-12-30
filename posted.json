@@ -4815,5 +4815,32 @@
   "status": "published",
   "media_id": "18113351369372332",
   "permalink": "https://www.instagram.com/p/Dhjpw2ijKMA/"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "09:24",
+  "headline": "Houthis tell Saudi Red Sea ports: evacuate now",
+  "layout": "L49",
+  "palette": "P3",
+  "layout_reason": "L49, 2 uses in 7 days (over the cap): only regional-map layout, and nearly every other non-sports layout is also at or over the cap",
+  "palette_reason": "war threat",
+  "sources": [
+   "Al Jazeera",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "https://www.dailyamardesh.com/world/middle-east/amdn64ad0h8yo"
+  ],
+  "photo_credit": "Map: Natural Earth",
+  "image": "cards/2026-12-30/0924-2.jpg",
+  "image_bn": "cards/2026-12-30/0924-2-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18120518849142624",
+  "permalink": "https://www.instagram.com/p/DhjrhSrjfss/",
+  "fb_post_id": "1427873580419744_122106451041594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106451041594138",
+  "note": "Facebook card 2 of 10 today; next Facebook card not before 10:25. Similar Houthi port threats were made in July and on 19 December, so repeat only for a confirmed attack on a port or ship."
  }
 ]

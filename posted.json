@@ -5600,5 +5600,30 @@
   "fb_time": "23:03",
   "fb_link": "https://www.facebook.com/1427873580419744_122106768033594138",
   "fb_lang": "en"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "23:17",
+  "headline": "UK warns its citizens in Bangladesh: avoid protests and large gatherings",
+  "layout": "D4",
+  "layout_reason": "D4, 0 uses so far; one object plus short text suits an official travel notice; run's required D-idea card",
+  "palette": "P1",
+  "palette_reason": "official government advice, navy passport",
+  "sources": [
+   "UK FCDO (gov.uk)",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.gov.uk/foreign-travel-advice/bangladesh",
+   "https://www.dhakapost.com/national/509278"
+  ],
+  "photo_credit": "Cory Doctorow / Flickr, CC BY-SA 2.0 (file photo, cut out)",
+  "image": "cards/2026-12-30/2317-1.jpg",
+  "status": "published",
+  "media_id": "18007535631034338",
+  "permalink": "https://www.instagram.com/p/DhlKCuMDPsB/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10 scheduled Facebook cards already posted today; last Facebook post 23:03"
  }
 ]

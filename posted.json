@@ -4790,5 +4790,30 @@
   "fb_post_id": "1427873580419744_122106425157594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106425157594138",
   "note": "Followers at 08:05 on 30 Dec: 30 (compare in tomorrow's morning report). Facebook card 1 of 10 today; next Facebook card not before 09:22. Story Watch section removed from INSTRUCTIONS.md as it expired on 29 Dec."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "09:09",
+  "headline": "Why are all 75 jails on special alert?",
+  "layout": "L54",
+  "palette": "P3",
+  "layout_reason": "L54, 0 uses in 7 days: question plus facts suits an explainer",
+  "palette_reason": "security alert after two deaths",
+  "sources": [
+   "Prothom Alo",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/t1xl5gdzck",
+   "https://www.risingbd.com/law-crime/news/678189"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-30/0909-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "follow-up to the Kushtia jail story; the run's one Facebook slot went to the Jeddah ports warning",
+  "status": "published",
+  "media_id": "18113351369372332",
+  "permalink": "https://www.instagram.com/p/Dhjpw2ijKMA/"
  }
 ]

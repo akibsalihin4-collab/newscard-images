@@ -4904,5 +4904,58 @@
   "permalink": "https://www.instagram.com/reel/DhjxmPnhGJz/",
   "fb_video_id": "1185207760766615",
   "fb_permalink": "https://www.facebook.com/reel/1185207760766615/"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "11:09",
+  "headline": "Gold gets cheaper again: 22-carat now Tk 1,98,405 per bhori",
+  "layout": "L43",
+  "palette": "P7",
+  "layout_reason": "L43, 2 uses in 7 days, last used 95 posts ago; nearly all fitting layouts are at the cap, and a ring built of gold beads suits a gold price",
+  "palette_reason": "gold and prices",
+  "sources": [
+   "Dhaka Post",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.dhakapost.com/economy/509087",
+   "https://www.channelionline.com/kamal-gold-price-falls-again/"
+  ],
+  "photo_credit": "Dhaka Post (file photo)",
+  "image": "cards/2026-12-30/1110-1.jpg",
+  "image_bn": "cards/2026-12-30/1110-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "17947940343096143",
+  "permalink": "https://www.instagram.com/p/Dhj3kItoHqq/",
+  "fb_post_id": "1427873580419744_122106494097594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106494097594138",
+  "note": "New price after the 28 Dec card. Facebook card 4 of 10 today, posted 11:29; next Facebook card not before 12:29."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "11:26",
+  "headline": "EU ambassador: 'We deplore any initiative fuelling instability in Bangladesh'",
+  "layout": "L40",
+  "palette": "P1",
+  "layout_reason": "L40, 2 uses in 7 days, last used 26 posts ago; a short word-for-word quote by a named official",
+  "palette_reason": "calm, diplomatic",
+  "sources": [
+   "The Business Standard/UNB",
+   "Daily Waadaa"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/eu-calls-proportionate-action-law-enforcement-dealing-protests-1646676",
+   "https://www.dailywaadaa.com/foreign-affairs/2026/12/29/eu-condemns-acts-of-terror-deplores-attempts-to-destabilise-bangladesh-michael-miller"
+  ],
+  "photo_credit": "The Daily Star (file photo)",
+  "image": "cards/2026-12-30/1126-2.jpg",
+  "image_bn": "cards/2026-12-30/1126-2-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "diplomatic statement; Facebook slot this hour went to the gold price",
+  "status": "published",
+  "media_id": "17882346084651079",
+  "permalink": "https://www.instagram.com/p/Dhj5cM0FLo3/"
  }
 ]

@@ -5509,5 +5509,73 @@
   "media_id": "18121257032604469",
   "permalink": "https://www.instagram.com/p/Dhk9mzVEU7Y/",
   "note": "Card 23 today. English quote as published by The Business Standard; Amar Desh carries a similar Bangla quote. Posted about 11 minutes after the previous card. Two ordinary cards left today. Next reel 22:05, voice heart."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "22:14",
+  "headline": "Jashore police chief suspended over negligence, inaction and failure to lead, three days after deadly attacks",
+  "layout": "D22",
+  "palette": "P3",
+  "layout_reason": "D-idea required each run; D22, 0 uses so far; soldiers step out of the photo strip",
+  "palette_reason": "serious security news",
+  "sources": [
+   "The Business Standard",
+   "Prothom Alo",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/jashore-sp-suspended-over-negligence-failure-provide-leadership-1647506",
+   "https://www.prothomalo.com/bangladesh/u2y0uljew2",
+   "https://www.dhakapost.com/national/509264"
+  ],
+  "photo_credit": "Dhaka Post (file photo, army patrol)",
+  "image": "cards/2026-12-30/2215-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook already has its 10 cards for today",
+  "status": "published",
+  "media_id": "18364782268265424",
+  "permalink": "https://www.instagram.com/p/DhlDrkdEewj/",
+  "note": "Card 24 today; one ordinary card left. Officer not named or pictured: this is an official government order, reported by office only."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "22:25",
+  "type": "reel",
+  "headline": "No sky lanterns near the Dhaka metro on New Year's Eve, DMTCL warns",
+  "style": "R2 full-bleed footage fading to midnight blue with big kinetic words popping in; drawn glowing sky lanterns drifting up, lantern caught on drawn wires, Uttara-Motijheel line draw, tilted metro photo, counter roll-up; music 92bpm F#-minor plucks and pad with soft kick; SFX impacts, whooshes, shutter, tom, click, chime",
+  "voice": "heart",
+  "palette": "P1",
+  "palette_reason": "official public notice",
+  "footage": [
+   "https://assets.mixkit.co/videos/4108/4108-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1600/1600-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4244/4244-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4449/4449-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4157/4157-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/40672/40672-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4155/4155-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Channel i",
+   "Amar Desh",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.channelionline.com/thirtyfirst-night-metro-authority-warning/",
+   "https://www.dailyamardesh.com/national/amd448fmdiua7",
+   "https://en.prothomalo.com/bangladesh/m7xhtkudmi"
+  ],
+  "photo_credit": "Channel i",
+  "video": "cards/2026-12-30/2225-reel.mp4",
+  "cover": "cards/2026-12-30/2225-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18154881796605345",
+  "permalink": "https://www.instagram.com/reel/DhlD1ERhUhA/",
+  "fb_video_id": "1170059252297002",
+  "fb_post_id": "122106747561594138",
+  "fb_permalink": "https://www.facebook.com/reel/1170059252297002/",
+  "note": "Reel 5 of 5 today; next voice: michael. The two-hour shutdown is background from Prothom Alo English (Dec 2024)."
  }
 ]

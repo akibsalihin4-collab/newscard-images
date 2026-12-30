@@ -4981,6 +4981,33 @@
   "status": "published",
   "media_id": "18124539497279171",
   "permalink": "https://www.instagram.com/p/Dhj-UowiXq8/",
-  "note": "Outlets differ on whether he was working near the border or with cattle smugglers; both accounts are in the caption. Follow up only on a flag meeting, BGB statement or return of the body."
+  "note": "Outlets differ on whether he was working near the border or with cattle smugglers; both accounts are in the caption. Follow up only on a flag meeting, BGB statement or return of the body. Facebook card 5 of 10 today, posted 12:30; next Facebook card not before 13:30.",
+  "fb_post_id": "1427873580419744_122106516231594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106516231594138"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "12:24",
+  "headline": "Hackers stole the code behind two Google Gemini AI models",
+  "layout": "L25",
+  "palette": "P5",
+  "layout_reason": "L25, 3 uses in 7 days (over the cap of 2), last used 26 posts ago; chosen because the technology object layout suits the phone photo and the less-used layouts did not fit",
+  "palette_reason": "AI and technology",
+  "sources": [
+   "BBC News",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+   "https://www.channelionline.com/google-gemini-hacked-fbi-investigates/"
+  ],
+  "photo_credit": "Getty Images via BBC (file)",
+  "image": "cards/2026-12-30/1224-2.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "international tech story; this hour's Facebook slot went to the Burimari border card",
+  "status": "published",
+  "media_id": "18100411124170479",
+  "permalink": "https://www.instagram.com/p/DhkAFoGnl9C/"
  }
 ]

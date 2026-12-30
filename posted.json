@@ -5100,6 +5100,33 @@
   "status": "published",
   "media_id": "18133202707859704",
   "permalink": "https://www.instagram.com/p/DhkMWZHnPBe/",
-  "fb_note": "FB scheduled for 14:32"
+  "fb_note": "Facebook card 7 of 10 today, posted 14:32; next Facebook card not before 15:32.",
+  "fb_post_id": "1427873580419744_122106558921594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106558921594138"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "14:27",
+  "headline": "New Kalurghat bridge: South Korean team cleared as consultant, Tk 302.35 crore",
+  "layout": "L53",
+  "palette": "P6",
+  "layout_reason": "L53, 2 uses in 7 days, last used 42 posts ago; project poster with fact panel and locator map fits a bridge project",
+  "palette_reason": "infrastructure mega project",
+  "sources": [
+   "The Business Standard",
+   "Daily Waadaa"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/govt-approves-tk1068cr-procurement-proposals-kalurghat-bridge-consultancy-1646921",
+   "https://www.dailywaadaa.com/bangladesh/2026/12/30/govt-clears-tk-1068cr-procurement-proposals-kalurghat-bridge-consultancy"
+  ],
+  "photo_credit": "The Financial Express (file photo of the existing bridge)",
+  "image": "cards/2026-12-30/1427-2.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "one Facebook card per run; school fee story touches more families",
+  "status": "published",
+  "media_id": "18479225263140673",
+  "permalink": "https://www.instagram.com/p/DhkOKDznvTi/"
  }
 ]

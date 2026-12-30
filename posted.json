@@ -5182,5 +5182,41 @@
   "fb_skipped": true,
   "fb_reason": "8 Facebook cards already today; the last 2 slots are kept for bigger stories in the evening peak",
   "note": "The survey's 55.98% 'still working' figure was left out: it appears to be a share of those who ever worked, not of all elderly people."
+ },
+ {
+  "date": "2026-12-30",
+  "time": "16:20",
+  "type": "reel",
+  "headline": "Dhaka New Year's Eve limits: Hatirjheel and DU from 6 PM, Gulshan, Banani and Baridhara from 8 PM",
+  "style": "R6 infographic: footage inside a large neon clock dial over blurred footage, magenta arc sweeping to 6 and 8, ring pulse between scenes, strike-through lines for banned items; music 108bpm B-minor synth pulse with clock ticks; SFX soft impact, shutter, whooshes, click, tom, chime",
+  "voice": "michael",
+  "palette": "P2",
+  "palette_reason": "New Year celebration, night city mood",
+  "footage": [
+   "https://assets.mixkit.co/videos/4331/4331-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/49876/49876-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/49871/49871-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42039/42039-2160.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4157/4157-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "bdnews24.com",
+   "Views Bangladesh"
+  ],
+  "links": [
+   "https://bdnews24.com/bangladesh/07fjv6x44c",
+   "https://viewsbangladesh.com/dmp-issues-11-directives-for-new-years-eve-restricts-movement-in-several-dhaka-areas/"
+  ],
+  "photo_credit": "Meer Sadi / TBS (file photo)",
+  "video": "cards/2026-12-30/1620-reel.mp4",
+  "cover": "cards/2026-12-30/1620-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18390660070242309",
+  "permalink": "https://www.instagram.com/reel/Dhka0ksx6oq/",
+  "fb_video_id": "1488392953448053",
+  "fb_post_id": "122106596769594138",
+  "fb_permalink": "https://www.facebook.com/reel/1488392953448053/",
+  "note": "Reel 3 of 5 today; next voice: fenrir. New DMP movement rules, not a repeat of the 29 Dec fireworks-fine reel."
  }
 ]

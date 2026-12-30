@@ -535,7 +535,7 @@ The user does not want the saved layouts used all the time. Besides L1-L54, use 
 assets/templates/inspo/D1.jpg-D29.jpg, screenshots the user collected on Pinterest). Take the IDEA and composition
 only - never copy their logos, wording, artwork or AI images. News rules stay: REAL photos of real people/events, no
 AI images; flat graphic shapes, typography and simple drawn marks are fine. Aim: about 1 in 3 cards a day uses a
-D-idea (rotate D1-D29 too, never the same D twice in a day; prefer the one used longest ago), the rest use L-layouts. Log "layout": "D<n>".
+D-idea (rotate D1-D29 too, D28 removed, never the same D twice in a day; prefer the one used longest ago), the rest use L-layouts. Log "layout": "D<n>".
  D1. TWO-TONE STACKED HEADLINE + ONE SUBJECT (red sheep poster) - witty or striking stories. Solid saturated colour
    background (red, blue or green), huge stacked caps headline: first half black, second half white (Archivo Black
    ~120px, tight), a short 3-word subline ("Fluffy. Familiar. Forgettable." style rhythm), one real subject as a
@@ -615,9 +615,7 @@ D-idea (rotate D1-D29 too, never the same D twice in a day; prefer the one used 
  D27. COUNTRY MAP IN A HAND (Saudi logistics) - national projects, roads, rail, transport, elections by region. A real
    hand holding a raised 3D-style map of Bangladesh (drawn from real map data, not AI) with routes/cities marked;
    monochrome colour field (green) with soft diagonal bands; 2-line centred headline at the top.
- D28. TOP-DOWN TWO PEOPLE ON RED CIRCLES + DIAGONAL BAND (handshake) - meetings, talks, deals between two leaders.
-   White floor, a thick red diagonal band broken in the middle, two real top-down/high-angle cut-outs standing on red
-   circles shaking hands; thin one-line headline + short paragraph bottom-right.
+ D28. REMOVED by the user (30 Dec 2026) - never use.
  D29. B&W PORTRAIT + RED QUOTE-MARK BOX WITH THE QUOTE (Hiscox) - a named person's own words, interviews. Dark B&W
    portrait filling the left; a big red comma/quote-mark shape on the right holding the quote in white (bold italic
    label + quote + name/role); one giant white keyword crossing the portrait and the red shape.

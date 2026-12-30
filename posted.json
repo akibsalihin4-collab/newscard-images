@@ -5154,5 +5154,33 @@
   "permalink": "https://www.instagram.com/p/DhkTMtJDbj3/",
   "fb_post_id": "1427873580419744_122106578319594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106578319594138"
+ },
+ {
+  "date": "2026-12-30",
+  "time": "16:09",
+  "headline": "Nearly 39% of elderly people in Bangladesh get no financial help, BBS survey finds",
+  "layout": "L15",
+  "layout_reason": "L15, 2 uses in 7 days, last used 49 posts ago; every general layout under the cap of 2 was a sports, quote-only or recently used design; tag + caps headline over the photo of the people suits a human survey story",
+  "palette": "P1",
+  "palette_reason": "official survey, calm tone, matches the blue chairs",
+  "sources": [
+   "The Business Standard",
+   "Dhaka Mail",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/around-39-elderly-people-bangladesh-receive-no-financial-assistance-bbs-1647106",
+   "https://dhakamail.com/national/353056",
+   "https://www.prothomalo.com/bangladesh/4fjaysatx3"
+  ],
+  "photo_credit": "Saikat Bhadra / TBS (file photo)",
+  "image": "cards/2026-12-30/1610-1.jpg",
+  "status": "published",
+  "media_id": "18297380629288758",
+  "permalink": "https://www.instagram.com/p/DhkZ4ncn1Jf/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "8 Facebook cards already today; the last 2 slots are kept for bigger stories in the evening peak",
+  "note": "The survey's 55.98% 'still working' figure was left out: it appears to be a share of those who ever worked, not of all elderly people."
  }
 ]

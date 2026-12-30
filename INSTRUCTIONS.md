@@ -534,8 +534,10 @@ Sharp is not enough: the photo must also look GOOD - high quality, well lit, wel
 The user does not want the saved layouts used all the time. Besides L1-L54, use these design ideas (references in
 assets/templates/inspo/D1.jpg-D29.jpg, screenshots the user collected on Pinterest). Take the IDEA and composition
 only - never copy their logos, wording, artwork or AI images. News rules stay: REAL photos of real people/events, no
-AI images; flat graphic shapes, typography and simple drawn marks are fine. Aim: about 1 in 3 cards a day uses a
-D-idea (rotate D1-D29 too, D28 removed, never the same D twice in a day; prefer the one used longest ago), the rest use L-layouts. Log "layout": "D<n>".
+AI images; flat graphic shapes, typography and simple drawn marks are fine. EVERY RUN THAT POSTS CARDS MUST
+INCLUDE AT LEAST ONE D-IDEA CARD (user, 30 Dec 2026): in a 1-card run that card is a D-idea; in a 2-3 card run at least one
+is. Overall about half of a day's cards are D-ideas (rotate D1-D29, D28 removed, never the same D twice in a day; prefer
+the one used longest ago; pick the D that fits the story). The rest use L-layouts with the rotation caps. Log "layout": "D<n>".
  D1. TWO-TONE STACKED HEADLINE + ONE SUBJECT (red sheep poster) - witty or striking stories. Solid saturated colour
    background (red, blue or green), huge stacked caps headline: first half black, second half white (Archivo Black
    ~120px, tight), a short 3-word subline ("Fluffy. Familiar. Forgettable." style rhythm), one real subject as a

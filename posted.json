@@ -5775,5 +5775,32 @@
   "fb_skipped": true,
   "fb_reason": "one Facebook card per run; the BSTI card went at 10:14",
   "note": "Card 4 today. For the next run: HSC supplementary results at 12:30 PM."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "11:12",
+  "headline": "Dhaka to Penang, now direct: US-Bangla flights start today",
+  "layout": "D20",
+  "layout_reason": "D20, 0 uses so far; aviation story with one big aircraft cut-out on a solid colour; run's D-idea card",
+  "palette": "P1",
+  "palette_reason": "informational travel service news",
+  "sources": [
+   "Prothom Alo",
+   "TBS"
+  ],
+  "links": [
+   "https://en.prothomalo.com/bangladesh/mvvcqsmpog",
+   "https://www.tbsnews.net/bangla/bangladesh/news-details-576761"
+  ],
+  "photo_credit": "Royed Bin Masud / TBS (file photo, cut out)",
+  "image": "cards/2026-12-31/1115-1.jpg",
+  "status": "published",
+  "media_id": "18119785139330048",
+  "permalink": "https://www.instagram.com/p/DhmctiWGHaC/",
+  "fb": true,
+  "image_bn": "cards/2026-12-31/1115-1-bn.jpg",
+  "fb_post_id": "1427873580419744_122106987039594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106987039594138",
+  "note": "Card 5 today; Facebook card 4 of 10; next Facebook card not before 12:16. For the next run: HSC supplementary results at 12:30 PM; Bangladesh Bank monetary policy due today."
  }
 ]

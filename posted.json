@@ -6539,6 +6539,23 @@
   "fb_time": "23:59",
   "fb_method": "feed+attached_media",
   "user_requested": true,
-  "note": "First FB post with the new feed method; the user ordered it posted at midnight."
+  "note": "First FB post with the new feed method; the user ordered it posted at midnight. Instagram post DELETED by the user at ~00:07 (replaced by the blue torn-paper card)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "00:08",
+  "headline": "happy new year 2027 (blue torn-paper card)",
+  "layout": "custom-torn-paper-blue",
+  "layout_reason": "user's Pinterest reference (torn paper), recoloured blue on request",
+  "sources": [],
+  "photo_credit": "none (drawn)",
+  "image": "cards/2027-01-01/ny-tear-blue.jpg",
+  "status": "published",
+  "media_id": "18107697134379412",
+  "permalink": "https://www.instagram.com/p/Dhn1bsim8JB/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "user asked for Instagram only",
+  "user_requested": true
  }
 ]

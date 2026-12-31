@@ -5802,5 +5802,29 @@
   "fb_post_id": "1427873580419744_122106987039594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106987039594138",
   "note": "Card 5 today; Facebook card 4 of 10; next Facebook card not before 12:16. For the next run: HSC supplementary results at 12:30 PM; Bangladesh Bank monetary policy due today."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "12:09",
+  "headline": "Fuel prices stay the same in January",
+  "layout": "D17",
+  "layout_reason": "D17, 0 uses so far; a prices/daily-life story with one figure and a long shadow; run's D-idea card",
+  "palette": "P7",
+  "palette_reason": "money and prices, non-tragic alert",
+  "sources": [
+   "bdnews24",
+   "Channel i",
+   "Ajker Patrika"
+  ],
+  "links": [
+   "https://bangla.bdnews24.com/bangladesh/s8z6f1ehle",
+   "https://www.channelionline.com/fuel-prices-remain-unchanged-in-january-as-well/",
+   "https://www.ajkerpatrika.com/business/ajpmgyl8k9kw1"
+  ],
+  "photo_credit": "Prothom Alo (file photo, 2019, cut out)",
+  "image": "cards/2026-12-31/1215-1.jpg",
+  "status": "published",
+  "media_id": "18131274763900071",
+  "permalink": "https://www.instagram.com/p/DhmjMKYpRR3/"
  }
 ]

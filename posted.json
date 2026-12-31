@@ -6280,5 +6280,31 @@
   "fb_post_id": "122107127175594138",
   "fb_permalink": "https://www.facebook.com/reel/1639959371182493/",
   "note": "Reel 4 of 5 today; next voice: fenrir. Same story as the 16:09 card, new angle (what depositors get back)."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "20:13",
+  "headline": "Primary schools: 54 days off in 2027, 13 fewer than in 2026",
+  "layout": "D22",
+  "layout_reason": "D22, 1 use in 7 days, last used 27 posts ago, not used today; pupils cut out from the same real photo break out of a photo strip",
+  "palette": "P4",
+  "palette_reason": "Calm, positive education news; green suits the leafy photo",
+  "sources": [
+   "Dhaka Times",
+   "Sangbad"
+  ],
+  "links": [
+   "https://www.dhakatimes24.com/2026/12/31/419997",
+   "https://sangbad.net/news/27305/"
+  ],
+  "photo_credit": "Prothom Alo (file photo)",
+  "image": "cards/2026-12-31/2005-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10-a-day Facebook limit already reached",
+  "status": "published",
+  "media_id": "18040500260879013",
+  "permalink": "https://www.instagram.com/p/DhnajYGjt3I/",
+  "note": "Government primary schools only. Skipped: tax return deadline to 31 January (already posted 29 Dec 16:11, L42); Kashmir avalanche (toll still rising); jail deaths in 2026 (outlets' figures differ)."
  }
 ]

@@ -5749,5 +5749,31 @@
   "fb_post_id": "122106974625594138",
   "fb_permalink": "https://www.facebook.com/reel/2304842673416312/",
   "note": "Reel 1 of 5 today; next voice: fenrir."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "10:37",
+  "headline": "Dhaka will contest the US plan for a tariff of up to 18%",
+  "layout": "D7",
+  "layout_reason": "D7, 0 uses so far; deadline story (5 January) with one big real object on the right",
+  "palette": "P1",
+  "palette_reason": "official trade policy",
+  "sources": [
+   "The Financial Express",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://thefinancialexpress.com.bd/trade/bangladesh-to-contest-us-proposal-for-up-to-18-per-cent-tariff",
+   "https://en.prothomalo.com/business/global/dq7cvsy94c"
+  ],
+  "photo_credit": "Moheen Reeyad / Wikimedia Commons, CC BY-SA 4.0 (file photo, 2015, cut out)",
+  "image": "cards/2026-12-31/1015-2.jpg",
+  "status": "published",
+  "media_id": "18407694886164589",
+  "permalink": "https://www.instagram.com/p/DhmYmkPjpdD/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "one Facebook card per run; the BSTI card went at 10:14",
+  "note": "Card 4 today. For the next run: HSC supplementary results at 12:30 PM."
  }
 ]

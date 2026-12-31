@@ -5955,5 +5955,34 @@
   "media_id": "18034421186872407",
   "permalink": "https://www.instagram.com/p/DhmxIcaDg3l/",
   "note": "Iran's claim, attributed; Reuters could not independently verify it."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "14:22",
+  "headline": "BGB to recruit 20,000 soldiers within two years; three new battalions being formed",
+  "layout": "D8",
+  "layout_reason": "D8, 0 uses so far; giant number with real marching recruits in front fits a big hiring figure",
+  "palette": "P4",
+  "palette_reason": "Positive growth and jobs news; green suits the force and the parade",
+  "sources": [
+   "Banglanews24",
+   "NTV",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.banglanews24.com/national/news/bd/1703204.details",
+   "https://www.ntvbd.com/bangladesh/news-1860621",
+   "https://www.dailyamardesh.com/bangladesh/chattogram/amdvgelg6m6dd"
+  ],
+  "photo_credit": "Amar Sangbad",
+  "image": "cards/2026-12-31/1410-2.jpg",
+  "image_bn": "cards/2026-12-31/1410-2-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18064125101561766",
+  "permalink": "https://www.instagram.com/p/DhmyZlAD6BB/",
+  "fb_post_id": "1427873580419744_122107034307594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107034307594138",
+  "note": "For next run: HSC supplementary results (minister expected at 14:27) and Bangladesh Bank's Jan-Mar monetary policy (due 14:00) were not reported yet at 14:10. Also ASK 2026 report: 228 killed in mob violence."
  }
 ]

@@ -5859,5 +5859,34 @@
   "fb_skipped": true,
   "fb_reason": "one Facebook card per run and 60-minute spacing (fuel card went at 12:17); the notice expires at 2 PM",
   "note": "Corrects our 30 Dec reel (12:30 PM). Card 7 today. For the 14:05 run: post the HSC supplementary RESULTS (pass rate, GPA-5) once published at 2 PM, on Instagram and Facebook, and check the Bangladesh Bank monetary policy (2 PM). Next Facebook card not before 13:17."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "13:13",
+  "headline": "5,835 new doctors in two months, says health minister; 151 beds planned for every upazila health complex",
+  "layout": "D3",
+  "layout_reason": "D3, 0 uses so far; person on the edge plus navy band fits a minister's announcement with one key number",
+  "palette": "P6",
+  "palette_reason": "Health and public-service numbers; clean navy and teal",
+  "sources": [
+   "Amar Desh",
+   "Dhaka Mail",
+   "Radio Today"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/national/amdbuecsqivef",
+   "https://dhakamail.com/health/353219",
+   "https://www.radiotodaynews.com/health/news/90558"
+  ],
+  "photo_credit": "Radio Today",
+  "image": "cards/2026-12-31/1315-1.jpg",
+  "image_bn": "cards/2026-12-31/1315-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18186063439444160",
+  "permalink": "https://www.instagram.com/p/DhmqgIJoMF0/",
+  "fb_post_id": "1427873580419744_122107018557594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107018557594138",
+  "note": "Photo kept in natural colour (D3's B&W idea not used). Facebook spacing was about 56 minutes from the previous card."
  }
 ]

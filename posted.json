@@ -6010,6 +6010,36 @@
   "status": "published",
   "media_id": "18087683060364433",
   "permalink": "https://www.instagram.com/p/Dhm32kzjbpn/",
-  "note": "Facebook post follows at about 15:23 to keep the 60-minute gap."
+  "fb_post_id": "1427873580419744_122107045917594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107045917594138",
+  "fb_time": "15:23"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "15:35",
+  "headline": "Policy rate falls to 9% from 3 January, but bank loans still average 11.71%",
+  "layout": "D5",
+  "layout_reason": "D5, 0 uses so far; halftone cut-outs of the officials at the policy briefing on flat yellow",
+  "palette": "P7",
+  "palette_reason": "Money and rates story",
+  "sources": [
+   "The Business Standard",
+   "The Daily Star",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.tbsnews.net/economy/policy-rate-cut-fails-boost-private-credit-growth-lending-rate-remains-1171-1648046",
+   "https://www.thedailystar.net/business/news/bb-eases-monetary-policy-further-support-fragile-recovery-4374381",
+   "https://www.dailyamardesh.com/business/bank-financial-institutions/amdei0pgkm008"
+  ],
+  "photo_credit": "via The Daily Star",
+  "image": "cards/2026-12-31/1510-2.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "One Facebook card per run; the HSC results matter to more readers",
+  "status": "published",
+  "media_id": "17910524208352379",
+  "permalink": "https://www.instagram.com/p/Dhm6zBrHF0k/",
+  "note": "The cut was decided on 23 December; today's news is the policy statement. Likes per post are down over 40% today: keep to big stories, 25 min apart. Ideas for next run: ASK/MSF 2026 violence reports, Turkey bus crash and Kashmir avalanche (tolls changing). The 16:05 reel is due, next voice: heart."
  }
 ]

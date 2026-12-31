@@ -5831,5 +5831,33 @@
   "fb_post_id": "1427873580419744_122107006083594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107006083594138",
   "note": "Card 6 today; Facebook card 5 of 10, posted 12:17; next Facebook card not before 13:17. For the next run: Bangladesh Bank monetary policy at 2 PM; 13:05 run makes reel 2 (voice fenrir)."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "12:54",
+  "headline": "HSC supplementary results: 2 PM is the new time today",
+  "layout": "D12",
+  "layout_reason": "D12, 0 uses so far; soft photo fade with right-aligned text (photo on top instead of left)",
+  "palette": "P1",
+  "palette_reason": "official exam information",
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Post",
+   "The Daily Campus"
+  ],
+  "links": [
+   "https://www.prothomalo.com/education/examination/gw8yejth7a",
+   "https://www.dhakapost.com/education/509372",
+   "https://thedailycampus.com/academic-exam/290027"
+  ],
+  "photo_credit": "Prothom Alo (file photo, 31 October 2026; roll and registration numbers blurred)",
+  "image": "cards/2026-12-31/1300-1.jpg",
+  "status": "published",
+  "media_id": "17907134961679045",
+  "permalink": "https://www.instagram.com/p/DhmoY1onoTV/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "one Facebook card per run and 60-minute spacing (fuel card went at 12:17); the notice expires at 2 PM",
+  "note": "Corrects our 30 Dec reel (12:30 PM). Card 7 today. For the 14:05 run: post the HSC supplementary RESULTS (pass rate, GPA-5) once published at 2 PM, on Instagram and Facebook, and check the Bangladesh Bank monetary policy (2 PM). Next Facebook card not before 13:17."
  }
 ]

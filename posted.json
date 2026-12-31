@@ -5654,5 +5654,32 @@
   "fb_post_id": "1427873580419744_122106939249594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106939249594138",
   "note": "Followers at 08:05 on 31 Dec: 30 (compare in tomorrow's morning report). Facebook card 1 of 10 today; next Facebook card not before 09:12."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "09:11",
+  "headline": "Oil prices jump past $86 a barrel as Houthi attacks on Saudi Arabia raise supply fears",
+  "layout": "D1",
+  "layout_reason": "D1, 0 uses so far; one striking object under a two-tone headline; run's required D-idea card",
+  "palette": "P3",
+  "palette_reason": "alarming price jump tied to conflict",
+  "sources": [
+   "Amar Desh (citing Reuters)",
+   "investingLive"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/world/amd58jnkbwwkn",
+   "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus"
+  ],
+  "photo_credit": "Amar Desh (file photo, fuel nozzle cut out)",
+  "image": "cards/2026-12-31/0915-1.jpg",
+  "status": "published",
+  "media_id": "17874802458661365",
+  "permalink": "https://www.instagram.com/p/DhmOyxcF9UN/",
+  "fb": true,
+  "image_bn": "cards/2026-12-31/0915-1-bn.jpg",
+  "fb_post_id": "1427873580419744_122106956319594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106956319594138",
+  "note": "Card 2 today; Facebook card 2 of 10; next Facebook card not before 10:12. Candidate for later: Invest Bangladesh $670m FDI in 2026 (only TBS so far, needs a second outlet)."
  }
 ]

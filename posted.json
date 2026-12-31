@@ -6243,5 +6243,42 @@
   "media_id": "18121984685110474",
   "permalink": "https://www.instagram.com/p/DhnTynOnwR0/",
   "note": "Photo kept in natural colour (D29's B&W idea not used). The quote is in BBC only of the two; Al Jazeera confirms the strike reports. Skipped: land mouza-rate extension to 30 June 2027 (Jugantor headline says the circular and the gazette published the same day differ: check before posting); archer Sagor's mother's tea stall eviction (Prothom Alo only); Rooppur 175-hour run (Amar Desh only)."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "19:40",
+  "type": "reel",
+  "headline": "Money in Padma Bank? What depositors get back first",
+  "style": "R1 red framed: blurred footage background, footage in a red-framed window, staggered slide-in tags and Anton lines, white flash cuts, counter roll-up and percentage bar, red progress bar; music 110bpm D-minor tense pulse with filtered bass and ticks; SFX deep impact, fast and soft whoosh, tom, click, typing, paper, soft impact, chime",
+  "voice": "michael",
+  "palette": "P3",
+  "palette_reason": "Bank closure, worrying news for depositors",
+  "sources": [
+   "Dhaka Post",
+   "Dhaka Times"
+  ],
+  "links": [
+   "https://www.dhakapost.com/economy/509482",
+   "https://www.dhakatimes24.com/2026/12/31/419990"
+  ],
+  "photo_credit": "Dhaka Times",
+  "footage": [
+   "https://assets.mixkit.co/videos/4169/4169-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/18263/18263-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4533/4533-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42664/42664-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/241/241-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/41541/41541-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "video": "cards/2026-12-31/1905-reel.mp4",
+  "cover": "cards/2026-12-31/1905-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18112560110639181",
+  "permalink": "https://www.instagram.com/reel/DhnWynXp3y6/",
+  "fb_video_id": "1639959371182493",
+  "fb_post_id": "122107127175594138",
+  "fb_permalink": "https://www.facebook.com/reel/1639959371182493/",
+  "note": "Reel 4 of 5 today; next voice: fenrir. Same story as the 16:09 card, new angle (what depositors get back)."
  }
 ]

@@ -5888,5 +5888,43 @@
   "fb_post_id": "1427873580419744_122107018557594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107018557594138",
   "note": "Photo kept in natural colour (D3's B&W idea not used). Facebook spacing was about 56 minutes from the previous card."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "13:24",
+  "type": "reel",
+  "headline": "What will Dhaka breathe at midnight? Fine dust rose 35-44% in the first hour of the last four New Years",
+  "style": "R5 newspaper: cream paper page with footage in torn-edge photo windows, yellow marker highlights, mask-wipe text, counter roll-up, paper-sheet page turns; music 100bpm G-minor dramatic strings pad with pizzicato and toms; SFX paper, impacts, tom, shutter, click, chime",
+  "voice": "fenrir",
+  "palette": "P7",
+  "sources": [
+   "The Daily Star",
+   "Channel i"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/environment/news/dhakas-air-and-noise-pollution-surge-during-new-year-celebrations-study-4373766",
+   "https://www.thedailystar.net/news/bangladesh/news/new-year-revelry-takes-toll-dhaka-4374211",
+   "https://www.channelionline.com/nabobarsher-air-pollution-increases-44-percent/"
+  ],
+  "photo_credit": "Mixkit (cover is a still from the footage)",
+  "footage": [
+   "https://assets.mixkit.co/videos/4157/4157-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4155/4155-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4152/4152-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4244/4244-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1706/1706-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4151/4151-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4238/4238-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "video": "cards/2026-12-31/1325-reel.mp4",
+  "cover": "cards/2026-12-31/1325-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "17984086257157431",
+  "permalink": "https://www.instagram.com/reel/Dhmq3I3BkxG/",
+  "fb_video_id": "3482663975256230",
+  "fb_post_id": "122107021173594138",
+  "fb_permalink": "https://www.facebook.com/reel/3482663975256230/",
+  "note": "Reel 2 of 5 today; next voice: heart. Story idea left for next run: DMP 15-day special drive (bdnews24, Amar Desh); HSC supplementary results due 14:00."
  }
 ]

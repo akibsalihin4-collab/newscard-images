@@ -5710,5 +5710,44 @@
   "fb_post_id": "1427873580419744_122106972003594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122106972003594138",
   "note": "Facebook card 3 of 10 today; next Facebook card not before 11:15."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "10:24",
+  "type": "reel",
+  "headline": "Family in Riyadh? Missile alerts day by day: what we know",
+  "style": "R8 timeline: date nodes sliding along a red line under footage, mask-wipe text reveals, number counters, kinetic Anton red blocks; music 72bpm C-minor deep drone with slow toms; SFX deep impact, soft whoosh, tom, typing, click, soft impact",
+  "voice": "michael",
+  "palette": "P3",
+  "sources": [
+   "AFP",
+   "Anadolu",
+   "bdnews24",
+   "The Daily Star"
+  ],
+  "links": [
+   "https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111",
+   "https://bdnews24.com/bangladesh/ssd5vt6rk6",
+   "https://www.thedailystar.net/top-news/news/bangladeshi-among-24-injured-houthi-missile-attack-riyadh-4373456"
+  ],
+  "photo_credit": "B.alotaby / Wikimedia Commons, CC BY-SA 4.0 (file photo, 2018)",
+  "footage": [
+   "https://assets.mixkit.co/videos/44687/44687-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/40654/40654-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4915/4915-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4124/4124-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/43293/43293-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/41174/41174-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "video": "cards/2026-12-31/1025-reel.mp4",
+  "cover": "cards/2026-12-31/1025-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18432814261153663",
+  "permalink": "https://www.instagram.com/reel/DhmWsBehll8/",
+  "fb_video_id": "2304842673416312",
+  "fb_post_id": "122106974625594138",
+  "fb_permalink": "https://www.facebook.com/reel/2304842673416312/",
+  "note": "Reel 1 of 5 today; next voice: fenrir."
  }
 ]

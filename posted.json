@@ -6072,5 +6072,43 @@
   "fb_post_id": "1427873580419744_122107059681594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107059681594138",
   "note": "Facebook went out about 46 min after the previous Facebook card (real time 15:23, logged 15:09): check created_time on Facebook, not the log. Facebook cards today: 9."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "16:36",
+  "type": "reel",
+  "headline": "The road to the south is open again: buses back to 11 districts through Gopalganj",
+  "style": "R9 calm/warm: footage seen through a drawn green bus window, headline on a rolling LED destination board, district chips appearing one by one, small bus driving along a progress road; music 88bpm G-major warm plucks with soft pad and shaker; SFX soft whoosh, click, tom, chime, soft impact",
+  "voice": "heart",
+  "palette": "P4",
+  "palette_reason": "Positive transport news; suits the green bus photo",
+  "sources": [
+   "Prothom Alo",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://en.prothomalo.com/bangladesh/1e2ayuv6mu",
+   "https://www.prothomalo.com/bangladesh/district/98eihej9p3",
+   "https://www.dailyamardesh.com/bangladesh/dhaka/amdhjt6jij4jd"
+  ],
+  "photo_credit": "Prothom Alo",
+  "footage": [
+   "https://assets.mixkit.co/videos/41389/41389-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1945/1945-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/44651/44651-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/2452/2452-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/44284/44284-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/41393/41393-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "video": "cards/2026-12-31/1625-reel.mp4",
+  "cover": "cards/2026-12-31/1625-reel-cover.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18088547978724379",
+  "permalink": "https://www.instagram.com/reel/DhnBu5pMTEx/",
+  "fb_video_id": "1151143244401373",
+  "fb_post_id": "122107067415594138",
+  "fb_permalink": "https://www.facebook.com/reel/1151143244401373/",
+  "note": "Reel 3 of 5 today; next voice: michael. Ideas for next run: Kashmir avalanche and Turkey bus crash (tolls changing, HOLD rule), ASK 2026 violence report."
  }
 ]

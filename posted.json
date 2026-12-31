@@ -6110,5 +6110,34 @@
   "fb_post_id": "122107067415594138",
   "fb_permalink": "https://www.facebook.com/reel/1151143244401373/",
   "note": "Reel 3 of 5 today; next voice: michael. Ideas for next run: Kashmir avalanche and Turkey bus crash (tolls changing, HOLD rule), ASK 2026 violence report."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "17:10",
+  "headline": "335 people killed by mobs in 2026, more than double last year: MSF",
+  "layout": "D10",
+  "layout_reason": "First use; rights story, message fills the dark empty space above a real torch march",
+  "palette": "P3",
+  "palette_reason": "Deaths and violence",
+  "sources": [
+   "The Daily Star",
+   "BBC Bangla",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/crime-justice/news/mob-violence-deaths-double-year-msf-4374336",
+   "https://www.risingbd.com/national/news/678433",
+   "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t"
+  ],
+  "photo_credit": "The Financial Express (file photo, 2024 torch march, Dhaka University)",
+  "image": "cards/2026-12-31/1705-1.jpg",
+  "image_bn": "cards/2026-12-31/1705-1-bn.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Only one Facebook slot left today and under 60 minutes since the last Facebook post",
+  "status": "published",
+  "media_id": "17927511195524384",
+  "permalink": "https://www.instagram.com/p/DhnFpQ0FemI/",
+  "note": "HRSS counts differ (113 mob deaths; 147 political violence deaths), not used on card."
  }
 ]

@@ -6139,5 +6139,34 @@
   "media_id": "17927511195524384",
   "permalink": "https://www.instagram.com/p/DhnFpQ0FemI/",
   "note": "HRSS counts differ (113 mob deaths; 147 political violence deaths), not used on card."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "17:37",
+  "headline": "Who gets the Family Card? 70 lakh families targeted by June 2027",
+  "layout": "L54",
+  "layout_reason": "1 use in 7 days; question headline plus bullets suits a who-qualifies explainer (flat colour panel in place of open sky)",
+  "palette": "P2",
+  "palette_reason": "Matches the purple Family Card launch stage",
+  "sources": [
+   "NTV",
+   "Rising BD",
+   "The Financial Express"
+  ],
+  "links": [
+   "https://www.ntvbd.com/bangladesh/news-1860765",
+   "https://www.risingbd.com/bangladesh/news/678419",
+   "https://thefinancialexpress.com.bd/national/pm-to-launch-family-card-distribution-in-71-more-upazilas-on-jan-2-dr-zahid"
+  ],
+  "photo_credit": "bdnews24.com (file photo, March 2026)",
+  "image": "cards/2026-12-31/1705-2.jpg",
+  "image_bn": "cards/2026-12-31/1705-2-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18062845841815347",
+  "permalink": "https://www.instagram.com/p/DhnIw60DZo6/",
+  "fb_post_id": "1427873580419744_122107090407594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107090407594138",
+  "note": "10th Facebook card today: Facebook limit reached, only a true national emergency after this."
  }
 ]

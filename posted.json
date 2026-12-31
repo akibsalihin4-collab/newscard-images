@@ -6168,5 +6168,54 @@
   "fb_post_id": "1427873580419744_122107090407594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107090407594138",
   "note": "10th Facebook card today: Facebook limit reached, only a true national emergency after this."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "18:11",
+  "headline": "Up to five cold waves this January; one or two could turn severe (4-6°C)",
+  "layout": "D15",
+  "layout_reason": "First use, 0 uses in 7 days; weather story with a wide foggy photo and a short centred line",
+  "palette": "P1",
+  "palette_reason": "Calm, official weather information",
+  "sources": [
+   "The Financial Express",
+   "bdnews24.com",
+   "Dhaka Times"
+  ],
+  "links": [
+   "https://thefinancialexpress.com.bd/national/january-may-bring-up-to-five-cold-waves-to-bangladesh",
+   "https://www.dhakatimes24.com/2026/12/31/419991"
+  ],
+  "photo_credit": "File photo: Ashef Emran / Wikimedia Commons, CC BY-SA 4.0",
+  "image": "cards/2026-12-31/1805-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10-a-day Facebook limit already reached",
+  "status": "published",
+  "media_id": "17993997488880103",
+  "permalink": "https://www.instagram.com/p/DhnMl4oDK_h/",
+  "note": "bdnews24 text read via The Financial Express, which carries its report. Engagement today about 47% below yesterday: bar raised to big stories, 25+ min spacing."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "18:15",
+  "headline": "At least 54 killed in violence over Hasina's planned return: HRSS",
+  "layout": "D4",
+  "layout_reason": "0 uses today, 1 in 7 days; colour circle holds the key number, real press conference photo below",
+  "palette": "P3",
+  "palette_reason": "Deaths and violence",
+  "sources": [
+   "Prothom Alo",
+   "Dhaka Times"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/jdhpnt7eqr",
+   "https://www.dhakatimes24.com/2026/12/31/419984"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2026-12-31/1805-2.jpg",
+  "caption": "At least 54 people were killed in violence linked to Sheikh Hasina's planned return to Bangladesh, a rights group says.\n\nThe Human Rights Support Society (HRSS) published the figure in its annual report on Thursday, 31 December.\n\n• Period: November and December 2026\n• More than 300 incidents in at least 30 districts\n• More than 800 people injured\n• Among the dead: 33 from the Awami League, whose activities are banned, and its affiliates, 14 from the BNP, two prisoners, two transport workers, two members of the public and one Detective Branch officer\n• Three of those killed were children\n\nHRSS says the report draws on 16 national media outlets and its own information.\n\nSource: Prothom Alo, Dhaka Times (HRSS report)\nPhoto: Prothom Alo\n\n#Bangladesh #HumanRights #HRSS #Dhaka\n",
+  "status": "held",
+  "note": "HOLD: death toll that may still change, politically sensitive."
  }
 ]

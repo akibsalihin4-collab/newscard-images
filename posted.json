@@ -5625,5 +5625,33 @@
   "fb": false,
   "fb_skipped": true,
   "fb_reason": "10 scheduled Facebook cards already posted today; last Facebook post 23:03"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "08:10",
+  "headline": "Houthis threaten Riyadh tower; explosion heard in the city after the warning",
+  "layout": "D11",
+  "layout_reason": "D11, 0 uses so far; the twisted tower stands in front of the giant headline; run's required D-idea card",
+  "palette": "P3",
+  "palette_reason": "attack threat and explosion",
+  "sources": [
+   "AFP",
+   "Reuters",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://newswav.com/article/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower-A2612_3ZeeaX",
+   "https://www.bangkokpost.com/world/3380145/yemens-houthis-urge-evacuation-of-riyadh-commercial-tower-say-it-is-a-target",
+   "https://www.prothomalo.com/world/middle-east/l2hcluwpba"
+  ],
+  "photo_credit": "Hamza A. Durrani / Wikimedia Commons, CC BY-SA 4.0 (file photo, 2023, cropped)",
+  "image": "cards/2026-12-31/0810-1.jpg",
+  "status": "published",
+  "media_id": "18403035553162203",
+  "permalink": "https://www.instagram.com/p/DhmH6-jpOvT/",
+  "fb": true,
+  "image_bn": "cards/2026-12-31/0810-1-bn.jpg",
+  "fb_post_id": "1427873580419744_122106939249594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122106939249594138"
  }
 ]

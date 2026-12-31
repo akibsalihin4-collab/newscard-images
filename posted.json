@@ -5984,5 +5984,32 @@
   "fb_post_id": "1427873580419744_122107034307594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107034307594138",
   "note": "For next run: HSC supplementary results (minister expected at 14:27) and Bangladesh Bank's Jan-Mar monetary policy (due 14:00) were not reported yet at 14:10. Also ASK 2026 report: 228 killed in mob violence."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "15:09",
+  "headline": "231,829 students pass the HSC supplementary exams; overall pass rate rises to 72.67%",
+  "layout": "D2",
+  "layout_reason": "D2, 0 uses so far; one giant word PASSED with a student's raised hand cutting into it suits a results story",
+  "palette": "P1",
+  "palette_reason": "Education and official results; blue matches the uniforms",
+  "sources": [
+   "The Daily Star",
+   "Dhaka Post",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/bangladesh/education/news/231829-pass-hsc-supplementary-exams-23-get-gpa-5-4374396",
+   "https://www.dhakapost.com/education/509403",
+   "https://www.prothomalo.com/education/examination/qqhrf6u5q0"
+  ],
+  "photo_credit": "Prothom Alo (file photo, HSC 2025 results, Rangpur)",
+  "image": "cards/2026-12-31/1510-1.jpg",
+  "image_bn": "cards/2026-12-31/1510-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18087683060364433",
+  "permalink": "https://www.instagram.com/p/Dhm32kzjbpn/",
+  "note": "Facebook post follows at about 15:23 to keep the 60-minute gap."
  }
 ]

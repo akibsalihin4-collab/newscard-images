@@ -6355,5 +6355,33 @@
   "status": "held",
   "caption": "A Jamdani kurta has travelled from Dhaka to Delhi, according to an Indian news report.\n\nThePrint reports that Prime Minister Tarique Rahman has sent a traditional Dhakai Jamdani kurta to Indian Prime Minister Narendra Modi as a New Year gift. It cites people familiar with the matter, without naming them.\n\nThe report comes at a tense moment between the two countries over former prime minister Sheikh Hasina's presence in India. ThePrint says both sides still want to keep talking, and that an early visit to India by Tarique Rahman is being explored.\n\nWhat do you make of the gesture?\n\nSource: ThePrint, via The Business Standard and Prothom Alo\nPhoto: BSS (collage), via The Business Standard\n\n#Bangladesh #India #TariqueRahman #NarendraModi #Jamdani\n",
   "note": "HOLD: every outlet cites one ThePrint report with unnamed sources. Publish if the PMO, MEA or BSS confirms it, or the user approves."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "21:38",
+  "headline": "Dry season begins with no Ganges treaty",
+  "layout": "D19",
+  "layout_reason": "D19, 0 uses so far; giant outline question mark (in place of the comma) frames a lone boat on the river",
+  "palette": "P6",
+  "palette_reason": "Water and rivers",
+  "sources": [
+   "The Daily Star",
+   "Channel i",
+   "Times of India (via The Reader)"
+  ],
+  "links": [
+   "https://www.thedailystar.net/news/bangladesh/diplomacy/news/dhaka-pursues-talks-ganges-treaty-expires-4359246",
+   "https://www.channelionline.com/ganges-treaty-international-media/",
+   "https://thereader.ai/news/nation/india-and-bangladesh-move-into-the-lean-season-sans-ganga-water-treaty-6b3667ad9aad75affc07c956"
+  ],
+  "photo_credit": "Hasan Mahmud / Prothom Alo (file photo)",
+  "image": "cards/2026-12-31/2105-2.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10-a-day Facebook limit already reached",
+  "status": "published",
+  "media_id": "17930410719452576",
+  "permalink": "https://www.instagram.com/p/DhnkSH6j8Jz/",
+  "note": "Card 20 today. The 22:05 run makes reel 5, voice fenrir."
  }
 ]

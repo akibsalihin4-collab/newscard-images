@@ -6041,5 +6041,36 @@
   "media_id": "17910524208352379",
   "permalink": "https://www.instagram.com/p/Dhm6zBrHF0k/",
   "note": "The cut was decided on 23 December; today's news is the policy statement. Likes per post are down over 40% today: keep to big stories, 25 min apart. Ideas for next run: ASK/MSF 2026 violence reports, Turkey bus crash and Kashmir avalanche (tolls changing). The 16:05 reel is due, next voice: heart."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "16:09",
+  "headline": "Padma Bank to be closed: a first for Bangladesh Bank",
+  "layout": "D25",
+  "layout_reason": "D25, 0 uses so far; a keyhole framing the bank's own signboard suits a bank being shut",
+  "palette": "P3",
+  "palette_reason": "Bad news for depositors, major national banking decision",
+  "sources": [
+   "The Business Standard",
+   "The Daily Star",
+   "Prothom Alo",
+   "bdnews24"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/bangladesh-bank-decides-shut-down-padma-bank-governor-1648076",
+   "https://bangla.thedailystar.net/economy/bank/news-3995006",
+   "https://en.prothomalo.com/business/local/vganvafbrm",
+   "https://bdnews24.com/business/uz6dw3lhdi"
+  ],
+  "photo_credit": "via Star News (file)",
+  "image": "cards/2026-12-31/1605-1.jpg",
+  "image_bn": "cards/2026-12-31/1605-1-bn.jpg",
+  "fb": true,
+  "status": "published",
+  "media_id": "18185152471432676",
+  "permalink": "https://www.instagram.com/p/Dhm-stRjX87/",
+  "fb_post_id": "1427873580419744_122107059681594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107059681594138",
+  "note": "Facebook went out about 46 min after the previous Facebook card (real time 15:23, logged 15:09): check created_time on Facebook, not the log. Facebook cards today: 9."
  }
 ]

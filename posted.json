@@ -6306,5 +6306,54 @@
   "media_id": "18040500260879013",
   "permalink": "https://www.instagram.com/p/DhnajYGjt3I/",
   "note": "Government primary schools only. Skipped: tax return deadline to 31 January (already posted 29 Dec 16:11, L42); Kashmir avalanche (toll still rising); jail deaths in 2026 (outlets' figures differ)."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "21:12",
+  "headline": "Trains to the south back from Friday, but no stop at four stations",
+  "layout": "D27",
+  "layout_reason": "D27, 0 uses so far; raised route map suits a rail reopening (train photo below in place of the hand); run's D-idea card",
+  "palette": "P4",
+  "palette_reason": "Positive transport news; matches the green flag",
+  "sources": [
+   "Prothom Alo",
+   "Nagorik TV",
+   "Amar Sangbad"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/zm3u4knkjy",
+   "https://nagorik.com/300373/",
+   "https://www.amarsangbad.com/bangladesh/news/369722"
+  ],
+  "photo_credit": "Saddam Hossain / Prothom Alo (file photo)",
+  "image": "cards/2026-12-31/2105-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "10-a-day Facebook limit already reached",
+  "status": "published",
+  "media_id": "18002766513018471",
+  "permalink": "https://www.instagram.com/p/DhnhYkGjG7U/"
+ },
+ {
+  "date": "2026-12-31",
+  "time": "21:20",
+  "headline": "A Jamdani kurta for Modi: New Year gift from Tarique Rahman, ThePrint reports",
+  "layout": "D9",
+  "layout_reason": "D9, 0 uses so far; two sides split by a white line (portraits in place of logos)",
+  "palette": "P1",
+  "palette_reason": "Diplomacy",
+  "sources": [
+   "ThePrint (via The Business Standard)",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/9enqipreqh",
+   "https://www.tbsnews.net/foreign-policy/pm-tarique-sends-jamdani-kurta-narendra-modi-new-year-gift-amid-bilateral-tensions"
+  ],
+  "photo_credit": "BSS (collage), via The Business Standard",
+  "image": "cards/2026-12-31/2105-3-held.jpg",
+  "status": "held",
+  "caption": "A Jamdani kurta has travelled from Dhaka to Delhi, according to an Indian news report.\n\nThePrint reports that Prime Minister Tarique Rahman has sent a traditional Dhakai Jamdani kurta to Indian Prime Minister Narendra Modi as a New Year gift. It cites people familiar with the matter, without naming them.\n\nThe report comes at a tense moment between the two countries over former prime minister Sheikh Hasina's presence in India. ThePrint says both sides still want to keep talking, and that an early visit to India by Tarique Rahman is being explored.\n\nWhat do you make of the gesture?\n\nSource: ThePrint, via The Business Standard and Prothom Alo\nPhoto: BSS (collage), via The Business Standard\n\n#Bangladesh #India #TariqueRahman #NarendraModi #Jamdani\n",
+  "note": "HOLD: every outlet cites one ThePrint report with unnamed sources. Publish if the PMO, MEA or BSS confirms it, or the user approves."
  }
 ]

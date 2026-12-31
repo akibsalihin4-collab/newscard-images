@@ -5926,5 +5926,34 @@
   "fb_post_id": "122107021173594138",
   "fb_permalink": "https://www.facebook.com/reel/3482663975256230/",
   "note": "Reel 2 of 5 today; next voice: heart. Story idea left for next run: DMP 15-day special drive (bdnews24, Amar Desh); HSC supplementary results due 14:00."
+ },
+ {
+  "date": "2026-12-31",
+  "time": "14:11",
+  "headline": "Seven more tankers on fire near Hormuz, Iran says; 13 in two nights",
+  "layout": "D24",
+  "layout_reason": "D24, 0 uses so far; the key number stands over a real seascape with the ship below",
+  "palette": "P3",
+  "palette_reason": "Alarming conflict and shipping news",
+  "sources": [
+   "Anadolu",
+   "The Express Tribune (Reuters)",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.aa.com.tr/en/middle-east/7-oil-tankers-catch-fire-after-striking-naval-mines-in-strait-of-hormuz-iran-says/4176442",
+   "https://www.aa.com.tr/en/economy/oil-prices-surge-over-4-as-iran-reports-7-tanker-fires-trump-reportedly-weighs-fresh-strikes/4176491",
+   "https://tribune.com.pk/story/2648261/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz",
+   "https://www.dailyamardesh.com/world/middle-east/amd5nosnxe60b"
+  ],
+  "photo_credit": "via Amar Desh (file photo, not this incident)",
+  "image": "cards/2026-12-31/1410-1.jpg",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "One Facebook card per run; the BGB recruitment story is more useful to local readers, and oil/Houthi news was already on Facebook this morning",
+  "status": "published",
+  "media_id": "18034421186872407",
+  "permalink": "https://www.instagram.com/p/DhmxIcaDg3l/",
+  "note": "Iran's claim, attributed; Reuters could not independently verify it."
  }
 ]

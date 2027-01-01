@@ -7050,5 +7050,33 @@
   "fb_skipped": true,
   "fb_reason": "Follow-up; one Facebook card per run",
   "note": "For later runs: trade fair opening by the President was due at 3 PM (result not posted). Waiting for a second source: 15 lakh Covid vaccine doses expiring (Prothom Alo), business licences in 14 days from January (TBS), 20 symbols for UP chairman polls (Rising BD). Kashmir avalanche toll still differs between outlets (BBC 30+, others 65)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "15:09",
+  "headline": "No front number plate? Motorcyclists face Tk 1,000 fines in Dhaka as the deadline ends",
+  "layout": "D6",
+  "layout_reason": "D6, 1 use in 7 days; magnifier shows the plate riders must fit",
+  "palette": "P6",
+  "palette_reason": "Transport rule with exact measurements",
+  "sources": [
+   "Jamuna TV",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.jamuna.tv/national/670717",
+   "https://www.risingbd.com/national/news/678569"
+  ],
+  "photo_credit": "Palash Khan / The Daily Star (file photo)",
+  "fb_reason": "Touches daily life of every motorcyclist",
+  "image": "cards/2027-01-01/1505-1.jpg",
+  "status": "published",
+  "media_id": "17918879514571225",
+  "permalink": "https://www.instagram.com/p/DhpcpMNlE0H/",
+  "caption": "Do you ride a motorcycle? Check the front of it before you go out.\n\nThe deadline to fit a front number plate ended on 31 December. From today, 1 January, riders without one can face legal action, says the Bangladesh Road Transport Authority (BRTA).\n\nIn Dhaka, traffic police set up checkpoints on Friday morning. Riders without a front plate are being fined Tk 1,000, Jamuna TV reports.\n\nWhat the plate must be:\n• Motorcycles: 285 × 50 mm\n• Scooters: 200 × 100 mm\n• Made of stainless steel or aluminium\n• White, with black Bangla letters and numbers at least 20 mm high\n• No designs or decoration\n\nOwners have to get the plate made and fitted themselves. Some riders say they ran out of time. BRTA says it has not yet decided whether to extend the deadline again.\n\nSource: Jamuna TV, Rising BD\nPhoto: Palash Khan / The Daily Star (file photo)\n\n#Bangladesh #Dhaka #Motorcycle #BRTA #TrafficRules\n",
+  "fb": true,
+  "image_bn": "cards/2027-01-01/1505-1-bn.jpg",
+  "fb_post_id": "1427873580419744_122107416603594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107416603594138"
  }
 ]

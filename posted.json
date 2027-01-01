@@ -6835,5 +6835,36 @@
   "fb_skipped": true,
   "fb_reason": "less than 60 minutes after the air quality post; the Facebook slot goes to the land price story",
   "note": "ASK gave 61 jail deaths for January-June 2026; its annual report gives 444 for the full year, as reported by Prothom Alo, TBS and Radio Today."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:29",
+  "headline": "Old official land prices stay for registration, for now (up to 30 June 2027)",
+  "layout": "D24",
+  "layout_reason": "D24, 1 use in 7 days; the word LAND stands in a real field",
+  "palette": "P4",
+  "palette_reason": "land and farming, green field",
+  "sources": [
+   "Amar Desh",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.dailyamardesh.com/national/amd11q5yoskfu",
+   "https://www.dhakapost.com/national/509593"
+  ],
+  "photo_credit": "Anik Sarker / Wikimedia Commons (CC BY-SA 4.0, file)",
+  "image": "cards/2027-01-01/1105-2.jpg",
+  "image_bn": "cards/2027-01-01/1105-2-bn.jpg",
+  "status": "published",
+  "media_id": "18090317654336005",
+  "permalink": "https://www.instagram.com/p/DhpDaUjDly6/",
+  "caption": "Planning to buy, sell or register land? The official price list is not changing yet.\n\nNew market price lists for 2027 to 2029 were meant to start today, 1 January. They are not ready. So the Directorate of Registration says the 2025-26 list will stay in use until 30 June 2027.\n\n• New deadline for the committees to prepare the lists: 13 January\n• Who sets the prices: divisional committees for city corporations, district committees for municipalities and cantonments, upazila committees elsewhere\n• Why it matters: registration tax and fees are worked out from these official prices\n\nBefore you register, ask your local sub-registrar's office which price applies to your land. The list could be replaced once the new one is final.\n\nSource: Amar Desh, Dhaka Post\nPhoto: Anik Sarker / Wikimedia Commons, CC BY-SA 4.0 (file)\n\n#Bangladesh #Land #Property #Registration #News\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107368105594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107368105594138",
+  "fb_time": "11:29",
+  "fb_method": "feed+attached_media",
+  "fb_caption": "জমি কেনাবেচার কথা ভাবছেন? সরকারি মূল্যতালিকা আপাতত বদলাচ্ছে না।\n\n২০২৭-২৯ সালের নতুন বাজারমূল্য তালিকা আজ ১ জানুয়ারি থেকে চালু হওয়ার কথা ছিল। কিন্তু তালিকা এখনো তৈরি হয়নি। তাই নিবন্ধন অধিদপ্তর জানিয়েছে, ২০২৫-২৬ সালের তালিকাই চলবে ২০২৭ সালের ৩০ জুন পর্যন্ত।\n\nনতুন তালিকা তৈরির জন্য কমিটিগুলো সময় পেয়েছে ১৩ জানুয়ারি পর্যন্ত। জমি নিবন্ধনের কর ও ফি হিসাব হয় এই সরকারি মূল্য ধরেই, তাই খরচের হিসাবে এটি গুরুত্বপূর্ণ।\n\nদলিল করার আগে স্থানীয় সাবরেজিস্ট্রি অফিসে জেনে নিন আপনার জমির ক্ষেত্রে কোন মূল্য প্রযোজ্য। নতুন তালিকা চূড়ান্ত হলে পুরোনোটি বদলে যেতে পারে।\n\nআপনার এলাকায় সরকারি মূল্য আর আসল দামের ফারাক কেমন?\n\nসূত্র: আমার দেশ, ঢাকা পোস্ট\nছবি: অনিক সরকার / উইকিমিডিয়া কমন্স, CC BY-SA 4.0 (ফাইল)\n\n#বাংলাদেশ #জমি #নিবন্ধন\n",
+  "note": "Jugantor says the gazette gives no end date (old list stays until the new one is final) while the circular says 30 June. For later runs: Espanyol v Barcelona (La Liga) is on 2 January, match-day card due; kick-off time still to be confirmed. Waiting: Kashmir avalanche (toll changing)."
  }
 ]

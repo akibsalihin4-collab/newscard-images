@@ -7404,5 +7404,32 @@
   "status": "held",
   "caption": "Twenty-eight people have been arrested in Gopalganj in a joint forces operation, police said on Friday, 1 January.\n\n• Where: five upazilas of the district, raided at the same time\n• When: from Thursday afternoon to Friday morning\n• Who took part: police, the army, the Special Response Battalion, BGB, Ansar and the Dhaka police's Detective Branch\n\nPolice have named 10 of the 28. They include two uncles of ousted prime minister Sheikh Hasina, one a former mayor of Gopalganj municipality and the other a former chairman of Milk Vita, and a nephew.\n\nSuperintendent of Police Pratyush Kumar Majumder said the operation is continuing, to arrest those involved in violence and other accused people.\n\nSource: The Business Standard, Amar Desh\nPhoto: via Amar Desh\n\n#Bangladesh #Gopalganj #JointForces #LawAndOrder\n",
   "note": "HELD: arrest news identifying accused people; needs the user's approval. Names are not on the card or in the caption. Photo is only 1280px wide, so a little soft."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "21:10",
+  "headline": "Clashes in Tungipara as joint forces stop an Awami League march",
+  "layout": "D27",
+  "layout_reason": "D27, 1 use in 7 days (31 Dec), not used today; raised country map shows where it happened. No hand (unsuitable for a clash), real scene photo beside the map instead",
+  "palette": "P3",
+  "palette_reason": "Clash and security news",
+  "sources": [
+   "Ajker Patrika",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.ajkerpatrika.com/bangladesh/gopalganj/ajpl8zzh118qe",
+   "https://www.dailyamardesh.com/bangladesh/dhaka/amdcnde6eedqn"
+  ],
+  "photo_credit": "via Ajker Patrika",
+  "image": "cards/2027-01-01/2105-1.jpg",
+  "status": "published",
+  "media_id": "18003973041073887",
+  "permalink": "https://www.instagram.com/p/DhqF2z3oADp/",
+  "caption": "Tungipara was tense on Friday night, 1 January.\n\nClashes broke out in the Patgati bus stand area of Tungipara, Gopalganj, in the evening. Outlets report that joint forces stepped in when leaders and activists of the Awami League, whose activities are banned, brought out a march. The two sides then chased each other and clashed several times.\n\n• Local people say they heard gunshots\n• Loudspeakers were used to call more people to the area\n• No injuries had been confirmed when the reports were published\n\nThe clashes were still going on, off and on, at about 9 PM, Ajker Patrika reported. Tungipara's upazila nirbahi officer told the paper he had heard about the clash but had no details.\n\nThe situation is still developing, and details may change. If you have family there, please share only confirmed news.\n\nSource: Ajker Patrika, Amar Desh\nPhoto: via Ajker Patrika\nMap: Natural Earth, © OpenStreetMap contributors\n\n#Bangladesh #Gopalganj #Tungipara #JointForces #BangladeshNews\n",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook limit of 10 cards already reached today",
+  "note": "Card 22 today. Developing story: no confirmed injuries at posting time; new facts need a new card. Barcelona at Espanyol kicks off 3 Jan 02:00 BD time: match-day card due in the 2 Jan runs."
  }
 ]

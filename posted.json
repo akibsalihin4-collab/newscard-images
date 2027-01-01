@@ -7551,5 +7551,35 @@
   "fb_post_id": "1427873580419744_122107588503594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107588503594138",
   "note": "Night-run emergency, not counted in the daily range. Toll left off because outlets conflict (1, 2 or 6 dead). Next run: if the toll settles, it deserves a new card."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "03:20",
+  "headline": "At least six dead in Gopalganj clashes",
+  "layout": "L17",
+  "layout_reason": "L17, 1 use in 7 days (27 Dec), fits conflict and security; photo kept in natural colours and placed in the lower part so it is not upscaled",
+  "palette": "P3",
+  "palette_reason": "Deaths and violence",
+  "sources": [
+   "bdnews24.com",
+   "Prothom Alo",
+   "The Daily Star"
+  ],
+  "links": [
+   "https://bdnews24.com/bangladesh/ts8lfzuvtr",
+   "https://www.prothomalo.com/bangladesh/district/y63r22mgit",
+   "https://bangla.thedailystar.net/news/bangladesh/news-3995401"
+  ],
+  "photo_credit": "Prothom Alo",
+  "image": "cards/2027-01-02/0305-1.jpg",
+  "image_bn": "cards/2027-01-02/0305-1-bn.jpg",
+  "status": "published",
+  "media_id": "17968965558256811",
+  "permalink": "https://www.instagram.com/p/DhqvAl4gaJo/",
+  "caption": "At least six people have died after clashes in Gopalganj on Friday night, 1 January.\n\n• 26 people were brought to Gopalganj Medical College Hospital. Six were already dead and 20 were being treated, its assistant director, Dr Habibur Rahman, said after midnight\n• All six had bullet wounds, he said\n• The clashes began around 7 PM near Patgati bus stand in Tungipara, when joint forces stopped a march by the Awami League, whose activities are banned. They later spread to Gopalganj town\n• The police chief, IGP Ali Hossain Fakir, told Prothom Alo he had heard of gunfire between two groups, but had no information on casualties\n\nSection 144 is in force across the district until further notice. The toll may still change.\n\nSource: bdnews24.com, Prothom Alo, The Daily Star\nPhoto: Prothom Alo\n\n#Bangladesh #Gopalganj #Tungipara #Section144 #BangladeshNews\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107617099594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107617099594138",
+  "note": "Night-run emergency, not counted in the daily range. Toll settled at 6 dead, 20 in treatment (named hospital official; bdnews24, Prothom Alo, Daily Star and TBS agree), so held card 2205-2 is replaced by this one. Awami League hartal for 2-3 January is reported (Daily Times of Bangladesh, NewsBytes) but not verified: check at 08:05."
  }
 ]

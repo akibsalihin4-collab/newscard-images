@@ -6649,5 +6649,35 @@
   "fb_skipped": true,
   "fb_reason": "less than 60 minutes after the remittance post; one Facebook card per run",
   "note": "Skipped: SSC exam-room CCTV (second source not found); measles toll 1,507 (1,503 posted 29 Dec); tax deadline (posted 29 Dec)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "09:13",
+  "headline": "Bank lockers: new rules from 1 January, no cash or foreign currency inside",
+  "layout": "D26",
+  "layout_reason": "D26, 0 uses so far; close-up of a real object in a rounded card with a round badge (tiny person left out)",
+  "palette": "P7",
+  "palette_reason": "money and valuables; gold matches the brass lockers",
+  "sources": [
+   "UNB",
+   "bdnews24",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://unb.com.bd/category/Business/bangladesh-bank-issues-uniform-locker-policy-three-years-of-inactivity-to-make-lockers-untraceable/202340",
+   "https://bdnews24.com/business/l6uiazox17",
+   "https://en.prothomalo.com/bangladesh/iw0yhzc207"
+  ],
+  "photo_credit": "Fixedsun / Wikimedia Commons (CC0, file)",
+  "image": "cards/2027-01-01/0915-1.jpg",
+  "image_bn": "cards/2027-01-01/0915-1-bn.jpg",
+  "status": "published",
+  "media_id": "17922815532489193",
+  "permalink": "https://www.instagram.com/p/Dhoz4d2iZDH/",
+  "caption": "Do you keep jewellery or papers in a bank locker? The rules changed today.\n\nBangladesh Bank's uniform locker policy for all scheduled banks took effect on 1 January 2027.\n\n• Not allowed inside: cash, foreign currency, firearms, explosives, narcotics, liquids, perishable goods, harmful radioactive materials or anything illegal\n• You cannot sublet or transfer your locker\n• No visit and no rent for three years, with no reply to three bank notices: the locker can be treated as untraceable and opened in front of witnesses\n• If the customer dies, the nominee must get the contents within 30 working days, once documents are verified\n• Rent cannot be revised within three years of being fixed\n• If valuables are damaged, the bank must compensate you\n\nIs your nominee's information up to date?\n\nSource: UNB, bdnews24, Prothom Alo\nPhoto: Fixedsun / Wikimedia Commons (CC0, file photo)\n\n#Bangladesh #BangladeshBank #BankLocker #Banking #PersonalFinance\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107332165594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107332165594138",
+  "note": "Waiting: Kashmir avalanche (60-65 dead, toll still changing, HOLD rule)."
  }
 ]

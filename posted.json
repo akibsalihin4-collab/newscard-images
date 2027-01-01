@@ -6352,9 +6352,9 @@
   ],
   "photo_credit": "BSS (collage), via The Business Standard",
   "image": "cards/2026-12-31/2105-3-held.jpg",
-  "status": "held",
+  "status": "superseded",
   "caption": "A Jamdani kurta has travelled from Dhaka to Delhi, according to an Indian news report.\n\nThePrint reports that Prime Minister Tarique Rahman has sent a traditional Dhakai Jamdani kurta to Indian Prime Minister Narendra Modi as a New Year gift. It cites people familiar with the matter, without naming them.\n\nThe report comes at a tense moment between the two countries over former prime minister Sheikh Hasina's presence in India. ThePrint says both sides still want to keep talking, and that an early visit to India by Tarique Rahman is being explored.\n\nWhat do you make of the gesture?\n\nSource: ThePrint, via The Business Standard and Prothom Alo\nPhoto: BSS (collage), via The Business Standard\n\n#Bangladesh #India #TariqueRahman #NarendraModi #Jamdani\n",
-  "note": "HOLD: every outlet cites one ThePrint report with unnamed sources. Publish if the PMO, MEA or BSS confirms it, or the user approves."
+  "note": "HOLD: every outlet cites one ThePrint report with unnamed sources. Publish if the PMO, MEA or BSS confirms it, or the user approves. Superseded 1 Jan: press secretary confirmed the gifts; posted as a new card."
  },
  {
   "date": "2026-12-31",
@@ -6679,5 +6679,36 @@
   "fb_post_id": "1427873580419744_122107332165594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107332165594138",
   "note": "Waiting: Kashmir avalanche (60-65 dead, toll still changing, HOLD rule)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "09:28",
+  "headline": "PM Tarique Rahman sends New Year gifts to six SAARC leaders",
+  "layout": "D1",
+  "layout_reason": "D1, 1 use in 7 days, among the longest ago; one person and a short striking line",
+  "palette": "P1",
+  "palette_reason": "diplomacy",
+  "sources": [
+   "Dhaka Post",
+   "Channel i",
+   "Amar Desh",
+   "ThePrint via The Business Standard"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/509578",
+   "https://www.channelionline.com/77-foreign-diplomats-get-pm-gift/",
+   "https://www.dailyamardesh.com/national/amdyur4ay06nw",
+   "https://www.tbsnews.net/foreign-policy/pm-tarique-sends-jamdani-kurta-narendra-modi-new-year-gift-amid-bilateral-tensions"
+  ],
+  "photo_credit": "via Dhaka Post (file)",
+  "image": "cards/2027-01-01/0915-2.jpg",
+  "status": "published",
+  "media_id": "17998818150115768",
+  "permalink": "https://www.instagram.com/p/Dho1kWKpcg0/",
+  "caption": "A New Year gesture from Dhaka to the whole neighbourhood.\n\nPrime Minister Tarique Rahman has sent New Year greetings and gifts to the heads of government of six SAARC countries: India, Pakistan, Nepal, Bhutan, Sri Lanka and the Maldives. His press secretary, Saleh Shibli, confirmed it.\n\nGreetings and gifts also went to 49 ambassadors posted in Bangladesh and the heads of 28 international organisations.\n\nThe gesture comes at a tense time between Dhaka and Delhi over former prime minister Sheikh Hasina's presence in India. Earlier, ThePrint reported that the gift for Indian Prime Minister Narendra Modi was a traditional Dhakai Jamdani kurta.\n\nCould small gestures like this help South Asia work together more?\n\nSource: Dhaka Post, Channel i, Amar Desh; ThePrint via The Business Standard\nPhoto: via Dhaka Post (file)\n\n#Bangladesh #SAARC #TariqueRahman #SouthAsia #Diplomacy\n",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "less than 60 minutes after the locker post; one Facebook card per run",
+  "note": "New development on the held Jamdani card of 31 Dec: gifts now confirmed by the PM's press secretary."
  }
 ]

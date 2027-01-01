@@ -6927,5 +6927,74 @@
   "fb_skipped": true,
   "fb_reason": "follow-up; the Facebook slot went to the Patuakhali bridge story",
   "note": "For later runs: trade fair opens at 3 PM today (preview posted 30 Dec), Jamaat rally is on 2 January. Waiting: Kashmir avalanche (toll changing). Espanyol v Barcelona on 2 January, match-day card due."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "13:13",
+  "headline": "Vegetables down, chickpeas up: Dhaka market prices on 1 January",
+  "layout": "D17",
+  "layout_reason": "D17, 1 use in 7 days; made for prices and daily life",
+  "palette": "P1",
+  "palette_reason": "D17 flat blue studio; calm, useful price information",
+  "sources": [
+   "Somoy News",
+   "Dhaka Mail"
+  ],
+  "links": [
+   "https://somoynews.com.bd/news/finance-and-trade/e2f9944ee735",
+   "https://dhakamail.com/economy/353419"
+  ],
+  "photo_credit": "Dhaka Mail",
+  "image": "cards/2027-01-01/1305-1.jpg",
+  "image_bn": "cards/2027-01-01/1305-1-bn.jpg",
+  "status": "published",
+  "media_id": "18527404141096006",
+  "permalink": "https://www.instagram.com/p/DhpPWgXAP--/",
+  "caption": "Going to the market this weekend? Here is what Friday's prices look like in Dhaka.\n\nWinter vegetables are arriving in bigger supply, and some now cost Tk 10 to 40 a kg less than a week ago.\n\n• Beans: Tk 40-50 a kg\n• Brinjal and radish: Tk 50 a kg\n• New potatoes: Tk 30 a kg\n• Cauliflower: Tk 40-50 each\n\nPulses are mixed. Chickpeas rose from Tk 110 to Tk 125 a kg in a week, and dabli peas from Tk 60 to Tk 70. But local moong dal fell from Tk 170 to Tk 150.\n\nChicken and eggs are unchanged from last week.\n\nThese are prices found at Karwan Bazar and Jatrabari on 1 January. Your local market may differ.\n\nSource: Somoy News, Dhaka Mail\nPhoto: Dhaka Mail\n\n#Bangladesh #Dhaka #MarketPrice #Vegetables #Ramadan\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107390245594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107390245594138",
+  "note": "For later runs: Jamaat rally at Suhrawardy Udyan is on 2 January (preview not posted; no start time or DMP traffic notice found yet). Waiting: Kashmir avalanche (65 dead, toll changing); 15 lakh Covid vaccine doses expiring (only Prothom Alo so far); Tk 50,000 crore non-tax revenue plan (only Prothom Alo so far). Trade fair opens 3 PM today."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "13:30",
+  "type": "reel",
+  "headline": "Train tickets now open 7 days ahead, not 10: the new rule starts today",
+  "style": "R3 split screen: footage or photo on top, solid navy panel below with huge cyan numbers, drawn moving rail track, mask-wipe Anton lines, day squares struck out 10 to 7, week strip, shrinking bars, drawn ticket; music 108bpm E-major plucks with soft train-rhythm brushes, bass and pad; SFX paper, soft whoosh, click, tom, typing, chime, shutter, soft impact",
+  "voice": "michael",
+  "palette": "P6",
+  "palette_reason": "transport story",
+  "sources": [
+   "Dhaka Post",
+   "UNB",
+   "The Financial Express"
+  ],
+  "links": [
+   "https://www.dhakapost.com/national/509623",
+   "https://unb.com.bd/category/Bangladesh/train-tickets-to-be-bookable-7-days-in-advance-from-jan-1/202904",
+   "https://thefinancialexpress.com.bd/national/br-cuts-advance-ticket-sales-to-7-days"
+  ],
+  "photo_credit": "The Daily Star (file), cover: TBS (file)",
+  "footage": [
+   "https://assets.mixkit.co/videos/3025/3025-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1711/1711-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3024/3024-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4390/4390-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/2869/2869-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3022/3022-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/1594/1594-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "video": "cards/2027-01-01/1305-reel.mp4",
+  "cover": "cards/2027-01-01/1305-reel-cover.jpg",
+  "caption": "Planning a train trip? The booking rule changed today.\n\n• Advance tickets now open 7 days before you travel, not 10\n• The same rule applies online and at the station counter\n• Travelling on a Sunday? You can book from the Sunday before\n• Tickets for 8 January went on sale at 8 AM today\n\nA railway official says the shorter window gives ticket scalpers less time to buy and resell tickets.\n\nStanding tickets are changing too. They will carry a coach number, so passengers know which coach to board.\n\nWould 7 days be enough for you to plan a trip?\n\nSource: Dhaka Post, UNB, The Financial Express\nPhoto: The Daily Star, TBS (file)\nFootage: Mixkit (representative)\n\n#Bangladesh #BangladeshRailway #TrainTickets #Travel #Dhaka\n",
+  "fb": true,
+  "status": "published",
+  "media_id": "18123349106041623",
+  "permalink": "https://www.instagram.com/reel/DhpRLaABSUi/",
+  "fb_video_id": "1733040674891390",
+  "fb_post_id": "122107392867594138",
+  "fb_permalink": "https://www.facebook.com/reel/1733040674891390/",
+  "note": "Reel 2 of 5 today; next voice: fenrir. Announced as a card on 24 Dec; new development: in force today and 8 January tickets on sale. mixkit.co pages block curl; WebFetch can read the lists. A 403 on the 1080 file means the clip is under the Restricted License."
  }
 ]

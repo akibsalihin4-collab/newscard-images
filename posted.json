@@ -7135,5 +7135,45 @@
   "fb_post_id": "1427873580419744_122107431417594138",
   "fb_link": "https://www.facebook.com/1427873580419744_122107431417594138",
   "note": "Jago News page blocks bots; its feed summary confirms 689 and 267. Skipped: BPL 2027 window (outlets differ: November or December), 15 lakh Covid doses (one source), trade fair opening by the President (no report yet)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "16:23",
+  "type": "reel",
+  "headline": "Dhaka trade fair visitor guide: entry Tk 50, bus fares, opening hours",
+  "palette": "P2",
+  "palette_reason": "Lively public fair",
+  "voice": "fenrir",
+  "style": "R4 map-led: real-coordinate route map with BRTC lines drawing on and small buses moving, fares lighting up in time with the voice, pink iris-wipe transitions, ticket blocks with counters, framed venue photo hook; music 116bpm G-major upbeat plucks with soft kick and pad; SFX soft whoosh, impact, shutter, click, paper, tom, riser, chime",
+  "sources": [
+   "bdnews24.com",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://bdnews24.com/bangladesh/9w6cc0fkry",
+   "https://www.tbsnews.net/bangladesh/month-long-dhaka-international-trade-fair-begins-today-1648786"
+  ],
+  "photo_credit": "bdnews24.com",
+  "video": "cards/2027-01-01/1605-reel.mp4",
+  "cover": "cards/2027-01-01/1605-reel-cover.jpg",
+  "footage": [
+   "https://assets.mixkit.co/videos/1945/1945-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3750/3750-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4097/4097-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/2452/2452-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/99/99-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4147/4147-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4286/4286-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3748/3748-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "status": "published",
+  "media_id": "18117715880247531",
+  "permalink": "https://www.instagram.com/reel/DhplEsvAZuC/",
+  "caption": "Planning a trip to the Dhaka trade fair? Save this.\n\n• Where: Bangladesh-China Friendship Exhibition Centre, Purbachal\n• When: all of January, 10 AM to 9 PM. On weekends, until 10 PM\n• Entry: Tk 50 for adults, Tk 25 for children under 12. Online tickets too\n• BRTC buses: from 8 AM, with return trips until midnight\n• Fares: Kuril Tk 50, Mirpur-12 Tk 70, Manik Mia Avenue Tk 80, Signboard Tk 100, Narsingdi Tk 110, Chashara Tk 160\n• Inside: 378 pavilions, stalls and restaurants, plus two children's parks\n\nThis is the 31st Dhaka International Trade Fair.\n\nWho would you take along?\n\nSource: bdnews24.com, The Business Standard\nPhoto: bdnews24.com\nFootage: Mixkit (representative)\n\n#Bangladesh #Dhaka #TradeFair #DITF2027 #Purbachal\n",
+  "fb": true,
+  "fb_video_id": "1548259617192734",
+  "fb_post_id": "122107433835594138",
+  "fb_permalink": "https://www.facebook.com/reel/1548259617192734/",
+  "note": "Reel 3 of 5 today; next voice: heart. Announced as a card on 30 Dec; new: first day, plus fares by route. Opening ceremony by the President not yet confirmed by any report, so the reel says 'starts 1 January'."
  }
 ]

@@ -7353,5 +7353,56 @@
   "fb_post_id": "122107490931594138",
   "fb_permalink": "https://www.facebook.com/reel/1923873371981630/",
   "note": "Reel 4 of 5 today; next voice: michael. Same story as the 08:27 card, new focus: the step up to 600 MW. Actual start of the 600 MW supply would be a new development."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "20:10",
+  "headline": "Modi replies to PM Tarique Rahman: 'close neighbours', hopes for peace, progress and prosperity",
+  "layout": "D4",
+  "layout_reason": "D4, 1 published use in 7 days (30 Dec), not used today; one person cut-out, colour circle and a short quote; avoids a third comma/quote-mark card in a row",
+  "palette": "P1",
+  "palette_reason": "Diplomacy, calm and official; the previous card was P4",
+  "sources": [
+   "The New Indian Express",
+   "DD India",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://www.newindianexpress.com/india/2027/Jan/01/hours-after-bangladesh-pm-urges-reset-pm-modi-backs-peace-and-prosperity-of-both-nations",
+   "https://ddindia.co.in/2027/01/pm-modi-thanks-bangladesh-pm-tarique-rahman-for-new-year-greetings-calls-for-stronger-bilateral-ties/",
+   "https://www.dhakapost.com/international/509709"
+  ],
+  "photo_credit": "File photo via The Siasat Daily",
+  "image": "cards/2027-01-01/2005-1.jpg",
+  "status": "published",
+  "media_id": "18662391121061458",
+  "permalink": "https://www.instagram.com/p/Dhp-_Xcn-VR/",
+  "caption": "Dhaka asked for a fresh start. A few hours later, Delhi answered.\n\nIndian Prime Minister Narendra Modi has replied to Prime Minister Tarique Rahman's New Year message. On X on Friday, 1 January, he thanked him and sent greetings to the people of Bangladesh.\n\n\"As close neighbours bound by deep-rooted historical and cultural ties, I look forward to advancing our shared aspirations for peace, progress and prosperity of both our peoples,\" Modi wrote.\n\nEarlier in the day, Tarique Rahman had called for 2027 to be the year the two countries \"re-set into a new horizon\".\n\nThe warm words come at a tense time. Dhaka accuses Delhi of helping Sheikh Hasina's attempt to return through Benapole on 28 December. India says the wish to return was her own, and that Dhaka's extradition request is being examined through the legal process.\n\nWill 2027 really be a new start? Tell us what you think.\n\nSource: The New Indian Express, DD India, Dhaka Post\nFile photo: via The Siasat Daily\n\n#Bangladesh #India #TariqueRahman #NarendraModi #Diplomacy\n",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook limit of 10 cards already reached today",
+  "note": "Card 21 today. New development of the 18:09 card (Modi's answer)."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "20:15",
+  "headline": "28 arrested in Gopalganj joint forces raids, including two uncles and a nephew of Sheikh Hasina",
+  "layout": "D22",
+  "layout_reason": "D22, not published today (earlier D22 card is only held); the armoured vehicle breaks out of the photo strip",
+  "palette": "P3",
+  "palette_reason": "Crime and security news",
+  "sources": [
+   "The Business Standard",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.tbsnews.net/bangladesh/hasinas-2-uncles-nephew-among-28-arrested-gopalganj-1648926",
+   "https://www.dailyamardesh.com/bangladesh/dhaka/amd3kuo72x8x6"
+  ],
+  "photo_credit": "via Amar Desh",
+  "image": "cards/2027-01-01/2005-2.jpg",
+  "status": "held",
+  "caption": "Twenty-eight people have been arrested in Gopalganj in a joint forces operation, police said on Friday, 1 January.\n\n• Where: five upazilas of the district, raided at the same time\n• When: from Thursday afternoon to Friday morning\n• Who took part: police, the army, the Special Response Battalion, BGB, Ansar and the Dhaka police's Detective Branch\n\nPolice have named 10 of the 28. They include two uncles of ousted prime minister Sheikh Hasina, one a former mayor of Gopalganj municipality and the other a former chairman of Milk Vita, and a nephew.\n\nSuperintendent of Police Pratyush Kumar Majumder said the operation is continuing, to arrest those involved in violence and other accused people.\n\nSource: The Business Standard, Amar Desh\nPhoto: via Amar Desh\n\n#Bangladesh #Gopalganj #JointForces #LawAndOrder\n",
+  "note": "HELD: arrest news identifying accused people; needs the user's approval. Names are not on the card or in the caption. Photo is only 1280px wide, so a little soft."
  }
 ]

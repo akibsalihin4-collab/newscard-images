@@ -6737,5 +6737,36 @@
   "fb_skipped": true,
   "fb_reason": "the 10:05 reel tells the same story on Facebook; the Facebook card slot goes to Dhaka's air",
   "note": "Dhaka Post gives the qualifier as October; ICC and The Daily Star say 5-13 February 2028."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "10:28",
+  "headline": "The first breath of the new year: Dhaka's AQI at 217, 'very unhealthy'",
+  "layout": "D18",
+  "layout_reason": "D18, 0 uses so far; silhouette filled with a real scene, adapted to lungs for an air story",
+  "palette": "P3",
+  "palette_reason": "health danger",
+  "sources": [
+   "Prothom Alo",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.prothomalo.com/bangladesh/environment/u9lqr9anat",
+   "https://www.risingbd.com/environment/news/678537"
+  ],
+  "photo_credit": "Prothom Alo (file, November 2024)",
+  "image": "cards/2027-01-01/1005-2.jpg",
+  "image_bn": "cards/2027-01-01/1005-2-bn.jpg",
+  "status": "published",
+  "media_id": "18151372777598577",
+  "permalink": "https://www.instagram.com/p/Dho8ZlziRCN/",
+  "caption": "What did Dhaka breathe on the first morning of 2027?\n\nAt about 8 AM on Friday, 1 January, the city's air quality index (AQI) stood at 217, according to IQAir. Anything from 201 to 300 counts as \"very unhealthy\". By 9:30 AM it had barely moved: 215.\n\n• Fine dust (PM2.5): 141.7 micrograms per cubic metre, about 28 times the WHO's yearly guideline\n• Worst reading among the monitoring stations: 242, at the BIDS station\n• Lowest on the list: 178, in Baridhara, which is still \"unhealthy\"\n\nWhat helps today: skip outdoor exercise, keep windows closed and wear a good mask outside. Children, older people and anyone with breathing problems should take extra care.\n\nHow is the air where you are?\n\nSource: Prothom Alo, Rising BD (IQAir data)\nPhoto: Prothom Alo (file)\n\n#Bangladesh #Dhaka #AirPollution #AirQuality #Health\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107350549594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107350549594138",
+  "fb_time": "10:28",
+  "fb_method": "feed+attached_media",
+  "fb_caption": "নতুন বছরের প্রথম সকালে কেমন বাতাসে নিশ্বাস নিল ঢাকা?\n\nআজ শুক্রবার, ১ জানুয়ারি সকাল ৮টার দিকে ঢাকার বায়ুমান সূচক (একিউআই) ছিল ২১৭। আইকিউএয়ারের হিসাবে এটি ‘খুব অস্বাস্থ্যকর’। সকাল সাড়ে ৯টায়ও তেমন বদলায়নি, ছিল ২১৫।\n\nবাতাসে অতি সূক্ষ্ম কণা পিএম২.৫ ছিল বিশ্ব স্বাস্থ্য সংস্থার বার্ষিক নির্দেশিকা মানের প্রায় ২৮ গুণ। ঢাকার কেন্দ্রগুলোর মধ্যে সবচেয়ে বেশি ছিল বিআইডিএস স্টেশনে, ২৪২।\n\nআজ যা করতে পারেন: বাইরে ব্যায়াম এড়িয়ে চলুন, ঘরের জানালা বন্ধ রাখুন, বের হলে ভালো মানের মাস্ক পরুন। শিশু, বয়স্ক ও শ্বাসকষ্টের রোগীদের দিকে একটু বাড়তি খেয়াল রাখুন।\n\nআপনার এলাকার বাতাস আজ কেমন?\n\nসূত্র: প্রথম আলো, রাইজিংবিডি (আইকিউএয়ারের তথ্য)\nছবি: প্রথম আলো (ফাইল)\n\n#বাংলাদেশ #ঢাকা #বায়ুদূষণ\n",
+  "note": "Waiting: Kashmir avalanche (about 65 dead, toll still changing, HOLD rule)."
  }
 ]

@@ -7522,6 +7522,34 @@
   "image_bn": "cards/2027-01-01/2205-2-bn.jpg",
   "caption": "Tungipara in Gopalganj saw a deadly night on Friday, 1 January.\n\nOne person was killed in clashes between joint forces and supporters of the Awami League, whose activities are banned, according to Dhaka Post and Amar Desh.\n\n• A Gopalganj Medical College Hospital official told Dhaka Post that seven people arrived with gunshot wounds, and one of them was dead\n• Amar Desh reports at least 20 injured, so the number is not settled\n• The clashes began in the evening during a joint forces operation to recover illegal weapons\n• Roads were blocked in places, and the situation was still tense when the reports were published\n\nLaw enforcement agencies had not given a formal statement, Amar Desh said. Details may change.\n\nSource: Dhaka Post, Amar Desh\nPhoto: collected, via Amar Desh\n\n#Bangladesh #Gopalganj #Tungipara #BangladeshNews\n",
   "status": "held",
-  "note": "HELD: casualty numbers still changing (6 vs 20 injured). Re-check the toll before posting; new development of the 21:10 card. Re-checked 23:15 on 1 January: 1 dead in all outlets (Prothom Alo, Channel i, Dhaka Post), but injured still 5-6 vs 20, so still held."
+  "note": "HELD: casualty numbers still changing (6 vs 20 injured). Re-check the toll before posting; new development of the 21:10 card. Re-checked 23:15 on 1 January: 1 dead in all outlets (Prothom Alo, Channel i, Dhaka Post), but injured still 5-6 vs 20, so still held. Re-checked 01:15 on 2 January: card is out of date, do not post as is. Toll now conflicts: 6 dead, about 20 injured (Dhaka Post quoting the Gopalganj Medical College Hospital deputy director; Daily Star Bangla and Kaler Kantho headlines), 2 (Kalbela headline), 1 (BBC Bangla, TBS). Rebuild with the settled toll."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "01:10",
+  "headline": "Section 144 across all of Gopalganj until further notice after deadly clashes",
+  "layout": "D1",
+  "layout_reason": "D1, 2 uses in 7 days; stacked two-tone headline suits a short, striking order. Playful arrow and ticks left out",
+  "palette": "P3",
+  "palette_reason": "Security crisis",
+  "sources": [
+   "BBC Bangla",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://www.bbc.com/bengali/articles/crwyy67lde4do",
+   "https://www.tbsnews.net/bangladesh/law-order/section-144-imposed-across-gopalganj-after-clashes-leave-one-dead-1649091"
+  ],
+  "photo_credit": "File photo, via Dhaka Post",
+  "image": "cards/2027-01-02/0105-1.jpg",
+  "image_bn": "cards/2027-01-02/0105-1-bn.jpg",
+  "status": "published",
+  "media_id": "18368109232217725",
+  "permalink": "https://www.instagram.com/p/DhqhXllGbp3/",
+  "caption": "All of Gopalganj is under Section 144 from Friday night, 1 January.\n\nThe Deputy Commissioner and District Magistrate announced the order on Facebook at about 11 PM, saying law and order in the district had deteriorated. It stays in force until further notice. He also confirmed it to BBC Bangla.\n\n• Why now: joint forces and supporters of the Awami League, whose activities are banned, clashed in Tungipara on Friday evening\n• The clashes were deadly, but the toll is not settled. Outlets give different numbers, so we are not putting one on this card\n• Section 144 lets a magistrate restrict gatherings and movement to keep order\n\nIf you live there or have family there, follow the local administration's instructions and share only confirmed news.\n\nSource: BBC Bangla, The Business Standard\nPhoto: file photo, via Dhaka Post\n\n#Bangladesh #Gopalganj #Section144 #Tungipara #BangladeshNews\n",
+  "fb": true,
+  "fb_post_id": "1427873580419744_122107588503594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107588503594138",
+  "note": "Night-run emergency, not counted in the daily range. Toll left off because outlets conflict (1, 2 or 6 dead). Next run: if the toll settles, it deserves a new card."
  }
 ]

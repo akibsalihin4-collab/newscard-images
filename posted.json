@@ -6808,5 +6808,32 @@
   "fb_post_id": "122107355889594138",
   "fb_permalink": "https://www.facebook.com/reel/1232131659349283/",
   "note": "Reel 1 of 5 today; next voice: michael."
+ },
+ {
+  "date": "2027-01-01",
+  "time": "11:11",
+  "headline": "444 inmates died in Bangladesh's jails in 2026, more than the previous four years combined (ASK)",
+  "layout": "D25",
+  "layout_reason": "D25, 1 use in 7 days; a keyhole view of the jail gate fits a prison story",
+  "palette": "P3",
+  "palette_reason": "deaths, bad news",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard"
+  ],
+  "links": [
+   "https://en.prothomalo.com/bangladesh/op71nwgfnm",
+   "https://www.tbsnews.net/bangla/bangladesh/news-details-585321"
+  ],
+  "photo_credit": "Prothom Alo (file)",
+  "image": "cards/2027-01-01/1105-1.jpg",
+  "status": "published",
+  "media_id": "18114056458952411",
+  "permalink": "https://www.instagram.com/p/DhpBVCYGp0N/",
+  "caption": "444 people died inside Bangladesh's jails in 2026. That is more than in the previous four years put together.\n\nThe figure comes from the yearly report of the rights group Ain o Salish Kendra (ASK), published on Thursday, 31 December.\n\n• 2026: 444 deaths\n• 2022 to 2025 combined: 343, by ASK's earlier reports\n• People in jail on 30 December: 122,652\n• Official capacity: 45,186\n\nASK says a death in jail does not by itself mean torture. It points to overcrowding, poor medical care and unhygienic conditions, and wants every death properly investigated. It is also worried about how long people are held while still waiting for trial.\n\nSource: Prothom Alo, The Business Standard (ASK report)\nPhoto: Prothom Alo (file), Dhaka Central Jail, Keraniganj\n\n#Bangladesh #HumanRights #Prison #Justice #News\n",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "less than 60 minutes after the air quality post; the Facebook slot goes to the land price story",
+  "note": "ASK gave 61 jail deaths for January-June 2026; its annual report gives 444 for the full year, as reported by Prothom Alo, TBS and Radio Today."
  }
 ]

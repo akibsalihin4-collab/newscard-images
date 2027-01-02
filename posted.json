@@ -8327,5 +8327,33 @@
   "fb_skipped": true,
   "fb_reason": "Facebook is at its 10-card limit today; emergencies only",
   "note": "Card 21 today. Likes still low: big stories only, 25+ min apart (next Instagram post not before 18:42). 19:05 run makes the next reel. Possible follow-ups: Petrobangla/government reaction on gas supply; PM in Patuakhali says family cards also for those who did not vote BNP (Amar Desh, Jago News); NBR warning on two fake tax-refund websites (only Jago News seen, page blocks reading)."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "19:11",
+  "headline": "12 killed in Riyadh by debris from downed Iranian missiles",
+  "layout": "L14",
+  "layout_reason": "L14, 2 uses in 7 days (last 162 posts ago): kicker, serif headline and wide photo suit a sober death story",
+  "palette": "P3",
+  "palette_reason": "Deaths in an attack",
+  "sources": [
+   "Saudi Gazette",
+   "AFP",
+   "Dhaka Post"
+  ],
+  "links": [
+   "https://saudigazette.com.sa/article/667401/saudi-arabia/12-killed-13-injured-by-debris-from-intercepted-iranian-missiles-in-riyadh",
+   "https://en.prothomalo.com/international/middle-east/9d83jxa8zb",
+   "https://www.dhakapost.com/international/509945"
+  ],
+  "photo_credit": "Saudi Gazette (file photo of Riyadh)",
+  "image": "cards/2027-01-02/1905-1.jpg",
+  "status": "published",
+  "media_id": "17947269549403297",
+  "permalink": "https://www.instagram.com/p/DhsdIZMGgcb/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Facebook is past its 10-card limit today; the 19:05 Gulf flights reel carries the useful part there",
+  "note": "Card 22 today. Victims' nationalities not in the reports read; if Bangladeshis are confirmed among them, that is a new story."
  }
 ]

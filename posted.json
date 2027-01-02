@@ -8355,5 +8355,47 @@
   "fb_skipped": true,
   "fb_reason": "Facebook is past its 10-card limit today; the 19:05 Gulf flights reel carries the useful part there",
   "note": "Card 22 today. Victims' nationalities not in the reports read; if Bangladeshis are confirmed among them, that is a new story."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "19:37",
+  "type": "reel",
+  "headline": "Dhaka to Dammam flight turned back, Kuwait flight cancelled: what Gulf passengers should do",
+  "style": "R4 map-led (airport departures board version): split-flap letter tiles on black, footage window on top, real-coordinate map with the flight path drawing out and turning back, louver-blind transitions, framed aircraft photo hook, giant hotline number; music 98bpm F-sharp minor light plucks with pad, soft kick and clock ticks; SFX typing, soft whoosh, shutter, soft impact, tom, click, chime",
+  "voice": "heart",
+  "palette": "P7",
+  "palette_reason": "Departure-board gold on black; alert that is not tragic",
+  "footage": [
+   "https://assets.mixkit.co/videos/4204/4204-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4003/4003-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/40102/40102-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4008/4008-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3361/3361-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4203/4203-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/3099/3099-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Dhaka Post",
+   "Daily Waadaa",
+   "Gulf News"
+  ],
+  "links": [
+   "https://www.dhakapost.com/aviation/509946",
+   "https://www.dailywaadaa.com/bangladesh/2027/01/02/biman-flight-to-dammam-returns-to-dhaka-kuwait-flight-cancelled",
+   "https://gulfnews.com/business/aviation/emirates-suspends-dubai-check-in-cancels-23-flights-as-iran-war-escalates-full-list-1.500803107"
+  ],
+  "photo_credit": "Biman aircraft via Daily Waadaa (file photo)",
+  "video": "cards/2027-01-02/1905-reel.mp4",
+  "cover": "cards/2027-01-02/1905-reel-cover.jpg",
+  "caption": "A Biman flight left Dhaka for Dammam today and never got there.\n\n• Near the airspace of the UAE, it turned around and headed back to Dhaka\n• Biman's Dhaka to Kuwait flight on Saturday, 2 January, is cancelled\n• Biman gives the security situation in the Middle East as the reason, and says passenger safety comes first\n• Emirates has reopened check-in in Dubai, but dozens of its flights are cancelled\n\nWhat to do: Biman will review the situation on Sunday. Before you leave for the airport, call 13636 or +880 9610 913636 for new dates, rebooking or refunds.\n\nKnow someone flying to the Gulf? Send them this.\n\nAs of Saturday evening, Bangladesh time. Check again before you travel.\n\nSource: Dhaka Post, Daily Waadaa, Gulf News\nPhoto: Biman aircraft via Daily Waadaa (file photo)\nFootage: Mixkit (representative). Map: Natural Earth, route illustrative\n\n#Bangladesh #Biman #Dammam #Kuwait #Probashi\n",
+  "fb": true,
+  "fb_time": "19:37",
+  "status": "published",
+  "media_id": "18148543690715866",
+  "permalink": "https://www.instagram.com/reel/Dhsds-KpHK3/",
+  "fb_video_id": "1971669444243456",
+  "fb_post_id": "122107847127594138",
+  "fb_permalink": "https://www.facebook.com/reel/1971669444243456/",
+  "note": "Reel 4 of 5 today; next voice: michael. Mixkit topic pages now answer curl with a bot check; WebFetch still lists clips and licences, and free clips download from assets.mixkit.co. 1905-2 card (BCB contracts) is due at 20:02. Biman decides on Sunday: possible follow-up."
  }
 ]

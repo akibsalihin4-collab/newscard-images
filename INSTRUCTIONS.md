@@ -178,6 +178,26 @@ real news photos (same photo rules as cards) and our own text/graphics. No copyr
   marker highlights; R6 data/infographic (bars or counters animating, P6/P7 colours); R7 quote reel (speaker cut-out,
   quote typed word by word, L40/L52 style); R8 timeline (times/dates sliding along a line); R9 calm/kindness (soft
   warm colours, gentle fades, P4); R10 sports (fast cuts, score/stat hits, crest badges).
+  R11 STORY JOURNEY (saved by the user, 2 Jan 2027, from a reference reel they sent): one person's or thing's journey told as
+  a mini documentary. Working code in assets/reel/story/ (reference.jpg shows the look). USE IT FOR: profiles, rise/comeback
+  stories, achievements, "from X to Y" stories - never for crime, deaths or breaking news. At most one R11 reel in any 6
+  reels; the normal "every reel different" rule still applies.
+  Look: Familjen Grotesk 700 (fg.woff2), white words with a soft glow, ONE key word or number per scene in yellow #FFD21F;
+  each word comes in blurred and sharpens exactly when the voice says it; numbers count up; dates in a tilted yellow ribbon;
+  yellow-green hand-drawn underline; yellow focus brackets on the face; scenes alternate between black-and-white footage and
+  a dark wood table where photo prints, a drawn newspaper (our own name on it) or a drawn object slide in; footage turns
+  from black-and-white to colour at the turning point; scenes change with a fast blur push. Real cut-out photo of the person in front.
+  Structure (30-40 s, 9-11 scenes of 1.5-5 s): hook with a number -> how long/how far -> big win -> "Meet <name>" -> roots
+  -> obstacle/dream -> turning point -> payoff -> "from X to Y" line -> follow card with sources and credits.
+  How: copy the folder to a work dir; write the lines in voice.py (rotation voice); get word times with faster-whisper
+  (pass a 16 kHz numpy array with word_timestamps=True; passing a file path fails); cut vertical footage frames to
+  fr/<name>/%03d.jpg at 30 fps; cut-outs with cutout.py; copy scenes-example.js to scenes.js and change text, times, photos
+  and frame counts; set the cut times and a different tempo/key in mix.py; check with "node render.js test 0,1,2"; render
+  with "node render.js go <from> <to>" in 4 parallel parts; join with ffmpeg (crf 17, maxrate 9M).
+  Rules: real photos only, never AI images of real people; label "Representative footage" and "file photo" whenever the picture
+  is not from that exact moment; drawn objects marked "ILLUSTRATION"; two outlets for every fact; never copy the
+  reference page's logo, wording or footage. Footage must still be at least 50% of the length.
+  The Hamza Choudhury demo made with it was NOT approved for posting (user, 2 Jan 2027): never post that reel.
   ANIMATIONS (vary): slide/pop lines, typewriter, word-by-word kinetic text, mask wipe reveals, zoom punch-in, parallax
   photo layers, glitch/RGB split (only for tech/crime), counter roll-up, map pin drop, line draw, page-flip, blur-to-
   sharp, shake on impact (sparingly).

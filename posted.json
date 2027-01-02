@@ -7743,5 +7743,45 @@
   "fb_link": "https://www.facebook.com/1427873580419744_122107705551594138",
   "caption": "Flying out of Dubai today, or connecting there? Read this before you leave home.\n\nEmirates has temporarily suspended check-in for flights departing Dubai. It is telling those passengers not to go to the airport until further notice. The airline has not said when check-in will start again.\n\nWhat else we know on Saturday, 2 January:\n• UAE airspace was partly closed for a time early in the morning\n• Some flights at Dubai's two airports (DXB and DWC) are delayed or cancelled\n• Airspace over Iran, Iraq and Israel is closed\n\nThis follows new US and Israeli strikes on Iran and Iranian missile fire towards Gulf states.\n\nWhat to do: check your flight status with your airline, not on social media. If your family is in the UAE, ask them to follow official alerts.\n\nThings can change quickly, so check again before you travel.\n\nSource: Gulf News, The National\nPhoto: Faisal Akram / Wikimedia Commons, CC BY-SA 2.0 (file)\n\n#Bangladesh #Dubai #Emirates #FlightUpdate #UAE #Probashi\n",
   "note": "Status as of 10:15 BD. Check-in resuming, or Dhaka-Gulf flights being cancelled, would be a new development."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "10:24",
+  "type": "reel",
+  "headline": "Dhaka's stoves are going cold again: about a third less gas than needed",
+  "style": "R5 newspaper/paper: newsprint pages with masthead, taped footage prints, red marker highlights drawing across Anton lines, page-slide transitions, bar comparison, paper bill with stamp; music 84bpm G-minor soft plucks with warm pad, low bass and light brush; SFX paper, soft impact, click, typing, tom, soft whoosh, chime",
+  "voice": "fenrir",
+  "palette": "P3",
+  "palette_reason": "A daily-life crisis",
+  "footage": [
+   "https://assets.mixkit.co/videos/43059/43059-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/40746/40746-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/43033/43033-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/42039/42039-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4380/4380-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/4319/4319-1080.mp4 (Mixkit Stock Video Free License)",
+   "https://assets.mixkit.co/videos/43026/43026-1080.mp4 (Mixkit Stock Video Free License)"
+  ],
+  "sources": [
+   "Risingbd",
+   "Amar Desh",
+   "Prothom Alo"
+  ],
+  "links": [
+   "https://www.risingbd.com/national/news/678635",
+   "https://www.dailyamardesh.com/amar-desh-special/special-report/amdlc99enkzrk",
+   "https://en.prothomalo.com/bangladesh/ttpcl4u34t"
+  ],
+  "video": "cards/2027-01-02/1005-reel.mp4",
+  "cover": "cards/2027-01-02/1005-reel-cover.jpg",
+  "caption": "Dhaka's stoves are going cold again. So when do families cook? Late at night.\n\n• In many areas, gas pressure is too low to light a burner for most of the day\n• Bangladesh needs about 4,000 million cubic feet of gas a day. On 31 December it got about 2,614, according to Petrobangla figures\n• The monthly bill for a double burner stays at Tk 1,080, gas or no gas\n• Many families now also pay for electric stoves or LPG. A 12 kg cylinder was set at Tk 2,135 on 3 December\n\nHow is the gas in your area today? Tell us your area and the hours you get gas.\n\nSource: Risingbd, Amar Desh, Prothom Alo\nFootage: Mixkit (representative)\n\n#Bangladesh #Dhaka #GasCrisis #DhakaLife #BangladeshNews\n",
+  "fb": true,
+  "status": "published",
+  "media_id": "18235987234336459",
+  "permalink": "https://www.instagram.com/reel/DhrgVdBxh3L/",
+  "fb_video_id": "1506353665019484",
+  "fb_post_id": "122107708545594138",
+  "fb_permalink": "https://www.facebook.com/reel/1506353665019484/",
+  "note": "Reel 1 of 5 today; next voice: heart. No real news photo used (available ones were small or watermarked), so footage only. Tip: running tts_natural.py changes a tracked .pyc; run git checkout on it before pushing."
  }
 ]

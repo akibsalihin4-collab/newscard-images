@@ -8168,10 +8168,12 @@
   "permalink": "https://www.instagram.com/p/DhsHAWMCXW5/",
   "fb": true,
   "fb_reason": "Biggest national story; earlier Facebook posts still say six dead",
-  "fb_status": "PENDING: next run should post the Bangla card (caption_bn) to Facebook at 16:57 or later if the toll is unchanged",
   "note": "Card 15 today. Toll is the IGP's figure, carried by several outlets. Injured counts differ (IGP 25; Prothom Alo 38 in hospital). Jamaat rally outcome still to cover.",
   "caption": "Nine people were killed in Friday night's clashes in Gopalganj, the police chief says. The earlier count was six.\n\nPolice chief Ali Hossain Fakir gave the new figure on Saturday, 2 January, at Police Headquarters in Dhaka. He said 25 others were injured in Gopalganj Sadar and Tungipara.\n\n• The clashes were between joint forces and supporters of the banned Awami League\n• Who fired the fatal shots is not established. The police chief says that cannot be known without autopsies\n• He says joint forces were surrounded and attacked, and fired only blank shots where needed\n• Section 144 is still in force across the district. Shops are shut and buses are off the roads\n\nIf you have family there, ask them to stay indoors and follow official notices.\n\nSource: The Business Standard, The Daily Star, Amar Desh\nPhoto: Prothom Alo\n\n#Bangladesh #Gopalganj #Tungipara #BangladeshNews\n",
-  "caption_bn": "গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহতের সংখ্যা বেড়ে নয়জনে দাঁড়িয়েছে। এর আগে ছয়জনের মৃত্যুর খবর জানা গিয়েছিল।\n\nশনিবার, ২ জানুয়ারি ঢাকায় পুলিশ সদর দপ্তরে এ তথ্য জানান আইজিপি আলী হোসেন ফকির। তিনি বলেন, গোপালগঞ্জ সদর ও টুঙ্গিপাড়ায় আহত হয়েছেন আরও ২৫ জন।\n\n• যৌথ বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের এই সংঘর্ষ হয়\n• কার গুলিতে মৃত্যু হয়েছে, ময়নাতদন্ত ছাড়া তা নিশ্চিত করে বলা যাবে না, বলেছেন আইজিপি\n• পুরো জেলায় ১৪৪ ধারা চলছে। দোকানপাট ও বাস চলাচল বন্ধ\n\nসেখানে স্বজন থাকলে তাঁদের ঘরে থাকতে এবং প্রশাসনের নির্দেশনা মেনে চলতে বলুন।\n\nসূত্র: টিবিএস, দ্য ডেইলি স্টার, আমার দেশ\nছবি: প্রথম আলো\n\n#বাংলাদেশ #গোপালগঞ্জ\n"
+  "caption_bn": "গোপালগঞ্জে শুক্রবার রাতের সংঘর্ষে নিহতের সংখ্যা বেড়ে নয়জনে দাঁড়িয়েছে। এর আগে ছয়জনের মৃত্যুর খবর জানা গিয়েছিল।\n\nশনিবার, ২ জানুয়ারি ঢাকায় পুলিশ সদর দপ্তরে এ তথ্য জানান আইজিপি আলী হোসেন ফকির। তিনি বলেন, গোপালগঞ্জ সদর ও টুঙ্গিপাড়ায় আহত হয়েছেন আরও ২৫ জন।\n\n• যৌথ বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের এই সংঘর্ষ হয়\n• কার গুলিতে মৃত্যু হয়েছে, ময়নাতদন্ত ছাড়া তা নিশ্চিত করে বলা যাবে না, বলেছেন আইজিপি\n• পুরো জেলায় ১৪৪ ধারা চলছে। দোকানপাট ও বাস চলাচল বন্ধ\n\nসেখানে স্বজন থাকলে তাঁদের ঘরে থাকতে এবং প্রশাসনের নির্দেশনা মেনে চলতে বলুন।\n\nসূত্র: টিবিএস, দ্য ডেইলি স্টার, আমার দেশ\nছবি: প্রথম আলো\n\n#বাংলাদেশ #গোপালগঞ্জ\n",
+  "fb_time": "16:57",
+  "fb_post_id": "1427873580419744_122107796691594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107796691594138"
  },
  {
   "date": "2027-01-02",
@@ -8215,5 +8217,32 @@
   "fb_post_id": "122107789191594138",
   "fb_permalink": "https://www.facebook.com/reel/1519815266801580/",
   "note": "Reel 3 of 5 today; next voice: heart. Class start on Sunday 3 January left out (only a Jago News headline found). New books in general were carded on 24 Dec; this reel is about the four new titles and how they are assessed."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "16:50",
+  "headline": "Union parishad polls suspended across Gopalganj, no new date",
+  "layout": "D2",
+  "layout_reason": "D2, 2 uses in 7 days (last 35 posts ago); the O in VOTE becomes a pause button, which says the news at a glance; every 1-use layout (D9, D21, L23) did not fit. D-idea card of this run",
+  "palette": "P1",
+  "palette_reason": "Official decision",
+  "sources": [
+   "Rising BD",
+   "Amar Desh"
+  ],
+  "links": [
+   "https://www.risingbd.com/national/news/678699",
+   "https://www.dailyamardesh.com/bangladesh/amd05jcd6db7u"
+  ],
+  "photo_credit": "Prothom Alo (file photo)",
+  "image": "cards/2027-01-02/1605-1.jpg",
+  "status": "published",
+  "media_id": "18126034883061659",
+  "permalink": "https://www.instagram.com/p/DhsM7cmDUQs/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Third Gopalganj item in hours; the Facebook slot went to the death toll card",
+  "caption": "Were you due to vote in Gopalganj's union parishad polls? They are on hold.\n\nThe Election Commission has suspended the elections in the district for now. Election Commissioner Abdur Rahmanel Masud confirmed the decision on Saturday, 2 January.\n\n• Why: the law and order situation. Officials say there is no suitable environment for voting\n• What stops: all activity for the first and second phases in the district\n• Section 144 is in force across Gopalganj after Friday night's deadly clashes\n• New date: not set. The district election office says the polls will be arranged when conditions allow\n\nElsewhere, the first phase is set for 21 January and the second for 4 February.\n\nKnow a candidate or voter there? Pass this on.\n\nSource: Rising BD, Amar Desh\nPhoto: Prothom Alo (file)\n\n#Bangladesh #Gopalganj #UnionParishad #ElectionCommission\n",
+  "note": "Card 16 today. Facebook: 11 scheduled-run cards today counting the two night cards (9 without them), so normally at most 1 more. Last Facebook card 16:57; next not before 17:57. TO COVER NEXT: Jamaat rally. At 16:25 only Amar Desh had the Ameer's speech, and its main line is an attack on a party (HOLD rule); use neutral demands (July Charter, referendum verdict) once two outlets carry them. Sharp 2048px rally photo: thedailystar.net/sites/default/files/2027-01/jamaat_rally.jpg. Likes still over 40% below yesterday: BIG stories only, 25+ min apart (next Instagram post not before 17:15)."
  }
 ]

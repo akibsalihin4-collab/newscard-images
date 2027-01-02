@@ -7647,5 +7647,39 @@
   "fb_skipped": true,
   "fb_reason": "One Facebook card per run (Iran strikes card posted)",
   "note": "Card 2 today. Result card (L22/L38) due after full time, about 4 AM BD time on 3 January."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "09:12",
+  "headline": "Fog stops ferries on Paturia-Daulatdia and Aricha-Kazirhat",
+  "layout": "L8",
+  "layout_reason": "L8, 1 use in 7 days, last used 27 Dec; full photo question fits a public-travel alert",
+  "palette": "P1",
+  "palette_reason": "practical travel and weather information",
+  "sources": [
+   "Dhaka Post",
+   "Amar Desh",
+   "Rising BD"
+  ],
+  "links": [
+   "https://www.dhakapost.com/country/509764",
+   "https://www.dhakapost.com/country/509782",
+   "https://www.dailyamardesh.com/bangladesh/dhaka/amd87uyn4bylx",
+   "https://www.risingbd.com/bangladesh/news/678647"
+  ],
+  "photo_credit": "Amar Desh",
+  "image": "cards/2027-01-02/0905-1.jpg",
+  "image_bn": "cards/2027-01-02/0905-1-bn.jpg",
+  "status": "published",
+  "media_id": "18174907804468407",
+  "permalink": "https://www.instagram.com/p/DhrYft9jjUr/",
+  "fb": true,
+  "fb_reason": "Daily-life travel alert",
+  "fb_post_id": "1427873580419744_122107695843594138",
+  "fb_link": "https://www.facebook.com/1427873580419744_122107695843594138",
+  "fb_method": "feed+attached_media",
+  "note": "Card 3 and Facebook card 2 of 10 today; next Facebook card not before 10:12. Aricha-Kazirhat closure is reported by Dhaka Post (BIWTC official named); Paturia-Daulatdia by three outlets.",
+  "caption": "Crossing the Padma or the Jamuna by ferry today? Call ahead before you leave home.\n\nDense fog has stopped ferries on two routes this Saturday morning, 2 January.\n\n• Paturia–Daulatdia: stopped since about 5:30 AM\n• Aricha–Kazirhat: stopped since 3:30 AM\n\nThe fog grew so thick that the beacon lights and channel markers could no longer be seen, so the services were halted to avoid an accident. Seven ferries were anchored at the Paturia and Daulatdia ghats. On the Aricha route, one was left anchored in the middle of the river.\n\nThe state ferry operator, BIWTC, says services will return to normal when the fog thins.\n\nOn the road early? Use fog lights, slow down and leave extra time.\n\nSource: Dhaka Post, Amar Desh\nPhoto: Amar Desh\n\n#Bangladesh #Fog #Paturia #Daulatdia #Ferry #TravelAlert\n",
+  "fb_caption": "আজ ফেরিতে পদ্মা বা যমুনা পার হওয়ার কথা? বাড়ি থেকে বের হওয়ার আগে একবার খোঁজ নিন।\n\nঘন কুয়াশার কারণে শনিবার (২ জানুয়ারি) ভোর থেকে দুটি নৌপথে ফেরি চলাচল বন্ধ রাখা হয়েছে।\n\n• পাটুরিয়া–দৌলতদিয়া: ভোর সাড়ে ৫টা থেকে\n• আরিচা–কাজিরহাট: ভোররাত সাড়ে ৩টা থেকে\n\nকুয়াশা এত ঘন ছিল যে নৌপথের বিকন বাতি ও চিহ্নগুলোও দেখা যাচ্ছিল না। দুর্ঘটনা এড়াতে তাই ফেরি বন্ধ রাখার সিদ্ধান্ত হয়। পাটুরিয়া ও দৌলতদিয়া ঘাটে নোঙর করে আছে সাতটি ফেরি, আর আরিচা নৌপথে একটি ফেরি মাঝনদীতে।\n\nবিআইডব্লিউটিসি জানিয়েছে, কুয়াশা কমলে ফেরি চলাচল স্বাভাবিক হবে।\n\nআপনার এলাকায় আজ কুয়াশা কেমন?\n\nসূত্র: ঢাকা পোস্ট, আমার দেশ\nছবি: আমার দেশ\n\n#বাংলাদেশ #কুয়াশা #ফেরি\n"
  }
 ]

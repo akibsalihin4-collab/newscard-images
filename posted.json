@@ -7783,5 +7783,36 @@
   "fb_post_id": "122107708545594138",
   "fb_permalink": "https://www.facebook.com/reel/1506353665019484/",
   "note": "Reel 1 of 5 today; next voice: heart. No real news photo used (available ones were small or watermarked), so footage only. Tip: running tts_natural.py changes a tracked .pyc; run git checkout on it before pushing."
+ },
+ {
+  "date": "2027-01-02",
+  "time": "11:10",
+  "headline": "Did Iran's supreme leader survive? Trump says he does not know",
+  "layout": "L10",
+  "layout_reason": "L10, 1 use in 7 days, last used 29 Dec; a person's own statement over a sharp portrait (natural colour)",
+  "palette": "P3",
+  "palette_reason": "War, major bad news",
+  "sources": [
+   "Prothom Alo",
+   "The Business Standard",
+   "Al Jazeera",
+   "Iran International"
+  ],
+  "links": [
+   "https://en.prothomalo.com/international/f5ynwyauoy",
+   "https://www.tbsnews.net/world/50-50-maybe-70-30-chance-khamenei-irgc-chief-killed-us-strikes-trump-1649226",
+   "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+   "https://www.iranintl.com/en/202701023171"
+  ],
+  "photo_credit": "via Iran International",
+  "image": "cards/2027-01-02/1105-1.jpg",
+  "status": "published",
+  "media_id": "18124273493617646",
+  "permalink": "https://www.instagram.com/p/Dhrl_0SCaj8/",
+  "fb": false,
+  "fb_skipped": true,
+  "fb_reason": "Iran strikes already on Facebook at 08:11; the Dhaka bus card is this run's Facebook post",
+  "note": "Card 6 today. Official confirmation of Khamenei's death or survival would be a new development.",
+  "caption": "Is Iran's supreme leader alive? As of Saturday morning, nobody is saying for sure.\n\nUS President Donald Trump told The New York Times that new US strikes hit what was believed to be a meeting of Mojtaba Khamenei and the chief of the Revolutionary Guards (IRGC).\n\n• Trump's estimate that both were killed: \"50-50, maybe 70-30\"\n• When will it be clear? \"We'll know maybe within 24, or 48 hours we'll find out,\" he said\n• On talks: \"We're not looking for a deal\"\n• Iran has not confirmed what happened to either man\n\nKhamenei took over after his father, Ali Khamenei, was killed on 28 February, the first day of the US-Israeli war on Iran. He has not been seen in public since.\n\nThis is Trump's claim, not a confirmed death. We will post when there is an official word.\n\nSource: Prothom Alo, The Business Standard, Al Jazeera\nPhoto: via Iran International (31 December 2026)\n\n#Bangladesh #Iran #Trump #MiddleEast #WorldNews"
  }
 ]
